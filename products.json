@@ -1,5 +1,55 @@
 [
   {
+    "id": "product-d03f419e-0519-41a2-aa9c-52b563bf9c66",
+    "name": "OP15-EB04 Adventure on KAMI's Island / Egghead Crisis",
+    "category": "One Piece",
+    "price": 10,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Booster Pack",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Contains 12 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/OP-15 English Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/OP-15 English Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T18:47:46.768Z",
+    "updatedAt": "2026-11-28T18:47:46.768Z"
+  },
+  {
+    "id": "product-ccfa6a50-41e5-4e64-8370-035c1c830a6e",
+    "name": "EB-03 Extra Booster: One Piece Heroines Edition",
+    "category": "One Piece",
+    "price": 14,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Booster Pack",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Contains 12 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/EB-03 English Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/EB-03 English Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T18:46:32.508Z",
+    "updatedAt": "2026-11-28T18:46:32.508Z"
+  },
+  {
     "id": "product-648d9d87-422d-461a-a225-94f8c7197e7e",
     "name": "P-18 The Dominance of God Master Case",
     "category": "One Piece",
