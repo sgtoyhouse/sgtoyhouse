@@ -1,5 +1,509 @@
 [
   {
+    "id": "product-648d9d87-422d-461a-a225-94f8c7197e7e",
+    "name": "P-18 The Dominance of God Master Case",
+    "category": "One Piece",
+    "price": 1200,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Master Case",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Japanese",
+    "description": "✨ Master Case contains 12 booster boxes.\n✨ Each booster box contains 24 packs with 6 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/OP-18.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/OP-18.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T18:36:08.523Z",
+    "updatedAt": "2026-11-28T18:36:08.523Z"
+  },
+  {
+    "id": "product-bc81a459-ed01-4252-ba32-f5c164206b0d",
+    "name": "OP-18 The Dominance of God",
+    "category": "One Piece",
+    "price": 110,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": true,
+    "subCategory": "Booster Box",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Japanese",
+    "description": "✨ Focuses on the Water Seven arc, Alabasta, and the Holy Knights of God (World Government)\n✨ Contain 24 packs with 6 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/OP-18.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/OP-18.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T18:34:52.106Z",
+    "updatedAt": "2026-11-28T18:34:52.106Z"
+  },
+  {
+    "id": "product-ffd1a89e-bd3d-426c-b317-c8e2d0fc0106",
+    "name": "EB-05 Extra Booster: Heroines Edition Vol. 2 Master Case",
+    "category": "One Piece",
+    "price": 1500,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Master Case",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Japanese",
+    "description": "✨ Master Case contains 12 booster boxes.\n✨ Each booster box contains 24 packs with 6 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/EB-05.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/EB-05.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T18:21:13.140Z",
+    "updatedAt": "2026-11-28T18:21:13.140Z"
+  },
+  {
+    "id": "product-be6b6108-8cde-4f58-99d4-fbe8719a0f38",
+    "name": "EB-05 Extra Booster: Heroines Edition Vol. 2",
+    "category": "One Piece",
+    "price": 135,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Booster Box",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Japanese",
+    "description": "✨ Following up on EB-03, this set spotlights the female characters of One Piece (alongside Yamato) and provides new support cards for existing Leader decks.\n✨ Contain 24 packs with 6 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/EB-05.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/EB-05.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T18:18:11.417Z",
+    "updatedAt": "2026-11-28T18:18:11.417Z"
+  },
+  {
+    "id": "product-fa9b6e32-ed09-496b-be97-23a4fa3cfc1e",
+    "name": "OP-17 The World's Strongest Warriors",
+    "category": "One Piece",
+    "price": 120,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Booster Box",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Japanese",
+    "description": "✨ 4th Anniversary expansion themed around the Elbaph arc, the original Four Emperors, and the Rocks Pirates.\n✨ Contain 24 packs with 6 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/OP-17.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/OP-17.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T18:04:18.160Z",
+    "updatedAt": "2026-11-28T18:04:18.160Z"
+  },
+  {
+    "id": "product-719567b1-7b55-40cd-aaea-e249700c390e",
+    "name": "EB-03 Extra Booster: One Piece Heroines Edition",
+    "category": "One Piece",
+    "price": 370,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Booster Box",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ English for Asia.\n✨ Special themed booster set centered around popular female characters from the One Piece universe.\n✨ Contains 24 booster packs per box, with 12 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/EB-03 English.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/EB-03 English.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T17:54:41.563Z",
+    "updatedAt": "2026-11-28T17:54:41.563Z"
+  },
+  {
+    "id": "product-f07af6cb-6c7e-422c-8279-852bf1d63ec3",
+    "name": "PRB-02 Premium Booster The Best Vol. 2",
+    "category": "One Piece",
+    "price": 420,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Booster Box",
+    "setNumber": "",
+    "year": 2025,
+    "language": "English",
+    "description": "✨ English for Asia.\n✨ Reprints popular competitive staples with new foil patterns and alternate artwork, while introducing 3 brand-new cards for each color.\n✨ Contains 20 booster packs per box, with 10 cards per pack.\n✨ Every pack guarantees at least one Super Rare (SR) or higher.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/PRB-02 English.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/PRB-02 English.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T17:37:03.786Z",
+    "updatedAt": "2026-11-28T17:37:03.786Z"
+  },
+  {
+    "id": "product-c812186d-82a4-40ad-bdc9-950024f60a28",
+    "name": "OP-16 The Time of Battle",
+    "category": "One Piece",
+    "price": 320,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Booster Box",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ English international.\n✨ Featuring the Impel Down and Marineford Paramount War arcs.\n✨ Contains 24 booster packs per box, with 12 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/OP-16 English.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/OP-16 English.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T17:27:32.189Z",
+    "updatedAt": "2026-11-28T17:27:52.835Z"
+  },
+  {
+    "id": "product-0754ea73-a4e6-4259-a5a5-4df4bb0e6d20",
+    "name": "OP15-EB04 Adventure on KAMI's Island / Egghead Crisis",
+    "category": "One Piece",
+    "price": 320,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Booster Box",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ English international.\n✨ Includes the base OP-15 card pool plus the second half of Extra Booster EB-04 (Egghead Crisis).\n✨ Contains 24 booster packs per box, with 12 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/OP-15 English.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/OP-15 English.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T17:20:10.733Z",
+    "updatedAt": "2026-11-28T17:20:10.733Z"
+  },
+  {
+    "id": "product-b89f0f64-24b1-4ee6-b3c8-a5bb07aa53aa",
+    "name": "OP14-EB04 The Azure Sea's Seven / Egghead Crisis",
+    "category": "One Piece",
+    "price": 290,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Booster Box",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ English for Asia.\n✨ Includes the base OP-14 card pool plus the first half of Extra Booster EB-04 (Egghead Crisis).\n✨ Contains 24 booster packs per box, with 12 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/OP-14 English.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/OP-14 English.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T17:08:50.910Z",
+    "updatedAt": "2026-11-28T17:08:50.910Z"
+  },
+  {
+    "id": "product-01db443f-6b7f-4766-ac2b-dd8c69b10366",
+    "name": "OP-10 Royal Blood Master Case",
+    "category": "One Piece",
+    "price": 1200,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Master  Case",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Japanese",
+    "description": "✨ Master Case contains 12 booster boxes.\n✨ Each booster box contains 24 packs with 6 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/OP-10.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/OP-10.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T16:52:53.775Z",
+    "updatedAt": "2026-11-28T18:21:25.184Z"
+  },
+  {
+    "id": "product-c23dc745-0121-4658-bc98-987d400aba91",
+    "name": "OP-10 Royal Blood",
+    "category": "One Piece",
+    "price": 100,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Booster Box",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Japanese",
+    "description": "✨ Contain 24 packs with 6 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/OP-10.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/OP-10.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T16:50:15.686Z",
+    "updatedAt": "2026-11-28T16:50:15.686Z"
+  },
+  {
+    "id": "product-34a8b1db-f3d7-4773-9d4d-748fa31d5620",
+    "name": "OPC-03 Pillars of Strength",
+    "category": "One Piece",
+    "price": 70,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Booster Box",
+    "setNumber": "",
+    "year": 2023,
+    "language": "Simplified Chinese",
+    "description": "✨ Simplified Chinese.\n✨ Contain 24 packs with 6 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/OPC-03.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/OPC-03.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T16:39:01.795Z",
+    "updatedAt": "2026-11-28T16:39:01.795Z"
+  },
+  {
+    "id": "product-c0a1eeac-542d-4c7e-8c4f-80ab4e0aadd8",
+    "name": "Promotional Card Set 2026 Vol. 2",
+    "category": "One Piece",
+    "price": 16,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Promo Pack",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Japanese",
+    "description": "✨ Contains either Straw Hat Crew:\n- P-136 Usopp\n- P-137 Sanji\n- P-138 Tony Tony Chopper\n- P-139 Nami\n- P-140 Monkey D. Luffy\n- P-141 Roronoa Zoro\n- P-142 Going Merry\n\n✨ Or Baroque Works Crew:\n- P-143 Crocodile\n- P-144 Miss All Sunday\n- P-145 Miss Wednesday\n- P-146 Miss Goldenweek (Marianne)\n- P-147 Miss Valentine (Mikita)\n- P-148 Mr. 3 (Galdino)\n- P-149 Mr. 5 (Gem)\n\n✨ Obtainable only from official battle events held in October 2026.",
+    "images": [
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2c.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2d.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2e.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2f.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2g.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2h.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2i.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2j.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2k.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2l.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2m.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2n.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2o.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2p.jpeg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/promo pack/Promotional Card Set 2026 Vol.2a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T13:16:36.499Z",
+    "updatedAt": "2026-11-28T13:16:36.499Z"
+  },
+  {
+    "id": "product-47ca0c32-ebbf-43b0-a0f4-c2912ab2990b",
+    "name": "Standard Battle Pack Vol. 16",
+    "category": "One Piece",
+    "price": 10,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Promo Pack",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Japanese",
+    "description": "✨ Contains 1 of following :\n- OP09-099 Honeycomb tripe\n- OP13-040 I know he's strong... so I'm going all out from the start!!!\n- OP15-066 Satori\n- ST15-004 Thatch\n\n✨ Obtainable only from battle event held in June 2026",
+    "images": [
+      {
+        "src": "images/products/onepiece/promo pack/Standard Battle Pack Vol. 16a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Standard Battle Pack Vol. 16b.JPG",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Standard Battle Pack Vol. 16c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Standard Battle Pack Vol. 16d.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Standard Battle Pack Vol. 16e.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Standard Battle Pack Vol. 16f.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/promo pack/Standard Battle Pack Vol. 16a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T13:12:16.534Z",
+    "updatedAt": "2026-11-28T13:12:16.534Z"
+  },
+  {
+    "id": "product-4d67e1fb-68f4-41f5-b84f-527aaae03352",
+    "name": "Promotion Pack Vol. 10",
+    "category": "One Piece",
+    "price": 5,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Promo Pack",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Japanese",
+    "description": "✨ Contains ALL 5 cards:\n- OP09-102 Dr. Clover\n- OP14-010 Basil Hawkins\n- OP16-081 Ladle\n- EB04-011 Scales\n- P-158 Minotaurus\n\n✨ Obtainable only from official events from September 2026",
+    "images": [
+      {
+        "src": "images/products/onepiece/promo pack/Promotion Pack Vol. 10a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotion Pack Vol. 10b.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotion Pack Vol. 10c.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotion Pack Vol. 10d.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotion Pack Vol. 10e.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotion Pack Vol. 10f.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo pack/Promotion Pack Vol. 10g.jpeg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/promo pack/Promotion Pack Vol. 10a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-28T13:09:09.229Z",
+    "updatedAt": "2026-11-28T13:09:09.229Z"
+  },
+  {
     "id": "product-dd54958e-0163-473e-9cd6-c55556c2fbfa",
     "name": "Gift Collection -ONE PIECE Heroines",
     "category": "One Piece",
