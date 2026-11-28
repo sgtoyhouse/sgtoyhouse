@@ -2622,7 +2622,7 @@
     "id": "product-8c54c3fc-d218-4c4e-8a88-2666eef2c9f0",
     "name": "Shanks [Ryuda]",
     "category": "One Piece",
-    "price": 30,
+    "price": 25,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -2631,17 +2631,17 @@
     "year": 2026,
     "language": "Japanese",
     "description": "✨ Sealed promo card from Mini tin Set Vol. 3 (TS-03) \n\n✨ Shanks [Ryuda] OP12-008",
-    "image": "images/products/onepiece/OP Shanks [Ryuda] OP12-008 Promo Card.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-13T18:12:07.651Z",
-    "updatedAt": "2026-11-13T18:12:07.651Z",
     "images": [
       {
         "src": "images/products/onepiece/OP Shanks [Ryuda] OP12-008 Promo Card.jpg",
         "alt": "Shanks [Ryuda]"
       }
-    ]
+    ],
+    "image": "images/products/onepiece/OP Shanks [Ryuda] OP12-008 Promo Card.jpg",
+    "imageAlt": "Shanks [Ryuda]",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-13T18:12:07.651Z",
+    "updatedAt": "2026-11-28T18:50:54.983Z"
   },
   {
     "id": "product-ea375182-835a-4737-8ead-ea27a6c3d0b2",
