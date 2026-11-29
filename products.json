@@ -1,5 +1,105 @@
 [
   {
+    "id": "product-6867d1f5-d6d5-43d7-8b2d-11f92969d3f1",
+    "name": "Pitch Black Sleeved Booster",
+    "category": "Pokémon",
+    "price": 7.5,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME05",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each pack contains:\n- 10x Cards\n- 1x Basic Energy\n- 1x Code card for Pokémon TCG Live",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME05/Pitch Black Sleeved Booster.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME05/Pitch Black Sleeved Booster.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T03:17:18.748Z",
+    "updatedAt": "2026-11-29T03:17:18.748Z"
+  },
+  {
+    "id": "product-18ee8f6f-7cc2-4c65-b241-00741d46c8bf",
+    "name": "Destined Rivals Booster Pack",
+    "category": "Pokémon",
+    "price": 14,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "SV10",
+    "setNumber": "",
+    "year": 2025,
+    "language": "English",
+    "description": "✨ Each pack contains:\n- 10x Cards\n- 1x Basic Energy\n- 1x Code card for Pokémon TCG Live",
+    "images": [
+      {
+        "src": "images/products/pokemon/SV10/Destined Rivals Booster Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/SV10/Destined Rivals Booster Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T02:57:07.884Z",
+    "updatedAt": "2026-11-29T02:57:47.603Z"
+  },
+  {
+    "id": "product-fb89c677-cc43-4cc5-ad8a-1ca6148cdd36",
+    "name": "Obsidian Flames 3 Pack Blister Houndstone",
+    "category": "Pokémon",
+    "price": 50,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "SV03 • Blister",
+    "setNumber": "",
+    "year": 2023,
+    "language": "English",
+    "description": "✨ Each blister includes:\n• 3 Obsidian Flames booster packs\n• 1 Foil Houndstone (SVP 042)\n• 1 Code card for Pokémon TCG Live",
+    "images": [
+      {
+        "src": "images/products/pokemon/SV03/Obsidian Flames 3 Pack Blister Houndstone.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/SV03/Obsidian Flames 3 Pack Blister Houndstone.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T02:40:48.541Z",
+    "updatedAt": "2026-11-29T02:40:48.541Z"
+  },
+  {
+    "id": "product-ffd8d196-fefe-4156-b041-1aab28676e6d",
+    "name": "Obsidian Flames 3 Pack Blister Eevee",
+    "category": "Pokémon",
+    "price": 53,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "SV03 • Blister",
+    "setNumber": "",
+    "year": 2023,
+    "language": "English",
+    "description": "✨ Each blister includes:\n• 3 Obsidian Flames booster packs\n• 1 Foil Eevee promo card (SVP043 / SV043)\n• 1 Code card for Pokémon TCG Live",
+    "images": [
+      {
+        "src": "images/products/pokemon/SV03/Obsidian Flames 3 Pack Blister Eevee.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/SV03/Obsidian Flames 3 Pack Blister Eevee.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T02:38:50.381Z",
+    "updatedAt": "2026-11-29T02:41:06.035Z"
+  },
+  {
     "id": "product-d03f419e-0519-41a2-aa9c-52b563bf9c66",
     "name": "OP15-EB04 Adventure on KAMI's Island / Egghead Crisis",
     "category": "One Piece",
@@ -2730,18 +2830,18 @@
     "setNumber": "",
     "year": 2026,
     "language": "English",
-    "description": "✨ Complete art designs available.",
-    "image": "images/products/pokemon/Pkm Pitch Black Booster Pack.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T18:59:06.243Z",
-    "updatedAt": "2026-11-12T18:59:06.243Z",
+    "description": "✨ Complete art designs available.\n✨ Each pack contains:\n- 10x Cards\n- 1x Basic Energy\n- 1x Code card for Pokémon TCG Live",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Pitch Black Booster Pack.jpg",
+        "src": "images/products/pokemon/ME05/Pitch Black Booster Pack.jpg",
         "alt": "Pitch Black Booster Pack"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/ME05/Pitch Black Booster Pack.jpg",
+    "imageAlt": "Pitch Black Booster Pack",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T18:59:06.243Z",
+    "updatedAt": "2026-11-29T03:17:58.446Z"
   },
   {
     "id": "product-7516fb79-63fc-4aa8-aa04-ba0f5ee842aa",
@@ -3006,17 +3106,17 @@
     "year": 2025,
     "language": "English",
     "description": "✨ Each blister contains:\n- 1x Destined Rivals (SV10) Booster Pack\n- 3x Promo cards (1x foil Skeledirge + 2x non-foil pre-evolution cards)\n- 1x Collectible Pokémon Coin",
-    "image": "images/products/pokemon/Pkm Destined Rivals 1 Pack Checklane Blister Pack Skeledirge.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T09:47:10.149Z",
-    "updatedAt": "2026-11-12T09:57:51.411Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Destined Rivals 1 Pack Checklane Blister Pack Skeledirge.jpg",
+        "src": "images/products/pokemon/SV10/Destined Rivals 1 Pack Checklane Blister Skeledirge.jpg",
         "alt": "Destined Rivals 1-Pack Checklane Blister (Skeledirge)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/SV10/Destined Rivals 1 Pack Checklane Blister Skeledirge.jpg",
+    "imageAlt": "Destined Rivals 1-Pack Checklane Blister (Skeledirge)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T09:47:10.149Z",
+    "updatedAt": "2026-11-29T03:00:23.760Z"
   },
   {
     "id": "product-f7373317-a0fa-452a-ad67-5933cefa293e",
@@ -3031,17 +3131,17 @@
     "year": 2025,
     "language": "English",
     "description": "✨ Each blister contains:\n- 1x Destined Rivals (SV10) Booster Pack\n- 3x Promo cards (1x foil Togekiss + 2x non-foil pre-evolution cards)\n- 1x Collectible Pokémon Coin",
-    "image": "images/products/pokemon/Pkm Destined Rivals 1 Pack Checklane Blister Pack Togekiss.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T09:44:19.526Z",
-    "updatedAt": "2026-11-12T09:58:01.213Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Destined Rivals 1 Pack Checklane Blister Pack Togekiss.jpg",
+        "src": "images/products/pokemon/SV10/Destined Rivals 1 Pack Checklane Blister Togekiss.jpg",
         "alt": "Destined Rivals 1-Pack Checklane Blister (Togekiss)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/SV10/Destined Rivals 1 Pack Checklane Blister Togekiss.jpg",
+    "imageAlt": "Destined Rivals 1-Pack Checklane Blister (Togekiss)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T09:44:19.526Z",
+    "updatedAt": "2026-11-29T03:00:40.865Z"
   },
   {
     "id": "product-51b57212-18a6-42d4-a0e5-703383f1eed0",
