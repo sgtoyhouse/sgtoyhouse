@@ -1,7 +1,382 @@
 [
   {
+    "id": "product-799cfae2-ce5a-4448-a3be-81673928da0e",
+    "name": "Perfect Order Elite Trainer Box",
+    "category": "Pokémon",
+    "price": 120,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME03 • ETB",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨Each Perfect Order ETB contains:\n• 9 booster packs (each containing 10 cards, 1 Basic Energy, and 1 TCG Live code card)\n• 1 full-art foil promo card featuring Tyrunt, 65 card sleeves, and 40 Pokémon TCG Energy cards\n• 1 player's guide, 6 damage-counter dice, 1 competition-legal coin-flip die, and 1 plastic coin\n• 1 collector's box with 6 dividers and 1 code card for Pokémon TCG Live",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME03/Perfect Order ETB.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME03/Perfect Order ETB.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T17:07:28.758Z",
+    "updatedAt": "2026-11-29T17:07:28.758Z"
+  },
+  {
+    "id": "product-3eeb25ef-7126-41a9-9948-ce95e77a5ca8",
+    "name": "Perfect Order Booster Box",
+    "category": "Pokémon",
+    "price": 290,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME03",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each Booster Box includes 36 booster packs from the Mega Evolution Perfect Order expansion.",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME03/Perfect Order Booster Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME03/Perfect Order Booster Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T17:04:04.981Z",
+    "updatedAt": "2026-11-29T17:04:04.981Z"
+  },
+  {
+    "id": "product-f711db01-5c80-45b7-8ad6-dd7925af2c7c",
+    "name": "Perfect Order Booster Bundle",
+    "category": "Pokémon",
+    "price": 55,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME03",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each Booster Bundle includes 6 booster packs from the Mega Evolution Perfect Order expansion.",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME03/Perfect Order Booster Bundle.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME03/Perfect Order Booster Bundle.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T17:01:05.636Z",
+    "updatedAt": "2026-11-29T17:01:05.636Z"
+  },
+  {
+    "id": "product-792613d7-7781-4679-846a-45db827898bb",
+    "name": "Perfect Order Booster Sleeve",
+    "category": "Pokémon",
+    "price": 8,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME03",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Complete art designs available.",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME03/Perfect Order Booster Sleeve.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME03/Perfect Order Booster Sleeve.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T16:58:39.044Z",
+    "updatedAt": "2026-11-29T16:58:39.044Z"
+  },
+  {
+    "id": "product-219a63c4-3085-43fd-bc1f-40b721d36eb6",
+    "name": "Perfect Order 3-Pack Blister (Chikorita)",
+    "category": "Pokémon",
+    "price": 30,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME03 • Blister",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each blister includes:\n• 3 Mega Evolution Perfect Order booster packs\n• Each booster pack contains 10 cards, 1 Basic Energy, and 1 Pokémon TCG Live code card.\n• 1 foil promo card featuring Chikorita",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME03/Perfect Order 3 Packs Blister (Chikorita).jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME03/Perfect Order 3 Packs Blister (Chikorita).jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T16:57:09.857Z",
+    "updatedAt": "2026-11-29T16:57:09.857Z"
+  },
+  {
+    "id": "product-ed72b9ed-727c-4684-bc4a-247609e97fe9",
+    "name": "Fusion Strike Pokemon Center Elite Trainer Box",
+    "category": "Pokémon",
+    "price": 740,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "PC ETB",
+    "setNumber": "",
+    "year": 2021,
+    "language": "English",
+    "description": "✨Each Pokemon Center ETB contains:\n• 10 Pokémon TCG: Sword & Shield—Fusion Strike booster packs\n• 65 card sleeves featuring Genesect\n• 65 card sleeves featuring Mew\n• 45 Pokémon TCG Energy cards\n• A player’s guide to the Sword & Shield—Fusion Strike expansion\n• A Pokémon TCG rulebook\n• 6 damage-counter dice\n• 1 competition-legal coin-flip die\n• 1 metallic coin featuring Mew\n• 2 acrylic condition markers\n• A box to hold everything, with 4 dividers to keep it organized\n• A code card for the Pokémon Trading Card Game Online",
+    "images": [
+      {
+        "src": "images/products/pokemon/SS08/Fusion Strike ETB.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/SS08/Fusion Strike ETB.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T16:24:33.759Z",
+    "updatedAt": "2026-11-29T16:24:52.369Z"
+  },
+  {
+    "id": "product-0d7575f6-5043-4730-b76f-d8080c79af4d",
+    "name": "151 Blooming Waters Premium Collection",
+    "category": "Pokémon",
+    "price": 410,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "SV3.5",
+    "setNumber": "",
+    "year": 2025,
+    "language": "English",
+    "description": "✨Each Premium Collection contains:\n• 12 booster packs from the Scarlet & Violet 151 expansion.\n• 4 foil promo cards (Bulbasaur, Venusaur ex, Squirtle, and Blastoise ex).\n• Oversize foil card of Blastoise ex.\n• Code card for Pokémon TCG Live.",
+    "images": [
+      {
+        "src": "images/products/pokemon/collection box/Blooming Waters Premium Collection.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/collection box/Blooming Waters Premium Collection.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T14:58:16.052Z",
+    "updatedAt": "2026-11-29T14:58:16.052Z"
+  },
+  {
+    "id": "product-94d02ea3-f394-440e-9b57-47d1dc6753ac",
+    "name": "Team Rocket Tins (Random 1)",
+    "category": "Pokémon",
+    "price": 65,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "SV09 • SV10",
+    "setNumber": "",
+    "year": 2025,
+    "language": "English",
+    "description": "✨Each tin contains:\n• 1 Foil Promo Card. Team Rocket’s Mewtwo ex, Team Rocket’s Nidoking ex, or Team Rocket’s Persian ex.\n• 4 Booster Packs. (2x Scarlet & Violet Destined Rivals packs + 2x Scarlet & Violet Journey Together packs.\n• 1 Pokémon TCG Live Code Card",
+    "images": [
+      {
+        "src": "images/products/pokemon/tin/Team Rocket Tins Set.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/tin/Team Rocket Tins Set.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T14:45:45.477Z",
+    "updatedAt": "2026-11-29T14:45:45.477Z"
+  },
+  {
+    "id": "product-11574b5b-7356-41a3-ab07-756648953b51",
+    "name": "Team Rocket Tins (Set of 3)",
+    "category": "Pokémon",
+    "price": 200,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "SV09 • SV10",
+    "setNumber": "",
+    "year": 2025,
+    "language": "English",
+    "description": "✨Each tin contains:\n• 1 Foil Promo Card. Team Rocket’s Mewtwo ex, Team Rocket’s Nidoking ex, or Team Rocket’s Persian ex.\n• 4 Booster Packs. (2x Scarlet & Violet Destined Rivals packs + 2x Scarlet & Violet Journey Together packs.\n• 1 Pokémon TCG Live Code Card",
+    "images": [
+      {
+        "src": "images/products/pokemon/tin/Team Rocket Tins Set.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/tin/Team Rocket Tins Set.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T14:42:41.548Z",
+    "updatedAt": "2026-11-29T14:42:41.548Z"
+  },
+  {
+    "id": "product-a5fe22c9-ec5d-45b7-91a3-e88b91f52fab",
+    "name": "First Partner Illustration Collection Series 3",
+    "category": "Pokémon",
+    "price": 50,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME04 • ME05",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨Each Illustration Collection contains:\n• 1 special promo pack with 3 randomly selected illustration rare-style promo cards (out of 9 possible cards)\n• 2 Pokémon TCG booster packs (Pitch Black and Chaos Rising)\n• 1 sticker sheet featuring first partner Pokémon\n• 1 code card for Pokémon Trading Card Game Live",
+    "images": [
+      {
+        "src": "images/products/pokemon/collection box/First Partner Illustration Collection Series 3.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/collection box/First Partner Illustration Collection Series 3.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T14:00:15.726Z",
+    "updatedAt": "2026-11-29T14:00:15.726Z"
+  },
+  {
+    "id": "product-511e5ed0-5dd2-41f8-a01c-ee54f7f1516c",
+    "name": "First Partner Illustration Collection Series 2",
+    "category": "Pokémon",
+    "price": 50,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME03 • ME04",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨Each Illustration Collection contains:\n• 1 special promo pack with 3 randomly selected illustration rare-style promo cards (out of 9 possible cards)\n• 2 Pokémon TCG booster packs (Perfect Order and Chaos Rising)\n• 1 sticker sheet featuring first partner Pokémon\n• 1 code card for Pokémon Trading Card Game Live",
+    "images": [
+      {
+        "src": "images/products/pokemon/collection box/First Partner Illustration Collection Series 2.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/collection box/First Partner Illustration Collection Series 2.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T13:58:28.849Z",
+    "updatedAt": "2026-11-29T13:58:40.936Z"
+  },
+  {
+    "id": "product-a5b28b2f-d0a5-4a31-b8c5-2e0fc4df0b64",
+    "name": "First Partner Illustration Collection Series 1",
+    "category": "Pokémon",
+    "price": 85,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME01 • ME02",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨Each Illustration Collection contains:\n• 1 special promo pack with 3 randomly selected illustration rare-style promo cards (out of 9 possible cards)\n• 2 Pokémon TCG booster packs (Mega Evolution and Phantasmal Flames)\n• 1 sticker sheet featuring first partner Pokémon\n• 1 code card for Pokémon Trading Card Game Live",
+    "images": [
+      {
+        "src": "images/products/pokemon/collection box/First Partner Illustration Collection Series 1.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/collection box/First Partner Illustration Collection Series 1.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T13:55:58.448Z",
+    "updatedAt": "2026-11-29T13:55:58.448Z"
+  },
+  {
+    "id": "product-65f535f1-a3d0-4173-b6ea-f68fe82caee3",
+    "name": "ME04 Chaos Rising ME05 Pitch Black 2-Pack Blister (Zarude)",
+    "category": "Pokémon",
+    "price": 21,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Blister",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each blister includes:\n• 1 Mega Evolution: Pitch Black booster pack and 1 Mega Evolution: Chaos Rising booster pack.\n• 1 Cosmos holofoil Zarude promo card.\n• 1 Metallic coin featuring a Snorlax design.",
+    "images": [
+      {
+        "src": "images/products/pokemon/assorted blister/ 2 Pack Blister (Zarude).jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/assorted blister/ 2 Pack Blister (Zarude).jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T13:37:22.072Z",
+    "updatedAt": "2026-11-29T13:37:38.377Z"
+  },
+  {
+    "id": "product-3d7b9264-b3b0-4f96-8df8-aa2cdf63cf31",
+    "name": "ME04 Chaos Rising 1-Pack Blister (Toxel)",
+    "category": "Pokémon",
+    "price": 12.5,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Blister",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each blister includes:\n• 1 Mega Evolution Chaos Rising booster pack (containing 10 cards, 1 Basic Energy, and 1 Pokémon TCG Live code card)\n• 1 Toxel foil promotional card\n• 1 Pokémon coin (commonly a Chikorita coin)",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME04/Chaos Rising 1 Pack Blister (Toxel).jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME04/Chaos Rising 1 Pack Blister (Toxel).jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T13:25:34.706Z",
+    "updatedAt": "2026-11-29T13:25:34.706Z"
+  },
+  {
+    "id": "product-d5a625fa-d70b-45c5-a723-7de8156777bf",
+    "name": "ME05 Pitch Black 1-Pack Blister (Slowpoke)",
+    "category": "Pokémon",
+    "price": 12.5,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Blister",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each blister includes:\n• 1 Mega Evolution Pitch Black booster pack (containing 10 game cards, 1 Basic Energy, and 1 Pokémon TCG Live code card)\n• 1 Slowpoke foil promotional card (Black Star promo)\n• 1 Pokémon coin",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME05/Pitch Black 1 Pack Blister Slowpoke.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME05/Pitch Black 1 Pack Blister Slowpoke.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T13:15:36.336Z",
+    "updatedAt": "2026-11-29T13:15:36.336Z"
+  },
+  {
     "id": "product-34d1f910-6d35-4a5b-9b5b-cd8e597a0a7e",
-    "name": "SV04 Paradox Rift 3 Pack Blister Cetitan",
+    "name": "SV04 Paradox Rift 3-Pack Blister (Cetitan)",
     "category": "Pokémon",
     "price": 40,
     "currency": "SGD",
@@ -22,11 +397,11 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:46:47.617Z",
-    "updatedAt": "2026-11-29T09:46:47.617Z"
+    "updatedAt": "2026-11-29T10:02:10.432Z"
   },
   {
     "id": "product-b6aae880-9328-49b3-86db-dfb51905540d",
-    "name": "SV04 Paradox Rift 3 Pack Blister Arctibax",
+    "name": "SV04 Paradox Rift 3-Pack Blister (Arctibax)",
     "category": "Pokémon",
     "price": 40,
     "currency": "SGD",
@@ -47,11 +422,11 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:44:48.462Z",
-    "updatedAt": "2026-11-29T09:44:48.462Z"
+    "updatedAt": "2026-11-29T10:02:23.442Z"
   },
   {
     "id": "product-2eee4331-6f39-4d4a-b1b0-06630c3f5cb5",
-    "name": "SV04 Paradox Rift 1 Pack Blister Pineco",
+    "name": "SV04 Paradox Rift 1-Pack Blister (Pineco)",
     "category": "Pokémon",
     "price": 15,
     "currency": "SGD",
@@ -72,11 +447,11 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:40:01.116Z",
-    "updatedAt": "2026-11-29T09:40:01.116Z"
+    "updatedAt": "2026-11-29T10:02:35.431Z"
   },
   {
     "id": "product-10611776-1492-4d27-b9c9-da64ba07af47",
-    "name": "SV04 Paradox Rift 1 Pack Blister Sinistea",
+    "name": "SV04 Paradox Rift 1-Pack Blister (Sinistea)",
     "category": "Pokémon",
     "price": 15,
     "currency": "SGD",
@@ -97,11 +472,11 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:37:28.640Z",
-    "updatedAt": "2026-11-29T09:37:28.640Z"
+    "updatedAt": "2026-11-29T10:02:47.664Z"
   },
   {
     "id": "product-8bae31da-10e0-4c62-891a-a6baf8830160",
-    "name": "SV09 Journey Together 3 Pack Blister Yanmega",
+    "name": "SV09 Journey Together 3-Pack Blister (Yanmega)",
     "category": "Pokémon",
     "price": 32,
     "currency": "SGD",
@@ -122,11 +497,11 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:20:06.896Z",
-    "updatedAt": "2026-11-29T09:37:46.775Z"
+    "updatedAt": "2026-11-29T10:03:02.186Z"
   },
   {
     "id": "product-00358272-6baf-462b-966a-7680089bc997",
-    "name": "SV09 Journey Together 3 Pack Blister Scrafty",
+    "name": "SV09 Journey Together 3-Pack Blister (Scrafty)",
     "category": "Pokémon",
     "price": 35,
     "currency": "SGD",
@@ -147,11 +522,11 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:18:33.441Z",
-    "updatedAt": "2026-11-29T09:37:55.510Z"
+    "updatedAt": "2026-11-29T10:03:19.662Z"
   },
   {
     "id": "product-f5f21e95-1b58-46d7-b574-8ed97b8eae27",
-    "name": "SV09 Journey Together 1 Pack Checklane Blister Klinklang",
+    "name": "SV09 Journey Together 1-Pack Checklane Blister (Klinklang)",
     "category": "Pokémon",
     "price": 45,
     "currency": "SGD",
@@ -172,7 +547,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:12:05.704Z",
-    "updatedAt": "2026-11-29T09:38:02.842Z"
+    "updatedAt": "2026-11-29T10:03:32.902Z"
   },
   {
     "id": "product-6867d1f5-d6d5-43d7-8b2d-11f92969d3f1",
@@ -226,7 +601,7 @@
   },
   {
     "id": "product-fb89c677-cc43-4cc5-ad8a-1ca6148cdd36",
-    "name": "SV03 Obsidian Flames 3 Pack Blister Houndstone",
+    "name": "SV03 Obsidian Flames 3-Pack Blister (Houndstone)",
     "category": "Pokémon",
     "price": 50,
     "currency": "SGD",
@@ -247,11 +622,11 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T02:40:48.541Z",
-    "updatedAt": "2026-11-29T03:44:49.028Z"
+    "updatedAt": "2026-11-29T10:03:53.305Z"
   },
   {
     "id": "product-ffd8d196-fefe-4156-b041-1aab28676e6d",
-    "name": "SV03 Obsidian Flames 3 Pack Blister Eevee",
+    "name": "SV03 Obsidian Flames 3-Pack Blister (Eevee)",
     "category": "Pokémon",
     "price": 53,
     "currency": "SGD",
@@ -272,7 +647,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T02:38:50.381Z",
-    "updatedAt": "2026-11-29T08:47:17.201Z"
+    "updatedAt": "2026-11-29T10:04:11.817Z"
   },
   {
     "id": "product-d03f419e-0519-41a2-aa9c-52b563bf9c66",
@@ -2751,7 +3126,7 @@
   },
   {
     "id": "product-44a90a25-ea60-42be-8c9b-fc2081aaf7d6",
-    "name": "Mega Evolutions 4-Pocket Portfolio (Mega Gardevoir)",
+    "name": "Mega Evolution 4-Pocket Portfolio (Mega Gardevoir)",
     "category": "Accessories",
     "price": 14,
     "currency": "SGD",
@@ -2776,7 +3151,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-17T12:01:50.976Z",
-    "updatedAt": "2026-11-17T12:01:50.976Z"
+    "updatedAt": "2026-11-29T13:16:30.049Z"
   },
   {
     "id": "product-8797b1af-5e2a-4a36-b134-d7a8e7b63dab",
@@ -3081,17 +3456,17 @@
     "year": 2026,
     "language": "English",
     "description": "✨ Exclusive English promo card released at Pokemon League \"Worlds Celebration\" tournaments from August 24th to August 30th 2026\n\n✨This promo card is sealed. Card will be distributed at random.",
-    "image": "images/products/pokemon/Pkm [EN] Pikachu WCS 2026.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T18:41:43.428Z",
-    "updatedAt": "2026-11-12T18:41:43.428Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm [EN] Pikachu WCS 2026.jpg",
+        "src": "images/products/pokemon/promo card/[EN] Pikachu WCS 2026.jpg",
         "alt": "Pikachu WCS 2026 (English/Sealed)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/promo card/[EN] Pikachu WCS 2026.jpg",
+    "imageAlt": "Pikachu WCS 2026 (English/Sealed)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T18:41:43.428Z",
+    "updatedAt": "2026-11-29T16:06:39.563Z"
   },
   {
     "id": "product-9b1f6436-3053-4128-bf26-3bb80b626a05",
@@ -3106,17 +3481,17 @@
     "year": 2026,
     "language": "Japanese",
     "description": "✨ Exclusive Japanese promotional card released for the 2026 Pokémon World Championships. It was distributed in Japan beginning June 20, 2026, and is tied to Pokémon Card Gym Events. Its artwork honors San Francisco, the host city of the 2026 World Championships.\n\n✨This promo card is not launched sealed. Card will be distributed at random.",
-    "image": "images/products/pokemon/Pkm [JP] Pikachu WCS 2026 .jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T18:37:54.015Z",
-    "updatedAt": "2026-11-12T18:37:54.015Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm [JP] Pikachu WCS 2026 .jpg",
+        "src": "images/products/pokemon/promo card/[JP] Pikachu WCS 2026 .jpg",
         "alt": "Pikachu WCS 2026 (Japanese)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/promo card/[JP] Pikachu WCS 2026 .jpg",
+    "imageAlt": "Pikachu WCS 2026 (Japanese)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T18:37:54.015Z",
+    "updatedAt": "2026-11-29T16:06:51.841Z"
   },
   {
     "id": "product-6e89c81c-f496-4483-a7d9-0f66511ee522",
@@ -3131,17 +3506,17 @@
     "year": 2025,
     "language": "English",
     "description": "✨ Each Set Contains :\n- 1x Foil promo card (Mega Lucario ex)\n- 1x Oversize promo card (Mega Lucario ex)\n- 1x Figure (Mega Lucario)\n- 5x Booster packs",
-    "image": "images/products/pokemon/Pkm Mega Lucario ex Premium Figure Collection.jpeg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T16:30:18.740Z",
-    "updatedAt": "2026-11-12T16:30:18.740Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Mega Lucario ex Premium Figure Collection.jpeg",
+        "src": "images/products/pokemon/collection box/Mega Lucario ex Premium Figure Collection.jpeg",
         "alt": "Mega Lucario ex Premium Figure Collection"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/Mega Lucario ex Premium Figure Collection.jpeg",
+    "imageAlt": "Mega Lucario ex Premium Figure Collection",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T16:30:18.740Z",
+    "updatedAt": "2026-11-29T15:18:50.923Z"
   },
   {
     "id": "product-e0065eda-30d6-42ea-ae7d-c1d715a37bc1",
@@ -3156,17 +3531,17 @@
     "year": 2024,
     "language": "English",
     "description": "✨ Each blister contains :\n- 3x foil cards featuring Palafin, Baxcalibur, and Garganacl\n- 2x Booster Packs (Scarlet & Violet Base + Obsidian Flames)\n- 1x Metallic Coin",
-    "image": "images/products/pokemon/Pkm Enhanced 2-Pack Blister Pack (Palafin, Baxcalibur & Garganacl).jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T16:21:21.209Z",
-    "updatedAt": "2026-11-12T16:21:21.209Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Enhanced 2-Pack Blister Pack (Palafin, Baxcalibur & Garganacl).jpg",
+        "src": "images/products/pokemon/assorted blister/Enhanced 2-Pack Blister Pack (Palafin, Baxcalibur & Garganacl).jpg",
         "alt": "Enhanced 2-Pack Blister (Palafin, Baxcalibur & Garganacl)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/assorted blister/Enhanced 2-Pack Blister Pack (Palafin, Baxcalibur & Garganacl).jpg",
+    "imageAlt": "Enhanced 2-Pack Blister (Palafin, Baxcalibur & Garganacl)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T16:21:21.209Z",
+    "updatedAt": "2026-11-29T13:38:06.182Z"
   },
   {
     "id": "product-0f5f7324-d6b3-436d-8451-c0ad46098380",
@@ -3181,17 +3556,17 @@
     "year": 2025,
     "language": "English",
     "description": "✨ Sealed in original plastic\n✨ #070/182 [Cosmos Holo]",
-    "image": "images/products/pokemon/Pkm Hops Snorlax.jpeg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T16:17:18.938Z",
-    "updatedAt": "2026-11-12T16:17:18.938Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Hops Snorlax.jpeg",
+        "src": "images/products/pokemon/promo card/Hops Snorlax.jpeg",
         "alt": "Hop's Snorlax Journey Together Stamped"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/promo card/Hops Snorlax.jpeg",
+    "imageAlt": "Hop's Snorlax Journey Together Stamped",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T16:17:18.938Z",
+    "updatedAt": "2026-11-29T16:06:13.357Z"
   },
   {
     "id": "product-23f9bcd9-a6ae-44d0-9f91-621f7a2f17b7",
@@ -3206,77 +3581,77 @@
     "year": 2024,
     "language": "English",
     "description": "✨ Each box contains :\n- 1x full-art foil Iono Supporter card\n- 3x additional foil Iono Supporter cards\n- 65x Iono card sleeves\n- 1x sturdy Iono deck box\n- 1x large metallic Iono coin\n- 2x coin condition markers\n- 6x tournament-ready damage dice\n- 6x Pokémon TCG booster packs\n- 1x Pokémon Trading Card Game Live code card",
-    "image": "images/products/pokemon/Pkm Iono Premium Tournament.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T10:03:28.202Z",
-    "updatedAt": "2026-11-12T10:03:28.202Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Iono Premium Tournament.jpg",
+        "src": "images/products/pokemon/collection box/Iono Premium Tournament.jpg",
         "alt": "Iono Premium Tournament Collection"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/Iono Premium Tournament.jpg",
+    "imageAlt": "Iono Premium Tournament Collection",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T10:03:28.202Z",
+    "updatedAt": "2026-11-29T16:12:51.570Z"
   },
   {
     "id": "product-aba04223-f0c3-4a06-be3b-2aa9b6e9e87a",
-    "name": "Mega Evolutions 1-Pack Checklane Blister (Tyranitar)",
+    "name": "ME01 Mega Evolution 1-Pack Checklane Blister (Tyranitar)",
     "category": "Pokémon",
     "price": 34,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "ME01",
+    "subCategory": "Blister",
     "setNumber": "",
     "year": 2025,
     "language": "English",
-    "description": "✨ Each checklane blister contains:\n- 1x Mega Evolutions (ME01) Booster Pack\n- 3x Promo cards (1x foil Tyranitar + 2x non-foil pre-evolution cards)\n- 1x Collectible Pokémon Coin",
-    "image": "images/products/pokemon/Pkm Mega Evolution 1 Pack Checklane Blister Tyranitar.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T09:57:22.781Z",
-    "updatedAt": "2026-11-12T09:57:22.781Z",
+    "description": "✨ Each checklane blister contains:\n- 1x Mega Evolution (ME01) Booster Pack\n- 3x Promo cards (1x foil Tyranitar + 2x non-foil pre-evolution cards)\n- 1x Collectible Pokémon Coin",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Mega Evolution 1 Pack Checklane Blister Tyranitar.jpg",
+        "src": "images/products/pokemon/ME01/Mega Evolution 1 Pack Checklane Blister Tyranitar.jpg",
         "alt": "Mega Evolutions 1-Pack Checklane Blister (Tyranitar)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/ME01/Mega Evolution 1 Pack Checklane Blister Tyranitar.jpg",
+    "imageAlt": "Mega Evolutions 1-Pack Checklane Blister (Tyranitar)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T09:57:22.781Z",
+    "updatedAt": "2026-11-29T13:17:19.740Z"
   },
   {
     "id": "product-cec8f6b5-40e0-4492-9694-9e46e4e96203",
-    "name": "Mega Evolutions 1-Pack Checklane Blister (Meowscarada)",
+    "name": "ME01 Mega Evolution 1-Pack Checklane Blister (Meowscarada)",
     "category": "Pokémon",
     "price": 28,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "ME01",
+    "subCategory": "Blister",
     "setNumber": "",
     "year": 2025,
     "language": "English",
-    "description": "✨ Each checklane blister contains:\n- 1x Mega Evolutions (ME01) Booster Pack\n- 3x Promo cards (1x foil Meowscarada + 2x non-foil pre-evolution cards)\n- 1x Collectible Pokémon Coin",
-    "image": "images/products/pokemon/Pkm Mega Evolution 1 Pack Checklane Blister Meowscarada.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T09:55:59.664Z",
-    "updatedAt": "2026-11-12T09:57:33.527Z",
+    "description": "✨ Each checklane blister contains:\n- 1x Mega Evolution (ME01) Booster Pack\n- 3x Promo cards (1x foil Meowscarada + 2x non-foil pre-evolution cards)\n- 1x Collectible Pokémon Coin",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Mega Evolution 1 Pack Checklane Blister Meowscarada.jpg",
+        "src": "images/products/pokemon/ME01/Mega Evolution 1 Pack Checklane Blister Meowscarada.jpg",
         "alt": "Mega Evolutions 1-Pack Checklane Blister (Meowscarada)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/ME01/Mega Evolution 1 Pack Checklane Blister Meowscarada.jpg",
+    "imageAlt": "Mega Evolutions 1-Pack Checklane Blister (Meowscarada)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T09:55:59.664Z",
+    "updatedAt": "2026-11-29T13:18:27.616Z"
   },
   {
     "id": "product-309332da-9ab3-403c-bed7-e2af45909bf6",
-    "name": "Destined Rivals 1-Pack Checklane Blister (Skeledirge)",
+    "name": "SV10 Destined Rivals 1-Pack Checklane Blister (Skeledirge)",
     "category": "Pokémon",
     "price": 43,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "SV10",
+    "subCategory": "Blister",
     "setNumber": "",
     "year": 2025,
     "language": "English",
@@ -3291,17 +3666,17 @@
     "imageAlt": "Destined Rivals 1-Pack Checklane Blister (Skeledirge)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T09:47:10.149Z",
-    "updatedAt": "2026-11-29T03:00:23.760Z"
+    "updatedAt": "2026-11-29T10:16:51.954Z"
   },
   {
     "id": "product-f7373317-a0fa-452a-ad67-5933cefa293e",
-    "name": "Destined Rivals 1-Pack Checklane Blister (Togekiss)",
+    "name": "SV10 Destined Rivals 1-Pack Checklane Blister (Togekiss)",
     "category": "Pokémon",
     "price": 43,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "SV10",
+    "subCategory": "Blister",
     "setNumber": "",
     "year": 2025,
     "language": "English",
@@ -3316,32 +3691,32 @@
     "imageAlt": "Destined Rivals 1-Pack Checklane Blister (Togekiss)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T09:44:19.526Z",
-    "updatedAt": "2026-11-29T03:00:40.865Z"
+    "updatedAt": "2026-11-29T10:17:03.763Z"
   },
   {
     "id": "product-51b57212-18a6-42d4-a0e5-703383f1eed0",
-    "name": "Mega Evolutions 3-Pack Blister (Golduck)",
+    "name": "ME01 Mega Evolution 3-Pack Blister (Golduck)",
     "category": "Pokémon",
     "price": 45,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "ME01",
+    "subCategory": "Blister",
     "setNumber": "",
     "year": 2025,
     "language": "English",
-    "description": "✨ Each blister contains:\n- 3x Mega Evolutions (ME01) Booster Pack\n- 1x Golduck",
-    "image": "images/products/pokemon/Pkm Mega Evolutions 3 Pack Blister (Golduck).jpeg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T09:09:58.988Z",
-    "updatedAt": "2026-11-12T09:09:58.988Z",
+    "description": "✨ Each blister contains:\n- 3x Mega Evolution (ME01) Booster Pack\n- 1x Golduck",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Mega Evolutions 3 Pack Blister (Golduck).jpeg",
+        "src": "images/products/pokemon/ME01/Mega Evolution 3 Pack Blister (Golduck).jpeg",
         "alt": "Mega Evolutions 3-Pack Blister (Golduck)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/ME01/Mega Evolution 3 Pack Blister (Golduck).jpeg",
+    "imageAlt": "Mega Evolutions 3-Pack Blister (Golduck)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T09:09:58.988Z",
+    "updatedAt": "2026-11-29T15:53:24.106Z"
   },
   {
     "id": "product-a1a67187-2fcd-49ae-8a54-d77810f914e3",
@@ -3356,17 +3731,17 @@
     "year": 2026,
     "language": "English",
     "description": "✨ 1x Random mini tin\n✨ Each mini tin contains:\n- 2x Booster packs (1x Chaos Rising + 1x Perfect Order)\n- 1x Sticker sheet\n- 1x Pokémon art card",
-    "image": "images/products/pokemon/Pkm Lumiose City Mini Tins.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T08:59:41.203Z",
-    "updatedAt": "2026-11-12T09:34:16.177Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Lumiose City Mini Tins.jpg",
+        "src": "images/products/pokemon/tin/Lumiose City Mini Tins.jpg",
         "alt": "Lumiose City Mini Tin"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/tin/Lumiose City Mini Tins.jpg",
+    "imageAlt": "Lumiose City Mini Tin",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T08:59:41.203Z",
+    "updatedAt": "2026-11-29T15:57:18.707Z"
   },
   {
     "id": "product-df7da132-acb5-40b2-93f2-e1c339953e8a",
@@ -3381,42 +3756,42 @@
     "year": 2026,
     "language": "English",
     "description": "✨ Includes both tins (Mega Gengar ex + Mega Clefable ex)\n✨ Each Mega Moonlit Tin includes:\n- 1x foil promo card featuring Mega Gengar ex or Mega Clefable ex\n- 4x Pokémon TCG booster packs\n- 1x Code card for Pokémon TCG Live",
-    "image": "images/products/pokemon/Pkm Mega Moonlit Tin.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T08:29:14.351Z",
-    "updatedAt": "2026-11-12T09:00:05.161Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Mega Moonlit Tin.jpg",
+        "src": "images/products/pokemon/tin/Mega Moonlit Tin.jpg",
         "alt": "Mega Moonlit Tin (Mega Gengar ex + Mega Clefable ex)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/tin/Mega Moonlit Tin.jpg",
+    "imageAlt": "Mega Moonlit Tin (Mega Gengar ex + Mega Clefable ex)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T08:29:14.351Z",
+    "updatedAt": "2026-11-29T15:57:33.375Z"
   },
   {
     "id": "product-5042e8e3-7954-47aa-87ad-50e2f69554f6",
-    "name": "Mega Evolutions 1-Pack Blister (Drifloon)",
+    "name": "ME01 Mega Evolution 1-Pack Blister (Drifloon)",
     "category": "Pokémon",
     "price": 16,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "ME01",
+    "subCategory": "Blister",
     "setNumber": "",
     "year": 2025,
     "language": "English",
-    "description": "✨ Each blister contains:\n- 1x Mega Evolutions (ME01) Booster Pack\n- 1x Drifloon\n- 1x Collectible Pokémon Coin",
-    "image": "images/products/pokemon/Pkm Mega Evolutions 1 Pack Blister Drifloon.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T08:18:00.715Z",
-    "updatedAt": "2026-11-12T09:44:36.508Z",
+    "description": "✨ Each blister contains:\n- 1x Mega Evolution (ME01) Booster Pack\n- 1x Drifloon\n- 1x Collectible Pokémon Coin",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Mega Evolutions 1 Pack Blister Drifloon.jpg",
+        "src": "images/products/pokemon/ME01/Mega Evolution 1 Pack Blister Drifloon.jpg",
         "alt": "Mega Evolutions 1-Pack Blister (Drifloon)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/ME01/Mega Evolution 1 Pack Blister Drifloon.jpg",
+    "imageAlt": "Mega Evolutions 1-Pack Blister (Drifloon)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T08:18:00.715Z",
+    "updatedAt": "2026-11-29T15:52:46.378Z"
   },
   {
     "id": "product-f98ba7fa-5452-46f7-9767-3c1891d048d7",
@@ -3431,17 +3806,17 @@
     "year": 2024,
     "language": "English",
     "description": "✨ Includes all 4 sets\n✨Each box contains :\n- 1x 60-card World Championships Deck\n- 1x 2024 World Championships booklet\n- 1x 2024 World Championships pin\n- 1x 2024 World Championships coin\n- 1x 2024 World Championships deck box\n- 1x Playmat and poster\n- 1x Code card for Pokémon Trading Card Game Live",
-    "image": "images/products/pokemon/Pkm 2024 Pokémon TCG World Championships Decks.JPG",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T08:10:01.534Z",
-    "updatedAt": "2026-11-12T08:10:01.534Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm 2024 Pokémon TCG World Championships Decks.JPG",
+        "src": "images/products/pokemon/collection box/2024 Pokémon TCG World Championships Decks.JPG",
         "alt": "2024 Pokémon TCG World Championships Decks (Set of 4)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/2024 Pokémon TCG World Championships Decks.JPG",
+    "imageAlt": "2024 Pokémon TCG World Championships Decks (Set of 4)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T08:10:01.534Z",
+    "updatedAt": "2026-11-29T16:03:49.632Z"
   },
   {
     "id": "product-00c86889-f9b4-4925-94a0-c079ef262449",
@@ -3456,21 +3831,21 @@
     "year": 2025,
     "language": "English",
     "description": "✨ Sealed in original plastic\n✨ #070/182",
-    "image": "images/products/pokemon/Pkm Team Rocket Zapdos Destined Rivals Stamped .jpeg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T07:56:21.585Z",
-    "updatedAt": "2026-11-12T08:21:40.216Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Team Rocket Zapdos Destined Rivals Stamped .jpeg",
+        "src": "images/products/pokemon/promo card/Team Rocket Zapdos Destined Rivals Stamped .jpeg",
         "alt": "Team Rocket's Zapdos Destined Rivals Stamped"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/promo card/Team Rocket Zapdos Destined Rivals Stamped .jpeg",
+    "imageAlt": "Team Rocket's Zapdos Destined Rivals Stamped",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T07:56:21.585Z",
+    "updatedAt": "2026-11-29T16:09:55.033Z"
   },
   {
     "id": "product-9056241a-f4cb-4345-be53-2c8295b88012",
-    "name": "Mega Evolutions Booster Sleeve Art Set (4 sleeves)",
+    "name": "Mega Evolution Booster Sleeve Art Set (4 sleeves)",
     "category": "Pokémon",
     "price": 46,
     "currency": "SGD",
@@ -3481,21 +3856,21 @@
     "year": 2025,
     "language": "English",
     "description": "✨ Each art set consist of 1 sleeve from each design. Total 4 sleeves.",
-    "image": "images/products/pokemon/Pkm Mega Evolutions Booster Sleeve Art..jpeg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T05:29:21.159Z",
-    "updatedAt": "2026-11-12T05:29:21.159Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Mega Evolutions Booster Sleeve Art..jpeg",
+        "src": "images/products/pokemon/ME01/Mega Evolution Booster Sleeve Art..jpeg",
         "alt": "Mega Evolutions Booster Sleeve Art Set (4 sleeves)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/ME01/Mega Evolution Booster Sleeve Art..jpeg",
+    "imageAlt": "Mega Evolutions Booster Sleeve Art Set (4 sleeves)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T05:29:21.159Z",
+    "updatedAt": "2026-11-29T15:49:40.339Z"
   },
   {
     "id": "product-2537a5f4-5561-4bda-9466-4323817cf263",
-    "name": "Mega Evolutions Booster Sleeve",
+    "name": "Mega Evolution Booster Sleeve",
     "category": "Pokémon",
     "price": 11.5,
     "currency": "SGD",
@@ -3506,21 +3881,21 @@
     "year": 2025,
     "language": "English",
     "description": "✨ 1 single sleeve (random art).",
-    "image": "images/products/pokemon/Pkm Mega Evolutions Booster Sleeve Art..jpeg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T05:27:39.965Z",
-    "updatedAt": "2026-11-12T05:28:04.606Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Mega Evolutions Booster Sleeve Art..jpeg",
+        "src": "images/products/pokemon/ME01/Mega Evolution Booster Sleeve Art..jpeg",
         "alt": "Mega Evolutions Booster Sleeve"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/ME01/Mega Evolution Booster Sleeve Art..jpeg",
+    "imageAlt": "Mega Evolutions Booster Sleeve",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T05:27:39.965Z",
+    "updatedAt": "2026-11-29T15:49:51.482Z"
   },
   {
     "id": "product-eeae566b-13ae-4933-bebe-cadae306ea70",
-    "name": "Mega Evolutions Booster Pack Art Set (4 packs)",
+    "name": "Mega Evolution Booster Pack Art Set (4 packs)",
     "category": "Pokémon",
     "price": 44,
     "currency": "SGD",
@@ -3531,21 +3906,21 @@
     "year": 2025,
     "language": "English",
     "description": "✨ Each art set consist of 1 pack from each design. Total 4 packs.",
-    "image": "images/products/pokemon/Pkm Mega Evolutions Booster Pack Art.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T05:17:13.462Z",
-    "updatedAt": "2026-11-12T05:29:32.916Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Mega Evolutions Booster Pack Art.jpg",
+        "src": "images/products/pokemon/ME01/Mega Evolution Booster Pack Art.jpg",
         "alt": "Mega Evolutions Booster Pack Art Set (4 packs)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/ME01/Mega Evolution Booster Pack Art.jpg",
+    "imageAlt": "Mega Evolutions Booster Pack Art Set (4 packs)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T05:17:13.462Z",
+    "updatedAt": "2026-11-29T15:50:08.310Z"
   },
   {
     "id": "product-d3c21a05-ee01-4517-b67d-1fdf7b73bb17",
-    "name": "Mega Evolutions Booster Pack",
+    "name": "Mega Evolution Booster Pack",
     "category": "Pokémon",
     "price": 11,
     "currency": "SGD",
@@ -3556,17 +3931,17 @@
     "year": 2025,
     "language": "English",
     "description": "✨ 1 single pack (random art).",
-    "image": "images/products/pokemon/Pkm Mega Evolutions Booster Pack Art.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T05:14:55.248Z",
-    "updatedAt": "2026-11-12T05:27:51.494Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Mega Evolutions Booster Pack Art.jpg",
+        "src": "images/products/pokemon/ME01/Mega Evolution Booster Pack Art.jpg",
         "alt": "Mega Evolutions Booster Pack"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/ME01/Mega Evolution Booster Pack Art.jpg",
+    "imageAlt": "Mega Evolutions Booster Pack",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T05:14:55.248Z",
+    "updatedAt": "2026-11-29T15:50:14.283Z"
   },
   {
     "id": "product-ea1ffbb5-a486-4649-b4e9-140bfa0fe609",
@@ -3581,17 +3956,17 @@
     "year": 2024,
     "language": "English",
     "description": "✨ Each Booster Bundle contains :\n- 6x Shrouded Fable (SV6.5) Booster Packs",
-    "image": "images/products/pokemon/Pkm Shrouded Fable Booster Bundle.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T04:58:17.714Z",
-    "updatedAt": "2026-11-12T04:58:17.714Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Shrouded Fable Booster Bundle.jpg",
+        "src": "images/products/pokemon/SV6.5/Shrouded Fable Booster Bundle.jpg",
         "alt": "Shrouded Fable Booster Bundle"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/SV6.5/Shrouded Fable Booster Bundle.jpg",
+    "imageAlt": "Shrouded Fable Booster Bundle",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T04:58:17.714Z",
+    "updatedAt": "2026-11-29T15:38:26.981Z"
   },
   {
     "id": "product-83eb48e5-afe6-46e6-a59f-0acec2d2bb20",
@@ -3606,17 +3981,17 @@
     "year": 2024,
     "language": "English",
     "description": "✨ The Pokémon TCG: Scarlet & Violet - Shrouded Fable Elite Trainer Box includes:\n- 9x Pokémon TCG: Scarlet & Violet Shrouded Fable booster packs\n- 1x full-art foil promo card featuring Pecharunt\n- 65x card sleeves featuring Okidogi, Munkidori, and Fezandipiti\n- 45x Pokémon TCG Energy cards\n-  A player’s guide to the Scarlet & Violet—Shrouded Fable expansion\n- 6x damage-counter dice\n- 1x competition-legal coin-flip die\n- 2x plastic condition markers\n- A collector’s box to hold everything, with 4 dividers to keep it organized\n- A code card for Pokémon Trading Card Game Live",
-    "image": "images/products/pokemon/Pkm Shrouded Fable ETB.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T04:49:21.207Z",
-    "updatedAt": "2026-11-12T04:49:55.123Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Shrouded Fable ETB.jpg",
+        "src": "images/products/pokemon/SV6.5/Shrouded Fable ETB.jpg",
         "alt": "Shrouded Fable Elite Trainer Box"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/SV6.5/Shrouded Fable ETB.jpg",
+    "imageAlt": "Shrouded Fable Elite Trainer Box",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T04:49:21.207Z",
+    "updatedAt": "2026-11-29T15:37:41.613Z"
   },
   {
     "id": "product-e740fcc9-d88c-40e4-8a6f-a6d36d1555f8",
@@ -3631,17 +4006,17 @@
     "year": 2024,
     "language": "English",
     "description": "✨ Each display contains 10x Shrouded Fable (SV6.5) mini tins",
-    "image": "images/products/pokemon/Pkm Shrouded Fable Mini Tin Display.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T04:38:24.209Z",
-    "updatedAt": "2026-11-12T09:00:51.426Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Shrouded Fable Mini Tin Display.jpg",
+        "src": "images/products/pokemon/tin/Shrouded Fable Mini Tin Display.jpg",
         "alt": "Shrouded Fable Mini Tin Display"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/tin/Shrouded Fable Mini Tin Display.jpg",
+    "imageAlt": "Shrouded Fable Mini Tin Display",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T04:38:24.209Z",
+    "updatedAt": "2026-11-29T15:57:51.103Z"
   },
   {
     "id": "product-0ac8a927-09c8-4f03-b210-fe1b8f346c49",
@@ -3656,17 +4031,17 @@
     "year": 2024,
     "language": "",
     "description": "✨ Total 2 boxes : 1x Kingdra Ex + Greninja Ex Illustration Collection Set\n✨ Each box contains :\n- 1x full-art foil promo card featuring Kingdra ex or Greninja ex\n- 2x foil cards featuring either Horsea and Seadra, or Froakie and Frogadier\n- 5x Pokémon TCG: Scarlet & Violet—Shrouded Fable booster packs\n- A code card for Pokémon Trading Card Game Live",
-    "image": "images/products/pokemon/Pkm Shrouded Fable Kingdra + Greninja Ex Illustration Collection Set.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T04:29:42.451Z",
-    "updatedAt": "2026-11-12T04:29:42.451Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Shrouded Fable Kingdra + Greninja Ex Illustration Collection Set.jpg",
+        "src": "images/products/pokemon/SV6.5/Shrouded Fable Kingdra + Greninja Ex Illustration Collection Set.jpg",
         "alt": "Shrouded Fable Kingdra & Greninja Ex Illustration Collection Set"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/SV6.5/Shrouded Fable Kingdra + Greninja Ex Illustration Collection Set.jpg",
+    "imageAlt": "Shrouded Fable Kingdra & Greninja Ex Illustration Collection Set",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T04:29:42.451Z",
+    "updatedAt": "2026-11-29T15:38:11.994Z"
   },
   {
     "id": "product-25fdd247-ed15-461f-9e7f-e60497b4da34",
@@ -3681,17 +4056,17 @@
     "year": 2023,
     "language": "English",
     "description": "✨ Each blister contains:\n- 1x Scarlet & Violet Paldea Evolved (SV02) Booster Pack\n- 1x Foiled Dondozo\n- 1x Tatsugiri\n- 1x Collectible Pokémon Coin",
-    "image": "images/products/pokemon/Pkm Paldea Evolved 1 Pack Checklane Blister (Dondozo).jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T04:18:00.457Z",
-    "updatedAt": "2026-11-12T04:18:00.457Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Paldea Evolved 1 Pack Checklane Blister (Dondozo).jpg",
+        "src": "images/products/pokemon/SV02/Paldea Evolved 1 Pack Checklane Blister (Dondozo).jpg",
         "alt": "Paldea Evolved 1-Pack Checklane Blister (Dondozo)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/SV02/Paldea Evolved 1 Pack Checklane Blister (Dondozo).jpg",
+    "imageAlt": "Paldea Evolved 1-Pack Checklane Blister (Dondozo)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T04:18:00.457Z",
+    "updatedAt": "2026-11-29T16:00:11.150Z"
   },
   {
     "id": "product-461b1759-57f5-45a8-a5b5-873b2d4134d9",
@@ -3706,17 +4081,17 @@
     "year": 2023,
     "language": "English",
     "description": "✨ Each blister contains:\n- 1x Scarlet & Violet Paldea Evolved (SV02) Booster Pack\n- 1x Foiled Armarouge\n- 1x Charcadet\n- 1x Collectible Pokémon Coin",
-    "image": "images/products/pokemon/Pkm Paldea Evolved 1 Pack Checklane Blister (Armarouge).jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T03:59:06.915Z",
-    "updatedAt": "2026-11-12T03:59:06.915Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Paldea Evolved 1 Pack Checklane Blister (Armarouge).jpg",
+        "src": "images/products/pokemon/SV02/Paldea Evolved 1 Pack Checklane Blister (Armarouge).jpg",
         "alt": "Paldea Evolved 1-Pack Checklane Blister (Armarouge)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/SV02/Paldea Evolved 1 Pack Checklane Blister (Armarouge).jpg",
+    "imageAlt": "Paldea Evolved 1-Pack Checklane Blister (Armarouge)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T03:59:06.915Z",
+    "updatedAt": "2026-11-29T15:59:57.971Z"
   },
   {
     "id": "product-4f919784-c27f-48f1-ba8a-cab544b044f2",
@@ -3731,17 +4106,17 @@
     "year": 2024,
     "language": "English",
     "description": "✨Contains :\n- 1x Eraser (Bellibolt)\n- 1x Temporal Forces booster pack\n- 1x Twilight Masquerade booster pack",
-    "image": "images/products/pokemon/Pkm Back To School Eraser Blister 2024.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T03:38:35.837Z",
-    "updatedAt": "2026-11-12T04:51:55.610Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Back To School Eraser Blister 2024.jpg",
+        "src": "images/products/pokemon/assorted blister/Back To School Eraser Blister 2024.jpg",
         "alt": "Back To School Eraser Blister"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/assorted blister/Back To School Eraser Blister 2024.jpg",
+    "imageAlt": "Back To School Eraser Blister",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T03:38:35.837Z",
+    "updatedAt": "2026-11-29T16:03:12.192Z"
   },
   {
     "id": "product-e9972b52-8621-42e4-85c2-989decb33691",
@@ -3756,17 +4131,17 @@
     "year": 2024,
     "language": "English",
     "description": "✨ Each blister contains:\n- 1x Scarlet & Violet Stella Crown (SV07) Booster Pack\n- 1x Cosmos Holo Koraidon\n- 1x Great Tusk\n- 1x Collectible Pokémon Coin",
-    "image": "images/products/pokemon/Pkm Stella Crown 1 Pack Checklane Blister (Koraidon).jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T03:33:15.312Z",
-    "updatedAt": "2026-11-12T03:33:15.312Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Stella Crown 1 Pack Checklane Blister (Koraidon).jpg",
+        "src": "images/products/pokemon/SV07/Stella Crown 1 Pack Checklane Blister (Koraidon).jpg",
         "alt": "Stella Crown 1-Pack Checklane Blister Koraidon)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/SV07/Stella Crown 1 Pack Checklane Blister (Koraidon).jpg",
+    "imageAlt": "Stella Crown 1-Pack Checklane Blister Koraidon)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T03:33:15.312Z",
+    "updatedAt": "2026-11-29T16:11:15.914Z"
   },
   {
     "id": "product-e5402566-f232-4365-98c4-1aaa548d6e09",
@@ -3781,17 +4156,17 @@
     "year": 2024,
     "language": "English",
     "description": "✨ Each blister contains:\n- 1x Scarlet & Violet Stella Crown (SV07) Booster Pack\n- 1x Cosmos Holo Iron Thorns\n- 1x Iron Hands\n- 1x Iron Valiant.\n- 1x Collectible Pokémon Coin",
-    "image": "images/products/pokemon/Pkm Stella Crown 1 Pack  Checklane Blister (Iron Thorns).jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T03:20:48.979Z",
-    "updatedAt": "2026-11-12T03:34:16.978Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Stella Crown 1 Pack  Checklane Blister (Iron Thorns).jpg",
+        "src": "images/products/pokemon/SV07/Stella Crown 1 Pack  Checklane Blister (Iron Thorns).jpg",
         "alt": "Stella Crown 1-Pack  Checklane Blister (Iron Thorns)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/SV07/Stella Crown 1 Pack  Checklane Blister (Iron Thorns).jpg",
+    "imageAlt": "Stella Crown 1-Pack  Checklane Blister (Iron Thorns)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T03:20:48.979Z",
+    "updatedAt": "2026-11-29T16:10:35.777Z"
   },
   {
     "id": "product-ac1ef396-4058-4d32-89f5-5774b385aef5",
@@ -3806,42 +4181,42 @@
     "year": 2024,
     "language": "English",
     "description": "✨ Each blister contains:\n- 1x Scarlet & Violet Stella Crown (SV07) Booster Pack\n- 1x Foiled Horsea\n- 1x Collectible Pokémon coin",
-    "image": "images/products/pokemon/Pkm Stella Crown 1 Pack Blister (Horsea).jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T03:07:52.524Z",
-    "updatedAt": "2026-11-12T09:45:22.458Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Stella Crown 1 Pack Blister (Horsea).jpg",
+        "src": "images/products/pokemon/SV07/Stella Crown 1 Pack Blister (Horsea).jpg",
         "alt": "Stella Crown 1-Pack Blister (Horsea)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/SV07/Stella Crown 1 Pack Blister (Horsea).jpg",
+    "imageAlt": "Stella Crown 1-Pack Blister (Horsea)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T03:07:52.524Z",
+    "updatedAt": "2026-11-29T16:10:54.728Z"
   },
   {
     "id": "product-1ba16fdc-056c-4727-b161-80bf5ac17f6a",
-    "name": "Astral Radiance 1-Pack Blister (Oricorio)",
+    "name": "SS10 Astral Radiance 1-Pack Blister (Oricorio)",
     "category": "Pokémon",
-    "price": 22,
+    "price": 19,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "SS10",
+    "subCategory": "Blister",
     "setNumber": "",
     "year": 2022,
     "language": "English",
     "description": "✨ Each blister contains:\n- 1x Sword & Shield Astral Radiance (SS10) Booster Pack\n- 1x Foiled Oricorio\n- 1x Collectible Pokémon Coin",
-    "image": "images/products/pokemon/Pkm Astral Radiance 1 Pack Blister (Oricorio)jpg.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T02:57:19.177Z",
-    "updatedAt": "2026-11-12T03:35:20.814Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Astral Radiance 1 Pack Blister (Oricorio)jpg.jpg",
+        "src": "images/products/pokemon/SS10/Astral Radiance 1 Pack Blister Oricorio.jpg",
         "alt": "Astral Radiance 1-Pack Blister (Oricorio)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/SS10/Astral Radiance 1 Pack Blister Oricorio.jpg",
+    "imageAlt": "Astral Radiance 1-Pack Blister (Oricorio)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T02:57:19.177Z",
+    "updatedAt": "2026-11-29T10:01:51.710Z"
   },
   {
     "id": "product-5e039ccb-610f-4fe0-b170-bbb3ac5fef83",
@@ -3856,17 +4231,17 @@
     "year": 2025,
     "language": "English",
     "description": "✨ Each box contains :\n- 1x Foil promo card (Venusaur ex)\n- 1x Foil promo card (Blastoise ex)\n- 1x Oversize foil card (Venusaur ex)\n- 10x Booster packs (5x Stellar Crown + 5x Surging Sparks)",
-    "image": "images/products/pokemon/Pkm Venusaur Ex & Blastoise ex Premium.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-11T22:07:42.624Z",
-    "updatedAt": "2026-11-11T22:07:42.624Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Venusaur Ex & Blastoise ex Premium.jpg",
+        "src": "images/products/pokemon/collection box/Venusaur Ex & Blastoise ex Premium.jpg",
         "alt": "Venusaur Ex & Blastoise ex Premium Collection"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/Venusaur Ex & Blastoise ex Premium.jpg",
+    "imageAlt": "Venusaur Ex & Blastoise ex Premium Collection",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-11T22:07:42.624Z",
+    "updatedAt": "2026-11-29T15:29:40.454Z"
   },
   {
     "id": "product-0ec76b91-9061-4fb6-9caf-b9c61a98442f",
@@ -3881,17 +4256,17 @@
     "year": 2025,
     "language": "English",
     "description": "✨ Each box contains :\n- 1x Foil promo (Blaziken ex)\n- 1x Oversize foil card (Blaziken ex)\n- 6x Booster packs (3x Destined Rivals + 3x Journey Together)",
-    "image": "images/products/pokemon/Pkm Blaziken ex Special Collection.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-11T22:03:26.951Z",
-    "updatedAt": "2026-11-11T22:03:26.951Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Blaziken ex Special Collection.jpg",
+        "src": "images/products/pokemon/collection box/Blaziken ex Special Collection.jpg",
         "alt": "Blaziken Ex Special Collection"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/Blaziken ex Special Collection.jpg",
+    "imageAlt": "Blaziken Ex Special Collection",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-11T22:03:26.951Z",
+    "updatedAt": "2026-11-29T15:17:13.640Z"
   },
   {
     "id": "product-7d9621ed-efe7-4523-bcbc-a50b90079ff6",
@@ -3906,67 +4281,67 @@
     "year": 2025,
     "language": "English",
     "description": "✨Each box contains :\n- 1x Foil promo (Salamence ex)\n- 1x Foil promo (Reshiram ex)\n- 1x Oversize foil card (Salamence ex)\n- 10x Booster packs (5x Destined Rivals + 5x Surging Sparks)",
-    "image": "images/products/pokemon/Pkm Salamence ex & Reshiram ex Premium Collection.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-11T21:49:15.739Z",
-    "updatedAt": "2026-11-11T21:49:15.739Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Salamence ex & Reshiram ex Premium Collection.jpg",
+        "src": "images/products/pokemon/collection box/Salamence ex & Reshiram ex Premium Collection.jpg",
         "alt": "Salamence ex & Reshiram ex Premium Collection"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/Salamence ex & Reshiram ex Premium Collection.jpg",
+    "imageAlt": "Salamence ex & Reshiram ex Premium Collection",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-11T21:49:15.739Z",
+    "updatedAt": "2026-11-29T15:28:12.005Z"
   },
   {
     "id": "product-1ae93da8-cfd4-4cf9-bd8f-eb26e646ccd5",
-    "name": "Team Rocket’s Moltres ex Ultra-Premium Collection",
+    "name": "Team Rocket’s Moltres ex UPC",
     "category": "Pokémon",
     "price": 410,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "UPC",
+    "subCategory": "Ultra Premium Collection",
     "setNumber": "",
     "year": 2025,
     "language": "English",
     "description": "✨Each box contains :\n- 3 foil cards featuring Team Rocket's Moltres ex, each with different art \n- 6 damage-counter dice \n- 1 competition-legal coin-flip die \n- 1 playmat \n- 2 condition markers \n- 1 deck box \n- 18 Pokémon TCG booster packs \n- 1 metallic coin",
-    "image": "images/products/pokemon/Pkm  Team Rockets Moltres ex Ultra-Premium Collection.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-11T21:44:09.740Z",
-    "updatedAt": "2026-11-11T22:10:11.678Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm  Team Rockets Moltres ex Ultra-Premium Collection.jpg",
+        "src": "images/products/pokemon/collection box/Team Rockets Moltres ex Ultra-Premium Collection.jpg",
         "alt": "Team Rocket’s Moltres ex Ultra-Premium Collection"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/Team Rockets Moltres ex Ultra-Premium Collection.jpg",
+    "imageAlt": "Team Rocket’s Moltres ex Ultra-Premium Collection",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-11T21:44:09.740Z",
+    "updatedAt": "2026-11-29T15:29:08.129Z"
   },
   {
     "id": "product-64da1c48-3a94-40e5-934e-93d53a072d1d",
-    "name": "Terapagos Ex Ultra Premium Collection",
+    "name": "Terapagos ex UPC",
     "category": "Pokémon",
     "price": 320,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "UPC",
+    "subCategory": "Ultra Premium Collection",
     "setNumber": "",
     "year": 2024,
     "language": "English",
     "description": "✨Each box contains :\n- 1 foil promo card featuring Terapagos ex\n- 1 foil promo card featuring Lapras ex\n- 1 foil promo card featuring Cinderace ex\n- 8 foil Basic Energy cards\n- 1 magnetic 3-card protector with base\n- 1 playmat\n- 1 deck box\n- 1 metallic coin\n- 6 damage-counter dice\n- 2 condition markers\n- 18 Pokémon TCG booster packs",
-    "image": "images/products/pokemon/Pkm Terapagos Ex Ultra Premium.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-11T21:40:31.192Z",
-    "updatedAt": "2026-11-11T22:10:21.397Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Terapagos Ex Ultra Premium.jpg",
+        "src": "images/products/pokemon/collection box/Terapagos Ex Ultra Premium.jpg",
         "alt": "Terapagos Ex Ultra Premium Collection"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/Terapagos Ex Ultra Premium.jpg",
+    "imageAlt": "Terapagos Ex Ultra Premium Collection",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-11T21:40:31.192Z",
+    "updatedAt": "2026-11-29T15:41:04.120Z"
   },
   {
     "id": "product-8f31a344-5b8a-457f-9f92-96c79676ad83",
@@ -3981,17 +4356,17 @@
     "year": 2025,
     "language": "English",
     "description": "✨Each box contains :\n- 1x Foil promo card (Mega Latias ex)\n- 1x Oversize lenticular promo card (Mega Latias ex)\n- 4x Booster Packs (2x Mega Evolution Base + 2x Destined Rivals)",
-    "image": "images/products/pokemon/Pkm Mega Latias EX Box.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-11T21:36:33.522Z",
-    "updatedAt": "2026-11-11T22:10:33.204Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Mega Latias EX Box.jpg",
+        "src": "images/products/pokemon/collection box/Mega Latias EX Box.jpg",
         "alt": "Mega Latias Ex Box"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/Mega Latias EX Box.jpg",
+    "imageAlt": "Mega Latias Ex Box",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-11T21:36:33.522Z",
+    "updatedAt": "2026-11-29T15:18:23.115Z"
   },
   {
     "id": "product-0d33ef18-53a3-40d9-bd94-bf9dca0c5354",
@@ -4006,21 +4381,21 @@
     "year": 2024,
     "language": "English",
     "description": "✨ Each set contains :\n- 1x Foil Houndstone ex\n- 1x Foil Greavard\n- 1x Oversize Foil Houndstone ex \n- 4x Booster Packs\n- 1x Code Card",
-    "image": "images/products/pokemon/Pkm Houndstone Ex Box.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-11T21:31:27.605Z",
-    "updatedAt": "2026-11-11T22:10:43.973Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Houndstone Ex Box.jpg",
+        "src": "images/products/pokemon/collection box/Houndstone Ex Box.jpg",
         "alt": "Houndstone Ex Box"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/Houndstone Ex Box.jpg",
+    "imageAlt": "Houndstone Ex Box",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-11T21:31:27.605Z",
+    "updatedAt": "2026-11-29T15:17:35.747Z"
   },
   {
     "id": "product-7bcaf3b8-78d8-449f-a9b3-41e3a7061582",
-    "name": "Scarlet & Violet 3 Pack Blister (Dondozo)",
+    "name": "Scarlet & Violet 3-Pack Blister (Dondozo)",
     "category": "Pokémon",
     "price": 34,
     "currency": "SGD",
@@ -4031,17 +4406,17 @@
     "year": 2023,
     "language": "English",
     "description": "✨Each Set Contains:\n- 1x Foil promo card (Dondozo)\n- 3x Booster packs (Scarlet & Violet Base)",
-    "image": "images/products/pokemon/Pkm Dondozo Blister.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-11T21:25:19.650Z",
-    "updatedAt": "2026-11-11T21:25:19.650Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Dondozo Blister.jpg",
+        "src": "images/products/pokemon/SV01/Dondozo 3-Pack Blister.jpg",
         "alt": "Scarlet & Violet 3 Pack Blister (Dondozo)"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/SV01/Dondozo 3-Pack Blister.jpg",
+    "imageAlt": "Scarlet & Violet 3 Pack Blister (Dondozo)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-11T21:25:19.650Z",
+    "updatedAt": "2026-11-29T15:02:17.172Z"
   },
   {
     "id": "product-4c98ffc4-61ab-4261-ab77-80670b62e68d",
@@ -4056,42 +4431,42 @@
     "year": 2025,
     "language": "English",
     "description": "✨Each box contains :\n- 1x Foil promo card (Mega Venusaur ex)\n- 1x Oversize lenticular promo card (Mega Venusaur ex)\n- 1x Tech sticker (Mega Venusaur)\n- 8x Booster Packs (2x Mega Evolution Base + 3x Destined Rivals + 3x Journey Together)",
-    "image": "images/products/pokemon/Pkm Mega Venusaur EX Premium Collection.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-11T21:19:55.447Z",
-    "updatedAt": "2026-11-11T22:10:55.295Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Mega Venusaur EX Premium Collection.jpg",
+        "src": "images/products/pokemon/collection box/Mega Venusaur EX Premium Collection.jpg",
         "alt": "Mega Venusaur Ex Premium Collection"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/Mega Venusaur EX Premium Collection.jpg",
+    "imageAlt": "Mega Venusaur Ex Premium Collection",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-11T21:19:55.447Z",
+    "updatedAt": "2026-11-29T15:19:17.707Z"
   },
   {
     "id": "product-fc322b52-14d0-47b3-8403-4bd99db4041f",
-    "name": "Pokémon Day 2026 Collection",
+    "name": "Pokemon Day 2026 Collection",
     "category": "Pokémon",
     "price": 60,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Collection",
+    "subCategory": "Pokemon Day",
     "setNumber": "",
     "year": 2026,
     "language": "English",
     "description": "✨Each box contains :\n- 1x Foil promo card (Pikachu with a Pokémon Day stamp)\n- 1x Pokémon coin\n- 3x Booster Packs",
-    "image": "images/products/pokemon/Pkm Pokemon Day Collection 2026.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-11T21:16:40.233Z",
-    "updatedAt": "2026-11-11T22:11:14.311Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Pokemon Day Collection 2026.jpg",
+        "src": "images/products/pokemon/collection box/Pokemon Day Collection 2026.jpg",
         "alt": "Pokémon Day 2026 Collection"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/Pokemon Day Collection 2026.jpg",
+    "imageAlt": "Pokémon Day 2026 Collection",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-11T21:16:40.233Z",
+    "updatedAt": "2026-11-29T15:27:27.638Z"
   },
   {
     "id": "product-bd21c514-647d-4e29-8396-4db307405fae",
@@ -4106,17 +4481,17 @@
     "year": 2025,
     "language": "English",
     "description": "✨Each box contains :\n- 1x Foil promo card (Mega Kangaskhan ex)\n- 1x Oversize lenticular promo card (Mega Kangaskhan ex)\n- 4x Booster Packs (2x Mega Evolution Base + 2x Journey Together)",
-    "image": "images/products/pokemon/Pkm Mega Kangaskhan EX Box.jpeg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-11T21:10:44.499Z",
-    "updatedAt": "2026-11-11T22:11:24.569Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Mega Kangaskhan EX Box.jpeg",
+        "src": "images/products/pokemon/collection box/Mega Kangaskhan EX Box.jpeg",
         "alt": "Mega Kangaskhan Ex Box"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/Mega Kangaskhan EX Box.jpeg",
+    "imageAlt": "Mega Kangaskhan Ex Box",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-11T21:10:44.499Z",
+    "updatedAt": "2026-11-29T15:18:02.968Z"
   },
   {
     "id": "product-8e08e6c5-cc1a-4022-b5f2-0c8ff8c5e591",
@@ -4745,53 +5120,53 @@
   },
   {
     "id": "product-cf4a5f4e-5ef5-4383-92ef-792a00b4cc63",
-    "name": "Premium Poster Collection Gardevoir",
+    "name": "Ascended Heroes Premium Poster Collection (Gardevoir)",
     "category": "Pokémon",
     "price": 200,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Ascended Heroes",
+    "subCategory": "ME2.5",
     "setNumber": "",
     "year": 2026,
     "language": "English",
     "description": "✨Each set contains :\n- 1 foil promo card featuring Mega Lucario ex or Mega Gardevoir ex\n- 1 double-sided poster, 26.875\" × 39\"\n- 10 Pokémon TCG: Mega Evolution—Ascended Heroes booster packs\n- A code card for Pokémon TCG Live",
-    "image": "images/products/pokemon/Pkm_Ascended Heroes Premium Poster Collection Gardevoir.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-10T10:11:46.770Z",
-    "updatedAt": "2026-11-11T03:52:17.672Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm_Ascended Heroes Premium Poster Collection Gardevoir.jpg",
+        "src": "images/products/pokemon/ME2.5/Ascended Heroes Premium Poster Collection Gardevoir.jpg",
         "alt": "Premium Poster Collection Gardevoir"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/ME2.5/Ascended Heroes Premium Poster Collection Gardevoir.jpg",
+    "imageAlt": "Premium Poster Collection Gardevoir",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-10T10:11:46.770Z",
+    "updatedAt": "2026-11-29T15:33:04.191Z"
   },
   {
     "id": "product-1291d6bc-29c3-44b0-bedc-086b46ff22cc",
-    "name": "Premium Poster Collection Lucario",
+    "name": "Ascended Heroes Premium Poster Collection (Lucario)",
     "category": "Pokémon",
     "price": 210,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Ascended Heroes",
+    "subCategory": "ME2.5",
     "setNumber": "",
     "year": 2026,
     "language": "English",
     "description": "✨Each set contains :\n- 1 foil promo card featuring Mega Lucario ex or Mega Gardevoir ex\n- 1 double-sided poster, 26.875\" × 39\"\n- 10 Pokémon TCG: Mega Evolution—Ascended Heroes booster packs\n- A code card for Pokémon TCG Live",
-    "image": "images/products/pokemon/Pkm_Ascended Heroes Premium Poster Collection Lucario.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-10T09:32:33.913Z",
-    "updatedAt": "2026-11-11T22:14:21.751Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm_Ascended Heroes Premium Poster Collection Lucario.jpg",
+        "src": "images/products/pokemon/ME2.5/Ascended Heroes Premium Poster Collection Lucario.jpg",
         "alt": "Premium Poster Collection Lucario"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/ME2.5/Ascended Heroes Premium Poster Collection Lucario.jpg",
+    "imageAlt": "Premium Poster Collection Lucario",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-10T09:32:33.913Z",
+    "updatedAt": "2026-11-29T15:33:38.620Z"
   },
   {
     "id": "product-810434a9-52a3-45f2-addd-25b82e9a0a1c",
@@ -4870,28 +5245,28 @@
   },
   {
     "id": "product-423e6d18-8c5e-43c7-8f3f-b4e47e2e5fd6",
-    "name": "Mega Charizard X ex Ultra Premium Collection",
+    "name": "Mega Charizard X ex UPC",
     "category": "Pokémon",
     "price": 330,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "UPC",
+    "subCategory": "Ultra Premium Collection",
     "setNumber": "",
     "year": 2025,
     "language": "English",
     "description": "✨Each set contains :\n- 1x Foil promo card (Mega Charizard X EX)\n- 1x Foil promo card (Oricorio EX)\n- 65x Card sleeves (Mega Charizard X)\n- 1x Playmat (Mega Charizard X)\n- 1x Deck box (Mega Charizard X)\n- 1x Metal coin (Mega Charizard X)\n- 6x Damage-counter dice\n- 18x Pokémon TCG booster packs",
-    "image": "images/products/pokemon/Pkm_Mega Charizard X ex Ultra Premium Collection.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-09T20:12:43.430Z",
-    "updatedAt": "2026-11-11T22:11:56.546Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm_Mega Charizard X ex Ultra Premium Collection.jpg",
+        "src": "images/products/pokemon/collection box/Mega Charizard X ex Ultra Premium Collection.jpg",
         "alt": "Mega Charizard X ex Ultra Premium Collection"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/Mega Charizard X ex Ultra Premium Collection.jpg",
+    "imageAlt": "Mega Charizard X ex Ultra Premium Collection",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-09T20:12:43.430Z",
+    "updatedAt": "2026-11-29T15:30:15.447Z"
   },
   {
     "id": "product-98f716af-0e57-4649-8f8a-cc15318e725b",
@@ -4906,17 +5281,17 @@
     "year": 2026,
     "language": "English",
     "description": "✨ Each set contains : \n- 1x Foil promo card (Mega Zygarde Ex)\n- 1x Oversize lenticular promo card (Nega Zygarde Ex)\n- 1x Tech sticker\n- 8x Booster Packs",
-    "image": "images/products/pokemon/Pkm_Mega Zygarde_Ex_Premium_Collection.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-09T20:01:34.749Z",
-    "updatedAt": "2026-11-11T03:53:54.133Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm_Mega Zygarde_Ex_Premium_Collection.jpg",
+        "src": "images/products/pokemon/collection box/Mega Zygarde Ex Premium Collection.jpg",
         "alt": "Mega Zygarde Ex Premium Collection"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/collection box/Mega Zygarde Ex Premium Collection.jpg",
+    "imageAlt": "Mega Zygarde Ex Premium Collection",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-09T20:01:34.749Z",
+    "updatedAt": "2026-11-29T15:30:38.119Z"
   },
   {
     "id": "product-6d30642e-9da7-46d1-b291-60598b7392fe",
