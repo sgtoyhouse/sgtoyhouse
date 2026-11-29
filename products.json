@@ -1,7 +1,107 @@
 [
   {
+    "id": "product-34d1f910-6d35-4a5b-9b5b-cd8e597a0a7e",
+    "name": "SV04 Paradox Rift 3 Pack Blister Cetitan",
+    "category": "Pokémon",
+    "price": 40,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Blister",
+    "setNumber": "",
+    "year": 2023,
+    "language": "English",
+    "description": "✨ Each blister includes:\n• 3 Scarlet & Violet Paradox Rift booster packs, each containing 10 game cards and 1 Basic Energy.\n• 1 Foil promo card featuring Cetitan (Scarlet & Violet Black Star Promo #063)\n• 1 Code Card. A digital code card for Pokémon TCG Live.",
+    "images": [
+      {
+        "src": "images/products/pokemon/SV04/Paradox Rift 3 Pack Blister Cetitan.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/SV04/Paradox Rift 3 Pack Blister Cetitan.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T09:46:47.617Z",
+    "updatedAt": "2026-11-29T09:46:47.617Z"
+  },
+  {
+    "id": "product-b6aae880-9328-49b3-86db-dfb51905540d",
+    "name": "SV04 Paradox Rift 3 Pack Blister Arctibax",
+    "category": "Pokémon",
+    "price": 40,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Blister",
+    "setNumber": "",
+    "year": 2023,
+    "language": "English",
+    "description": "✨ Each blister includes:\n• 3 Scarlet & Violet Paradox Rift booster packs, each containing 10 game cards and 1 Basic Energy.\n• 1 Promo Card. A foil Black Star promo card featuring Arctibax (SVP 064).\n• 1 Code Card. A digital code card for Pokémon TCG Live.",
+    "images": [
+      {
+        "src": "images/products/pokemon/SV04/Paradox Rift 3 Pack Blister Arctibax.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/SV04/Paradox Rift 3 Pack Blister Arctibax.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T09:44:48.462Z",
+    "updatedAt": "2026-11-29T09:44:48.462Z"
+  },
+  {
+    "id": "product-2eee4331-6f39-4d4a-b1b0-06630c3f5cb5",
+    "name": "SV04 Paradox Rift 1 Pack Blister Pineco",
+    "category": "Pokémon",
+    "price": 15,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Blister",
+    "setNumber": "",
+    "year": 2023,
+    "language": "English",
+    "description": "✨ Each blister includes:\n• 1 Scarlet & Violet Paradox Rift booster pack (10 cards plus a code card)\n• 1 Pineco foil promotional card (Scarlet & Violet Black Star Promo #61)\n• 1 collectible coin (commonly a Pikachu coin)",
+    "images": [
+      {
+        "src": "images/products/pokemon/SV04/Paradox Rift 1 Pack Blister Pineco.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/SV04/Paradox Rift 1 Pack Blister Pineco.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T09:40:01.116Z",
+    "updatedAt": "2026-11-29T09:40:01.116Z"
+  },
+  {
+    "id": "product-10611776-1492-4d27-b9c9-da64ba07af47",
+    "name": "SV04 Paradox Rift 1 Pack Blister Sinistea",
+    "category": "Pokémon",
+    "price": 15,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Blister",
+    "setNumber": "",
+    "year": 2023,
+    "language": "English",
+    "description": "✨ Each blister includes:\n• 1 Scarlet & Violet Paradox Rift booster pack\n• 1 Sinistea foil promo card (SVP 062)\n• 1 collectible Pokémon coin",
+    "images": [
+      {
+        "src": "images/products/pokemon/SV04/Paradox Rift 1 Pack Blister (Sinistea).jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/SV04/Paradox Rift 1 Pack Blister (Sinistea).jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-29T09:37:28.640Z",
+    "updatedAt": "2026-11-29T09:37:28.640Z"
+  },
+  {
     "id": "product-8bae31da-10e0-4c62-891a-a6baf8830160",
-    "name": "SV09 Journey Together 3 Pack Blister (Yanmega)",
+    "name": "SV09 Journey Together 3 Pack Blister Yanmega",
     "category": "Pokémon",
     "price": 32,
     "currency": "SGD",
@@ -22,11 +122,11 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:20:06.896Z",
-    "updatedAt": "2026-11-29T09:20:06.896Z"
+    "updatedAt": "2026-11-29T09:37:46.775Z"
   },
   {
     "id": "product-00358272-6baf-462b-966a-7680089bc997",
-    "name": "SV09 Journey Together 3 Pack Blister (Scrafty)",
+    "name": "SV09 Journey Together 3 Pack Blister Scrafty",
     "category": "Pokémon",
     "price": 35,
     "currency": "SGD",
@@ -47,7 +147,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:18:33.441Z",
-    "updatedAt": "2026-11-29T09:18:33.441Z"
+    "updatedAt": "2026-11-29T09:37:55.510Z"
   },
   {
     "id": "product-f5f21e95-1b58-46d7-b574-8ed97b8eae27",
@@ -72,7 +172,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:12:05.704Z",
-    "updatedAt": "2026-11-29T09:18:46.107Z"
+    "updatedAt": "2026-11-29T09:38:02.842Z"
   },
   {
     "id": "product-6867d1f5-d6d5-43d7-8b2d-11f92969d3f1",
