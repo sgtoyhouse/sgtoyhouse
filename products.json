@@ -1,13 +1,13 @@
 [
   {
     "id": "product-6867d1f5-d6d5-43d7-8b2d-11f92969d3f1",
-    "name": "Pitch Black Sleeved Booster",
+    "name": "ME05 Pitch Black Sleeved Booster",
     "category": "Pokémon",
     "price": 7.5,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "ME05",
+    "subCategory": "Sleeved Booster",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -22,17 +22,17 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T03:17:18.748Z",
-    "updatedAt": "2026-11-29T03:17:18.748Z"
+    "updatedAt": "2026-11-29T03:29:04.788Z"
   },
   {
     "id": "product-18ee8f6f-7cc2-4c65-b241-00741d46c8bf",
-    "name": "Destined Rivals Booster Pack",
+    "name": "SV10 Destined Rivals Booster Pack",
     "category": "Pokémon",
     "price": 14,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "SV10",
+    "subCategory": "Booster Pack",
     "setNumber": "",
     "year": 2025,
     "language": "English",
@@ -47,7 +47,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T02:57:07.884Z",
-    "updatedAt": "2026-11-29T02:57:47.603Z"
+    "updatedAt": "2026-11-29T03:29:15.214Z"
   },
   {
     "id": "product-fb89c677-cc43-4cc5-ad8a-1ca6148cdd36",
@@ -2856,17 +2856,17 @@
     "year": 2026,
     "language": "English",
     "description": "✨ Complete art designs available.",
-    "image": "images/products/pokemon/Pkm Chaos Rising Booster Packs.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T18:55:40.546Z",
-    "updatedAt": "2026-11-12T18:55:40.546Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Chaos Rising Booster Packs.jpg",
+        "src": "images/products/pokemon/ME04/Chaos Rising Booster Pack.jpg",
         "alt": "Chaos Rising Booster Pack"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/ME04/Chaos Rising Booster Pack.jpg",
+    "imageAlt": "Chaos Rising Booster Pack",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T18:55:40.546Z",
+    "updatedAt": "2026-11-29T03:21:19.987Z"
   },
   {
     "id": "product-75e1acca-9bf3-48ca-a5fc-61e38a96c8a3",
@@ -2881,17 +2881,17 @@
     "year": 2026,
     "language": "English",
     "description": "✨ Complete art designs available.",
-    "image": "images/products/pokemon/Pkm Perfect Order Booster Packs.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-12T18:50:53.370Z",
-    "updatedAt": "2026-11-12T18:50:53.370Z",
     "images": [
       {
-        "src": "images/products/pokemon/Pkm Perfect Order Booster Packs.jpg",
+        "src": "images/products/pokemon/ME03/Perfect Order Booster Pack.jpg",
         "alt": "Perfect Order Booster Pack"
       }
-    ]
+    ],
+    "image": "images/products/pokemon/ME03/Perfect Order Booster Pack.jpg",
+    "imageAlt": "Perfect Order Booster Pack",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-12T18:50:53.370Z",
+    "updatedAt": "2026-11-29T03:23:16.603Z"
   },
   {
     "id": "product-ff32a967-0a67-4138-b26f-518285463cd5",
