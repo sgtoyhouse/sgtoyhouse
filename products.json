@@ -1,13 +1,338 @@
 [
   {
+    "id": "product-ac8ff1de-599e-4593-959a-5eeac581fcf5",
+    "name": "CS4.5 Final Flame Dance Slim Booster Pack",
+    "category": "Pokémon",
+    "price": 4.4,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 6 slim cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS4.5 Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS4.5 Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-01T20:14:06.951Z",
+    "updatedAt": "2026-12-01T20:14:06.951Z"
+  },
+  {
+    "id": "product-ad6cedd1-0f7c-4b3b-98eb-04033626df74",
+    "name": "CS4.5 Final Flame Dance Slim Booster Box",
+    "category": "Pokémon",
+    "price": 84,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster box contains 20 slim booster packs.\n✨ Each slim booster pack contains 6 slim cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS4.5 Slim Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS4.5 Slim Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-01T20:12:47.141Z",
+    "updatedAt": "2026-12-01T20:12:47.141Z"
+  },
+  {
+    "id": "product-70501122-a1cf-484a-8059-e52a9bcacc0f",
+    "name": "CS3B Primordial Arts Jumbo Booster Pack (Blastoise)",
+    "category": "Pokémon",
+    "price": 12,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2023,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster pack contains 25 slim cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS3B Jumbo Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS3B Jumbo Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-01T20:10:12.059Z",
+    "updatedAt": "2026-12-01T20:10:12.059Z"
+  },
+  {
+    "id": "product-37a5bf97-bf77-4865-b697-9a6e0e39bcbf",
+    "name": "CS3B Primordial Arts Jumbo Booster Box (Blastoise)",
+    "category": "Pokémon",
+    "price": 70,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2023,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 25 slim cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS3B Jumbo Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS3B Jumbo Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-01T20:09:01.068Z",
+    "updatedAt": "2026-12-01T20:09:01.068Z"
+  },
+  {
+    "id": "product-f4535285-fcc5-4dfa-ae48-d49ae84193f3",
+    "name": "CS3A Primordial Arts Jumbo Booster Pack (Venusaur)",
+    "category": "Pokémon",
+    "price": 12,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2023,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster pack contains 25 slim cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS3A Jumbo Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS3A Jumbo Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-01T20:07:27.305Z",
+    "updatedAt": "2026-12-01T20:07:45.522Z"
+  },
+  {
+    "id": "product-91d3cb59-ef1d-4f5c-9c2a-97a8a437c1b5",
+    "name": "CS3A Primordial Arts Jumbo Booster Box (Venusaur)",
+    "category": "Pokémon",
+    "price": 70,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2023,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 25 slim cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS3A Jumbo Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS3A Jumbo Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-01T20:05:51.291Z",
+    "updatedAt": "2026-12-01T20:05:51.291Z"
+  },
+  {
+    "id": "product-7126c609-0f22-4881-9ab3-317a672d28d6",
+    "name": "CS3.5 Scorching Skies Slim Booster Pack",
+    "category": "Pokémon",
+    "price": 4.4,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 6 slim cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS3.5 Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS3.5 Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-01T20:02:14.719Z",
+    "updatedAt": "2026-12-01T20:02:14.719Z"
+  },
+  {
+    "id": "product-cd62229f-fbce-4977-ac81-9f1ee11b23ce",
+    "name": "CS3.5 Scorching Skies Slim Booster Box",
+    "category": "Pokémon",
+    "price": 84,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster box contains 20 slim booster packs.\n✨ Each slim booster pack contains 6 slim cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS3.5 Slim Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS3.5 Slim Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-01T20:01:04.746Z",
+    "updatedAt": "2026-12-01T20:01:04.746Z"
+  },
+  {
+    "id": "product-15cf72f8-a5a8-4fbb-a9a1-b739eef83663",
+    "name": "CS2B Vivid Portrayals Slim Booster Pack (Eternatus)",
+    "category": "Pokémon",
+    "price": 3.5,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2023,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 5 slim cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS2B Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS2B Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-01T19:58:41.880Z",
+    "updatedAt": "2026-12-01T19:58:41.880Z"
+  },
+  {
+    "id": "product-4efb9702-6cac-467e-a345-1f9a5e4afde5",
+    "name": "CS2A Vivid Portrayals Slim Booster Pack (Charizard)",
+    "category": "Pokémon",
+    "price": 3.5,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2023,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 5 slim cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS2A Slim Pack.jpg",
+        "alt": "✨ Each slim booster pack contains 5 slim cards."
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS2A Slim Pack.jpg",
+    "imageAlt": "✨ Each slim booster pack contains 5 slim cards.",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-01T19:55:50.422Z",
+    "updatedAt": "2026-12-01T19:55:50.422Z"
+  },
+  {
+    "id": "product-7814d4d9-9b6d-414d-b55e-411806e6c678",
+    "name": "CS2.5 Brilliant Counterattack Slim Booster Pack",
+    "category": "Pokémon",
+    "price": 4.4,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2023,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 6 slim cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS2.5 Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS2.5 Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-01T19:51:26.516Z",
+    "updatedAt": "2026-12-01T19:56:05.067Z"
+  },
+  {
+    "id": "product-4b61823f-3331-49c5-bc60-52753ea65855",
+    "name": "CS2.5 Brilliant Counterattack Slim Booster Box",
+    "category": "Pokémon",
+    "price": 84,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2023,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster box contains 20 slim booster packs. \n✨ Each slim booster pack contains 6 slim cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS2.5 Slim Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS2.5 Slim Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-01T19:43:21.447Z",
+    "updatedAt": "2026-12-01T19:56:20.899Z"
+  },
+  {
+    "id": "product-65087bb9-d8ff-4fea-bc92-31dbdb67c445",
+    "name": "One Piece × NBA Master Stars Piece Monkey.D.Luffy GEAR5 Los Angeles Lakers",
+    "category": "Accessories",
+    "price": 195,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Figure",
+    "setNumber": "",
+    "year": 2026,
+    "language": "",
+    "description": "Limited edition collectible figure from Bandai Spirits' Banpresto line. Depicts Monkey D. Luffy in his awakened Gear 5 (Sun God Nika) form wearing a Los Angeles Lakers uniform. \n\n✨ Each set contains:\n- 1 piece of Coloured figure\n- 1 piece of Display base\n\n✨ Size : Approx. 31cm in Height",
+    "images": [
+      {
+        "src": "images/products/accessories/figure/One Piece × NBA Master Stars Piece Monkey.D.Luffy GEAR5 Los Angeles Lakers.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/accessories/figure/One Piece × NBA Master Stars Piece Monkey.D.Luffy GEAR5 Los Angeles Lakers.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-30T14:53:52.567Z",
+    "updatedAt": "2026-11-30T14:53:52.567Z"
+  },
+  {
     "id": "product-799cfae2-ce5a-4448-a3be-81673928da0e",
-    "name": "Perfect Order Elite Trainer Box",
+    "name": "ME03 Perfect Order Elite Trainer Box",
     "category": "Pokémon",
     "price": 120,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "ME03 • ETB",
+    "subCategory": "ETB",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -22,17 +347,17 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T17:07:28.758Z",
-    "updatedAt": "2026-11-29T17:07:28.758Z"
+    "updatedAt": "2026-12-01T19:48:41.232Z"
   },
   {
     "id": "product-3eeb25ef-7126-41a9-9948-ce95e77a5ca8",
-    "name": "Perfect Order Booster Box",
+    "name": "ME03 Perfect Order Booster Box",
     "category": "Pokémon",
     "price": 290,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "ME03",
+    "subCategory": "Booster Box",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -47,17 +372,17 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T17:04:04.981Z",
-    "updatedAt": "2026-11-29T17:04:04.981Z"
+    "updatedAt": "2026-12-01T19:48:16.356Z"
   },
   {
     "id": "product-f711db01-5c80-45b7-8ad6-dd7925af2c7c",
-    "name": "Perfect Order Booster Bundle",
+    "name": "ME03 Perfect Order Booster Bundle",
     "category": "Pokémon",
     "price": 55,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "ME03",
+    "subCategory": "Booster Bundle",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -72,17 +397,17 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T17:01:05.636Z",
-    "updatedAt": "2026-11-29T17:01:05.636Z"
+    "updatedAt": "2026-12-01T19:48:02.242Z"
   },
   {
     "id": "product-792613d7-7781-4679-846a-45db827898bb",
-    "name": "Perfect Order Booster Sleeve",
+    "name": "ME03 Perfect Order Sleeved Booster",
     "category": "Pokémon",
     "price": 8,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "ME03",
+    "subCategory": "Sleeved Booster",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -97,17 +422,17 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T16:58:39.044Z",
-    "updatedAt": "2026-11-29T16:58:39.044Z"
+    "updatedAt": "2026-12-01T19:47:15.857Z"
   },
   {
     "id": "product-219a63c4-3085-43fd-bc1f-40b721d36eb6",
-    "name": "Perfect Order 3-Pack Blister (Chikorita)",
+    "name": "ME03 Perfect Order 3-Pack Blister (Chikorita)",
     "category": "Pokémon",
     "price": 30,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "ME03 • Blister",
+    "subCategory": "Blister",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -122,11 +447,11 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T16:57:09.857Z",
-    "updatedAt": "2026-11-29T16:57:09.857Z"
+    "updatedAt": "2026-12-01T19:46:24.299Z"
   },
   {
     "id": "product-ed72b9ed-727c-4684-bc4a-247609e97fe9",
-    "name": "Fusion Strike Pokemon Center Elite Trainer Box",
+    "name": "SS08 Fusion Strike Pokemon Center Elite Trainer Box",
     "category": "Pokémon",
     "price": 740,
     "currency": "SGD",
@@ -136,7 +461,7 @@
     "setNumber": "",
     "year": 2021,
     "language": "English",
-    "description": "✨Each Pokemon Center ETB contains:\n• 10 Pokémon TCG: Sword & Shield—Fusion Strike booster packs\n• 65 card sleeves featuring Genesect\n• 65 card sleeves featuring Mew\n• 45 Pokémon TCG Energy cards\n• A player’s guide to the Sword & Shield—Fusion Strike expansion\n• A Pokémon TCG rulebook\n• 6 damage-counter dice\n• 1 competition-legal coin-flip die\n• 1 metallic coin featuring Mew\n• 2 acrylic condition markers\n• A box to hold everything, with 4 dividers to keep it organized\n• A code card for the Pokémon Trading Card Game Online",
+    "description": "✨Each Pokemon Center ETB contains:\n• 10 Pokémon TCG: Sword & Shield Fusion Strike booster packs\n• 65 card sleeves featuring Genesect\n• 65 card sleeves featuring Mew\n• 45 Pokémon TCG Energy cards\n• A player’s guide to the Sword & Shield—Fusion Strike expansion\n• A Pokémon TCG rulebook\n• 6 damage-counter dice\n• 1 competition-legal coin-flip die\n• 1 metallic coin featuring Mew\n• 2 acrylic condition markers\n• A box to hold everything, with 4 dividers to keep it organized\n• A code card for the Pokémon Trading Card Game Online",
     "images": [
       {
         "src": "images/products/pokemon/SS08/Fusion Strike ETB.jpg",
@@ -147,7 +472,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T16:24:33.759Z",
-    "updatedAt": "2026-11-29T16:24:52.369Z"
+    "updatedAt": "2026-12-01T19:45:32.647Z"
   },
   {
     "id": "product-0d7575f6-5043-4730-b76f-d8080c79af4d",
@@ -5006,17 +5331,17 @@
     "year": 2026,
     "language": "",
     "description": "✨ Size : Approx. 20 cm",
-    "image": "images/products/accessories/Acc_Monkey figure.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-11T05:54:52.339Z",
-    "updatedAt": "2026-11-11T05:59:15.366Z",
     "images": [
       {
-        "src": "images/products/accessories/Acc_Monkey figure.jpg",
+        "src": "images/products/accessories/figure/Ichiban Kuji Monkey.D.Luffy.jpg",
         "alt": "Monkey D. Luffy One Piece Figure"
       }
-    ]
+    ],
+    "image": "images/products/accessories/figure/Ichiban Kuji Monkey.D.Luffy.jpg",
+    "imageAlt": "Monkey D. Luffy One Piece Figure",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-11T05:54:52.339Z",
+    "updatedAt": "2026-11-30T14:58:48.244Z"
   },
   {
     "id": "product-34b26bd9-1cf8-4bc0-800f-70eaa3e4bfbf",
