@@ -1,5 +1,655 @@
 [
   {
+    "id": "product-b31538c3-a218-4f4c-b959-ce5975b06a16",
+    "name": "CSV6 Paradox Veil Slim Booster Pack",
+    "category": "Pokémon",
+    "price": 3,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV6 Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV6 Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T18:04:56.771Z",
+    "updatedAt": "2026-12-02T18:04:56.771Z"
+  },
+  {
+    "id": "product-c63d147a-6226-40dd-b7a0-5cba769cd482",
+    "name": "CSV6 Paradox Veil Slim Booster Box",
+    "category": "Pokémon",
+    "price": 40,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster box contains 15 slim booster packs.\n✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV6 Slim Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV6 Slim Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T18:02:49.839Z",
+    "updatedAt": "2026-12-02T18:02:49.839Z"
+  },
+  {
+    "id": "product-2091bc02-08ed-494a-a59b-3051c38a88c3",
+    "name": "CSV6 Paradox Veil Jumbo Booster Pack",
+    "category": "Pokémon",
+    "price": 12,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster pack contains 20 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV6 Jumbo Pack.jpeg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV6 Jumbo Pack.jpeg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T18:01:29.217Z",
+    "updatedAt": "2026-12-02T18:01:29.217Z"
+  },
+  {
+    "id": "product-47918af0-e707-46fd-bec7-6cfcd71856b5",
+    "name": "CSV6 Paradox Veil Jumbo Booster Box",
+    "category": "Pokémon",
+    "price": 70,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 20 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV6 Jumbo Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV6 Jumbo Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T18:00:08.123Z",
+    "updatedAt": "2026-12-02T18:00:08.123Z"
+  },
+  {
+    "id": "product-821dd5e9-c5e8-43f6-8c6f-7206a78671ef",
+    "name": "CSV5 Dark Crystal Blaze Slim Booster Pack",
+    "category": "Pokémon",
+    "price": 3,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV5 Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV5 Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:38:58.249Z",
+    "updatedAt": "2026-12-02T06:38:58.249Z"
+  },
+  {
+    "id": "product-315f31a6-ad7b-4ac0-bd56-6acb96b9c499",
+    "name": "CSV5 Dark Crystal Blaze Slim Booster Box",
+    "category": "Pokémon",
+    "price": 40,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster box contains 15 slim booster packs.\n✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV5 Slim Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV5 Slim Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:37:39.071Z",
+    "updatedAt": "2026-12-02T06:37:39.071Z"
+  },
+  {
+    "id": "product-a63c1358-203f-4b65-9f6a-ff4ba1bf57ac",
+    "name": "CSV5 Dark Crystal Blaze Jumbo Booster Pack",
+    "category": "Pokémon",
+    "price": 12,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster pack contains 20 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV5 Jumbo Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV5 Jumbo Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:36:01.015Z",
+    "updatedAt": "2026-12-02T06:36:01.015Z"
+  },
+  {
+    "id": "product-a01ccf8c-675c-4f71-a2b1-779324c1b995",
+    "name": "CSV5 Dark Crystal Blaze Jumbo Booster Box",
+    "category": "Pokémon",
+    "price": 70,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 20 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV5 Jumbo Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV5 Jumbo Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:35:05.141Z",
+    "updatedAt": "2026-12-02T06:35:05.141Z"
+  },
+  {
+    "id": "product-6061432d-a91c-4b97-ae00-cae8966715a6",
+    "name": "CSV4 Reward Round Slim Booster Pack",
+    "category": "Pokémon",
+    "price": 3,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV4 Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV4 Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:33:13.442Z",
+    "updatedAt": "2026-12-02T06:33:13.442Z"
+  },
+  {
+    "id": "product-2fd2e576-2bb0-4b06-bb1a-b2754744ed3e",
+    "name": "CSV4 Reward Round Jumbo Booster Pack",
+    "category": "Pokémon",
+    "price": 12,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster pack contains 20 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV4 Jumbo Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV4 Jumbo Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:31:49.305Z",
+    "updatedAt": "2026-12-02T06:31:49.305Z"
+  },
+  {
+    "id": "product-cabf08d9-ae71-4582-86ba-7dd8a1f8e0b1",
+    "name": "CSV4 Reward Round Jumbo Booster Box",
+    "category": "Pokémon",
+    "price": 70,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 20 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV4 Jumbo Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV4 Jumbo Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:30:11.397Z",
+    "updatedAt": "2026-12-02T06:30:11.397Z"
+  },
+  {
+    "id": "product-0cf97226-dc65-4414-b51c-873aff38724d",
+    "name": "CSV2 Miracle Journey Slim Booster Pack",
+    "category": "Pokémon",
+    "price": 3,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV2 Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV2 Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:26:34.482Z",
+    "updatedAt": "2026-12-02T06:26:34.482Z"
+  },
+  {
+    "id": "product-c76ed1df-1159-496d-9b8f-6c8dcc56c0aa",
+    "name": "CSV1 Eternal Beginnings Slim Booster Pack",
+    "category": "Pokémon",
+    "price": 3,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV1 Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV1 Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:25:02.085Z",
+    "updatedAt": "2026-12-02T06:25:02.085Z"
+  },
+  {
+    "id": "product-931afedc-4aee-4a53-b2e8-9c0af7f6d9c4",
+    "name": "CS6.5 Victory Stars Slim Booster Pack",
+    "category": "Pokémon",
+    "price": 4.4,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 6 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS6.5 Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS6.5 Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:17:04.641Z",
+    "updatedAt": "2026-12-02T06:17:04.641Z"
+  },
+  {
+    "id": "product-17c03a22-7cee-4110-9266-d6c8c5a0abdf",
+    "name": "CS6.5 Victory Stars Slim Booster Box",
+    "category": "Pokémon",
+    "price": 84,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster box contains 20 slim booster packs.\n✨ Each slim booster pack contains 6 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS6.5 Slim Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS6.5 Slim Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:14:31.301Z",
+    "updatedAt": "2026-12-02T06:14:31.301Z"
+  },
+  {
+    "id": "product-679bd54f-f32b-4fd2-84a3-fd8371cc04f6",
+    "name": "CS6B Shadow Of The Blue Sea Slim Booster Pack (Giratina)",
+    "category": "Pokémon",
+    "price": 3.5,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS6B Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS6B Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:12:40.565Z",
+    "updatedAt": "2026-12-02T06:12:40.565Z"
+  },
+  {
+    "id": "product-2760f3e0-84ae-4e57-b31e-e9e3502fa5d5",
+    "name": "CS6B Shadow Of The Blue Sea Jumbo Booster Pack (Giratina)",
+    "category": "Pokémon",
+    "price": 12,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster pack contains 25 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS6B Jumbo Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS6B Jumbo Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:07:50.719Z",
+    "updatedAt": "2026-12-02T06:07:50.719Z"
+  },
+  {
+    "id": "product-2fb36882-3aa1-4128-8c78-349a1d932654",
+    "name": "CS6A Shadow Of The Blue Sea Slim Booster Pack (Lugia)",
+    "category": "Pokémon",
+    "price": 3.5,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS6A Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS6A Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:05:22.805Z",
+    "updatedAt": "2026-12-02T06:08:01.211Z"
+  },
+  {
+    "id": "product-2e651e6e-9c70-4ed2-be34-caa28389e936",
+    "name": "CS6A Shadow Of The Blue Sea Jumbo Booster Pack (Lugia)",
+    "category": "Pokémon",
+    "price": 12,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster pack contains 25 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS6A Jumbo Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS6A Jumbo Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:03:37.794Z",
+    "updatedAt": "2026-12-02T06:08:09.242Z"
+  },
+  {
+    "id": "product-b1f2aa9a-552a-496e-bd80-9b83e8c49899",
+    "name": "CS6A Shadow Of The Blue Sea Jumbo Booster Box (Lugia)",
+    "category": "Pokémon",
+    "price": 70,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 25 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS6A Jumbo Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS6A Jumbo Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:02:26.246Z",
+    "updatedAt": "2026-12-02T06:08:19.740Z"
+  },
+  {
+    "id": "product-c8462e8b-570d-4799-9c2c-f1d8bf585be2",
+    "name": "CS5.5 Shadow Of Glory Slim Booster Pack",
+    "category": "Pokémon",
+    "price": 4.4,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 6 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS5.5 Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS5.5 Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T06:00:33.228Z",
+    "updatedAt": "2026-12-02T06:08:27.877Z"
+  },
+  {
+    "id": "product-82b69c47-1031-4622-a584-5d6e1303688d",
+    "name": "CS5.5 Shadow Of Glory Slim Booster Box",
+    "category": "Pokémon",
+    "price": 84,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster box contains 20 slim booster packs.\n✨ Each slim booster pack contains 6 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS5.5 Slim Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS5.5 Slim Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T05:59:27.235Z",
+    "updatedAt": "2026-12-02T06:08:44.551Z"
+  },
+  {
+    "id": "product-12f2cd1f-f064-4ca0-a081-75bc6c7a6021",
+    "name": "CS5B Brave Stars Jumbo Booster Pack (Lucario)",
+    "category": "Pokémon",
+    "price": 12,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster pack contains 25 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS5B Jumbo Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS5B Jumbo Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T05:57:36.151Z",
+    "updatedAt": "2026-12-02T06:08:52.038Z"
+  },
+  {
+    "id": "product-08141180-533f-495a-9e32-3c49914201d9",
+    "name": "CS5B Brave Stars Jumbo Booster Box (Lucario)",
+    "category": "Pokémon",
+    "price": 70,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 25 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS5B Jumbo Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS5B Jumbo Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T05:56:34.027Z",
+    "updatedAt": "2026-12-02T06:08:59.384Z"
+  },
+  {
+    "id": "product-d2563c8a-2d64-4648-b5ae-162dc9b7256e",
+    "name": "CS5A Brave Stars Jumbo Booster Pack (Husuian Typhlosion)",
+    "category": "Pokémon",
+    "price": 12,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster pack contains 25 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS5A Jumbo Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS5A Jumbo Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T05:55:10.173Z",
+    "updatedAt": "2026-12-02T06:09:11.812Z"
+  },
+  {
+    "id": "product-c3870a33-8184-4cbf-81e0-7d1a0165e38c",
+    "name": "CS5A Brave Stars Jumbo Booster Box (Husuian Typhlosion)",
+    "category": "Pokémon",
+    "price": 70,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Sword & Shield",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 25 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CS5A Jumbo Box.jpeg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CS5A Jumbo Box.jpeg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T05:53:59.533Z",
+    "updatedAt": "2026-12-02T06:09:21.756Z"
+  },
+  {
     "id": "product-ac8ff1de-599e-4593-959a-5eeac581fcf5",
     "name": "CS4.5 Final Flame Dance Slim Booster Pack",
     "category": "Pokémon",
@@ -11,7 +661,7 @@
     "setNumber": "",
     "year": 2024,
     "language": "Simplified Chinese",
-    "description": "✨ Each slim booster pack contains 6 slim cards.",
+    "description": "✨ Each slim booster pack contains 6 cards.",
     "images": [
       {
         "src": "images/products/pokemon/simplified chinese/expansion/CS4.5 Slim Pack.jpg",
@@ -22,7 +672,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:14:06.951Z",
-    "updatedAt": "2026-12-01T20:14:06.951Z"
+    "updatedAt": "2026-12-02T06:09:32.745Z"
   },
   {
     "id": "product-ad6cedd1-0f7c-4b3b-98eb-04033626df74",
@@ -36,7 +686,7 @@
     "setNumber": "",
     "year": 2024,
     "language": "Simplified Chinese",
-    "description": "✨ Each slim booster box contains 20 slim booster packs.\n✨ Each slim booster pack contains 6 slim cards.",
+    "description": "✨ Each slim booster box contains 20 slim booster packs.\n✨ Each slim booster pack contains 6 cards.",
     "images": [
       {
         "src": "images/products/pokemon/simplified chinese/expansion/CS4.5 Slim Box.jpg",
@@ -47,7 +697,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:12:47.141Z",
-    "updatedAt": "2026-12-01T20:12:47.141Z"
+    "updatedAt": "2026-12-02T06:09:41.257Z"
   },
   {
     "id": "product-70501122-a1cf-484a-8059-e52a9bcacc0f",
@@ -61,7 +711,7 @@
     "setNumber": "",
     "year": 2023,
     "language": "Simplified Chinese",
-    "description": "✨ Each jumbo booster pack contains 25 slim cards.",
+    "description": "✨ Each jumbo booster pack contains 25 cards.",
     "images": [
       {
         "src": "images/products/pokemon/simplified chinese/expansion/CS3B Jumbo Pack.jpg",
@@ -72,7 +722,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:10:12.059Z",
-    "updatedAt": "2026-12-01T20:10:12.059Z"
+    "updatedAt": "2026-12-02T06:09:51.003Z"
   },
   {
     "id": "product-37a5bf97-bf77-4865-b697-9a6e0e39bcbf",
@@ -86,7 +736,7 @@
     "setNumber": "",
     "year": 2023,
     "language": "Simplified Chinese",
-    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 25 slim cards.",
+    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 25 cards.",
     "images": [
       {
         "src": "images/products/pokemon/simplified chinese/expansion/CS3B Jumbo Box.jpg",
@@ -97,7 +747,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:09:01.068Z",
-    "updatedAt": "2026-12-01T20:09:01.068Z"
+    "updatedAt": "2026-12-02T06:10:06.485Z"
   },
   {
     "id": "product-f4535285-fcc5-4dfa-ae48-d49ae84193f3",
@@ -111,7 +761,7 @@
     "setNumber": "",
     "year": 2023,
     "language": "Simplified Chinese",
-    "description": "✨ Each jumbo booster pack contains 25 slim cards.",
+    "description": "✨ Each jumbo booster pack contains 25 cards.",
     "images": [
       {
         "src": "images/products/pokemon/simplified chinese/expansion/CS3A Jumbo Pack.jpg",
@@ -122,7 +772,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:07:27.305Z",
-    "updatedAt": "2026-12-01T20:07:45.522Z"
+    "updatedAt": "2026-12-02T06:10:16.541Z"
   },
   {
     "id": "product-91d3cb59-ef1d-4f5c-9c2a-97a8a437c1b5",
@@ -136,7 +786,7 @@
     "setNumber": "",
     "year": 2023,
     "language": "Simplified Chinese",
-    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 25 slim cards.",
+    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 25 cards.",
     "images": [
       {
         "src": "images/products/pokemon/simplified chinese/expansion/CS3A Jumbo Box.jpg",
@@ -147,7 +797,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:05:51.291Z",
-    "updatedAt": "2026-12-01T20:05:51.291Z"
+    "updatedAt": "2026-12-02T06:10:28.530Z"
   },
   {
     "id": "product-7126c609-0f22-4881-9ab3-317a672d28d6",
@@ -161,7 +811,7 @@
     "setNumber": "",
     "year": 2024,
     "language": "Simplified Chinese",
-    "description": "✨ Each slim booster pack contains 6 slim cards.",
+    "description": "✨ Each slim booster pack contains 6 cards.",
     "images": [
       {
         "src": "images/products/pokemon/simplified chinese/expansion/CS3.5 Slim Pack.jpg",
@@ -172,7 +822,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:02:14.719Z",
-    "updatedAt": "2026-12-01T20:02:14.719Z"
+    "updatedAt": "2026-12-02T06:10:36.827Z"
   },
   {
     "id": "product-cd62229f-fbce-4977-ac81-9f1ee11b23ce",
@@ -186,7 +836,7 @@
     "setNumber": "",
     "year": 2024,
     "language": "Simplified Chinese",
-    "description": "✨ Each slim booster box contains 20 slim booster packs.\n✨ Each slim booster pack contains 6 slim cards.",
+    "description": "✨ Each slim booster box contains 20 slim booster packs.\n✨ Each slim booster pack contains 6 cards.",
     "images": [
       {
         "src": "images/products/pokemon/simplified chinese/expansion/CS3.5 Slim Box.jpg",
@@ -197,7 +847,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:01:04.746Z",
-    "updatedAt": "2026-12-01T20:01:04.746Z"
+    "updatedAt": "2026-12-02T06:10:45.553Z"
   },
   {
     "id": "product-15cf72f8-a5a8-4fbb-a9a1-b739eef83663",
@@ -211,7 +861,7 @@
     "setNumber": "",
     "year": 2023,
     "language": "Simplified Chinese",
-    "description": "✨ Each slim booster pack contains 5 slim cards.",
+    "description": "✨ Each slim booster pack contains 5 cards.",
     "images": [
       {
         "src": "images/products/pokemon/simplified chinese/expansion/CS2B Slim Pack.jpg",
@@ -222,7 +872,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T19:58:41.880Z",
-    "updatedAt": "2026-12-01T19:58:41.880Z"
+    "updatedAt": "2026-12-02T06:10:55.513Z"
   },
   {
     "id": "product-4efb9702-6cac-467e-a345-1f9a5e4afde5",
@@ -236,7 +886,7 @@
     "setNumber": "",
     "year": 2023,
     "language": "Simplified Chinese",
-    "description": "✨ Each slim booster pack contains 5 slim cards.",
+    "description": "✨ Each slim booster pack contains 5 cards.",
     "images": [
       {
         "src": "images/products/pokemon/simplified chinese/expansion/CS2A Slim Pack.jpg",
@@ -247,7 +897,7 @@
     "imageAlt": "✨ Each slim booster pack contains 5 slim cards.",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T19:55:50.422Z",
-    "updatedAt": "2026-12-01T19:55:50.422Z"
+    "updatedAt": "2026-12-02T06:11:06.724Z"
   },
   {
     "id": "product-7814d4d9-9b6d-414d-b55e-411806e6c678",
@@ -261,7 +911,7 @@
     "setNumber": "",
     "year": 2023,
     "language": "Simplified Chinese",
-    "description": "✨ Each slim booster pack contains 6 slim cards.",
+    "description": "✨ Each slim booster pack contains 6 cards.",
     "images": [
       {
         "src": "images/products/pokemon/simplified chinese/expansion/CS2.5 Slim Pack.jpg",
@@ -272,7 +922,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T19:51:26.516Z",
-    "updatedAt": "2026-12-01T19:56:05.067Z"
+    "updatedAt": "2026-12-02T06:11:18.823Z"
   },
   {
     "id": "product-4b61823f-3331-49c5-bc60-52753ea65855",
@@ -286,7 +936,7 @@
     "setNumber": "",
     "year": 2023,
     "language": "Simplified Chinese",
-    "description": "✨ Each slim booster box contains 20 slim booster packs. \n✨ Each slim booster pack contains 6 slim cards.",
+    "description": "✨ Each slim booster box contains 20 slim booster packs. \n✨ Each slim booster pack contains 6 cards.",
     "images": [
       {
         "src": "images/products/pokemon/simplified chinese/expansion/CS2.5 Slim Box.jpg",
@@ -297,7 +947,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T19:43:21.447Z",
-    "updatedAt": "2026-12-01T19:56:20.899Z"
+    "updatedAt": "2026-12-02T06:11:27.986Z"
   },
   {
     "id": "product-65087bb9-d8ff-4fea-bc92-31dbdb67c445",
