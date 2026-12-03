@@ -1,13 +1,326 @@
 [
   {
-    "id": "product-b31538c3-a218-4f4c-b959-ce5975b06a16",
-    "name": "CSV6 Paradox Veil Slim Booster Pack",
+    "id": "product-2c9fcf0a-1bee-4e3f-9fda-75c8af20a95a",
+    "name": "CSV9 Stellar Crystal Slim Booster Pack",
     "category": "Pokémon",
     "price": 3,
+    "quantity": 10,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
     "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV9 Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV9 Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T19:18:12.793Z",
+    "updatedAt": "2026-12-02T19:18:12.793Z"
+  },
+  {
+    "id": "product-65978f7b-a918-4c1d-a863-ce481423de5b",
+    "name": "CSV9 Stellar Crystal Slim Booster Box",
+    "category": "Pokémon",
+    "price": 40,
+    "quantity": 5,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster box contains 15 slim booster packs.\n✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV9 Slim Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV9 Slim Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T19:16:40.135Z",
+    "updatedAt": "2026-12-02T19:18:37.784Z"
+  },
+  {
+    "id": "product-655d1cbb-3fef-4e55-9cf4-1cd4e6212f98",
+    "name": "CSV9 Stellar Crystal Jumbo Booster Pack",
+    "category": "Pokémon",
+    "price": 12,
+    "quantity": 0,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster pack contains 20 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV9 Jumbo Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV9 Jumbo Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T19:14:55.842Z",
+    "updatedAt": "2026-12-02T19:14:55.842Z"
+  },
+  {
+    "id": "product-9f3572b2-eee1-4e34-bf69-2611368bbaf2",
+    "name": "CSV9 Stellar Crystal Jumbo Booster Box",
+    "category": "Pokémon",
+    "price": 70,
+    "quantity": 4,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 20 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV9 Jumbo Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV9 Jumbo Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T19:13:20.414Z",
+    "updatedAt": "2026-12-02T19:13:20.414Z"
+  },
+  {
+    "id": "product-954cedce-0b89-49b6-837e-1e332cd16197",
+    "name": "CSV8 Brilliant Illusions Slim Booster Pack",
+    "category": "Pokémon",
+    "price": 3,
+    "quantity": 0,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet • Bright Fantasy",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV8 Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV8 Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T19:07:12.630Z",
+    "updatedAt": "2026-12-02T19:07:40.784Z"
+  },
+  {
+    "id": "product-8355cedf-408f-4e55-8665-3f2adfcf5ca1",
+    "name": "CSV8 Brilliant Illusions Slim Booster Box",
+    "category": "Pokémon",
+    "price": 40,
+    "quantity": 2,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet • Bright Fantasy",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster box contains 15 slim booster packs.\n✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV8 Slim Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV8 Slim Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T19:05:37.226Z",
+    "updatedAt": "2026-12-02T19:05:37.226Z"
+  },
+  {
+    "id": "product-e2a8c4a0-6253-4740-8270-c3ef5420ef2a",
+    "name": "CSV8 Brilliant Illusions Jumbo Booster Pack",
+    "category": "Pokémon",
+    "price": 12,
+    "quantity": 2,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet • Bright Fantasy",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster pack contains 20 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV8 Jumbo Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV8 Jumbo Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T19:03:50.925Z",
+    "updatedAt": "2026-12-02T19:03:50.925Z"
+  },
+  {
+    "id": "product-e8a87c4c-7f43-46c2-9922-1ad9185d7d43",
+    "name": "CSV8 Brilliant Illusions Jumbo Booster Box",
+    "category": "Pokémon",
+    "price": 70,
+    "quantity": 2,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet • Bright Fantasy",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 20 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV8 Jumbo Box.jpeg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV8 Jumbo Box.jpeg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T19:02:09.014Z",
+    "updatedAt": "2026-12-02T19:02:09.014Z"
+  },
+  {
+    "id": "product-827938ce-24c4-4661-b973-7b861de845d5",
+    "name": "CSV7 Blade Awakening Slim Booster Pack",
+    "category": "Pokémon",
+    "price": 3,
+    "quantity": 25,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV7 Slim Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV7 Slim Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T18:57:30.451Z",
+    "updatedAt": "2026-12-02T18:57:30.451Z"
+  },
+  {
+    "id": "product-1dcf9e33-ca95-46a2-bea6-0b757ba7b5cf",
+    "name": "CSV7 Blade Awakening Slim Booster Box",
+    "category": "Pokémon",
+    "price": 40,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each slim booster box contains 15 slim booster packs.\n✨ Each slim booster pack contains 5 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV7 Slim Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV7 Slim Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T18:55:30.825Z",
+    "updatedAt": "2026-12-02T18:55:30.825Z"
+  },
+  {
+    "id": "product-e190d3d2-dc81-4475-b4af-e2e4bdcfff6a",
+    "name": "CSV7 Blade Awakening Jumbo Booster Pack",
+    "category": "Pokémon",
+    "price": 12,
+    "quantity": 3,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster pack contains 20 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV7 Jumbo Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV7 Jumbo Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T18:54:04.496Z",
+    "updatedAt": "2026-12-02T18:54:04.496Z"
+  },
+  {
+    "id": "product-1a3dc232-50e1-450e-86b3-e6e537ef920d",
+    "name": "CSV7 Blade Awakening Jumbo Booster Box",
+    "category": "Pokémon",
+    "price": 70,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each jumbo booster box contains 6 jumbo booster packs.\n✨ Each jumbo booster pack contains 20 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV7 Jumbo Box.jpeg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV7 Jumbo Box.jpeg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-02T18:52:32.533Z",
+    "updatedAt": "2026-12-02T18:52:32.533Z"
+  },
+  {
+    "id": "product-b31538c3-a218-4f4c-b959-ce5975b06a16",
+    "name": "CSV6 Paradox Veil Slim Booster Pack",
+    "category": "Pokémon",
+    "price": 3,
+    "quantity": 0,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet • True Mystery",
     "setNumber": "",
     "year": 2025,
     "language": "Simplified Chinese",
@@ -22,17 +335,18 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T18:04:56.771Z",
-    "updatedAt": "2026-12-02T18:04:56.771Z"
+    "updatedAt": "2026-12-02T19:09:35.127Z"
   },
   {
     "id": "product-c63d147a-6226-40dd-b7a0-5cba769cd482",
     "name": "CSV6 Paradox Veil Slim Booster Box",
     "category": "Pokémon",
     "price": 40,
+    "quantity": 0,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Scarlet & Violet",
+    "subCategory": "Scarlet & Violet • True Mystery",
     "setNumber": "",
     "year": 2025,
     "language": "Simplified Chinese",
@@ -47,17 +361,18 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T18:02:49.839Z",
-    "updatedAt": "2026-12-02T18:02:49.839Z"
+    "updatedAt": "2026-12-02T19:09:47.018Z"
   },
   {
     "id": "product-2091bc02-08ed-494a-a59b-3051c38a88c3",
     "name": "CSV6 Paradox Veil Jumbo Booster Pack",
     "category": "Pokémon",
     "price": 12,
+    "quantity": 0,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Scarlet & Violet",
+    "subCategory": "Scarlet & Violet • True Mystery",
     "setNumber": "",
     "year": 2025,
     "language": "Simplified Chinese",
@@ -72,17 +387,18 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T18:01:29.217Z",
-    "updatedAt": "2026-12-02T18:01:29.217Z"
+    "updatedAt": "2026-12-02T19:09:56.516Z"
   },
   {
     "id": "product-47918af0-e707-46fd-bec7-6cfcd71856b5",
     "name": "CSV6 Paradox Veil Jumbo Booster Box",
     "category": "Pokémon",
     "price": 70,
+    "quantity": 2,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Scarlet & Violet",
+    "subCategory": "Scarlet & Violet • True Mystery",
     "setNumber": "",
     "year": 2025,
     "language": "Simplified Chinese",
@@ -97,7 +413,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T18:00:08.123Z",
-    "updatedAt": "2026-12-02T18:00:08.123Z"
+    "updatedAt": "2026-12-02T19:10:08.717Z"
   },
   {
     "id": "product-821dd5e9-c5e8-43f6-8c6f-7206a78671ef",
@@ -122,7 +438,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:38:58.249Z",
-    "updatedAt": "2026-12-02T06:38:58.249Z"
+    "updatedAt": "2026-12-02T06:38:58.249Z",
+    "quantity": 0
   },
   {
     "id": "product-315f31a6-ad7b-4ac0-bd56-6acb96b9c499",
@@ -147,7 +464,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:37:39.071Z",
-    "updatedAt": "2026-12-02T06:37:39.071Z"
+    "updatedAt": "2026-12-02T06:37:39.071Z",
+    "quantity": 0
   },
   {
     "id": "product-a63c1358-203f-4b65-9f6a-ff4ba1bf57ac",
@@ -172,7 +490,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:36:01.015Z",
-    "updatedAt": "2026-12-02T06:36:01.015Z"
+    "updatedAt": "2026-12-02T06:36:01.015Z",
+    "quantity": 0
   },
   {
     "id": "product-a01ccf8c-675c-4f71-a2b1-779324c1b995",
@@ -197,7 +516,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:35:05.141Z",
-    "updatedAt": "2026-12-02T06:35:05.141Z"
+    "updatedAt": "2026-12-02T06:35:05.141Z",
+    "quantity": 0
   },
   {
     "id": "product-6061432d-a91c-4b97-ae00-cae8966715a6",
@@ -222,7 +542,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:33:13.442Z",
-    "updatedAt": "2026-12-02T06:33:13.442Z"
+    "updatedAt": "2026-12-02T06:33:13.442Z",
+    "quantity": 0
   },
   {
     "id": "product-2fd2e576-2bb0-4b06-bb1a-b2754744ed3e",
@@ -247,7 +568,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:31:49.305Z",
-    "updatedAt": "2026-12-02T06:31:49.305Z"
+    "updatedAt": "2026-12-02T06:31:49.305Z",
+    "quantity": 0
   },
   {
     "id": "product-cabf08d9-ae71-4582-86ba-7dd8a1f8e0b1",
@@ -272,7 +594,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:30:11.397Z",
-    "updatedAt": "2026-12-02T06:30:11.397Z"
+    "updatedAt": "2026-12-02T06:30:11.397Z",
+    "quantity": 0
   },
   {
     "id": "product-0cf97226-dc65-4414-b51c-873aff38724d",
@@ -297,7 +620,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:26:34.482Z",
-    "updatedAt": "2026-12-02T06:26:34.482Z"
+    "updatedAt": "2026-12-02T06:26:34.482Z",
+    "quantity": 0
   },
   {
     "id": "product-c76ed1df-1159-496d-9b8f-6c8dcc56c0aa",
@@ -322,7 +646,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:25:02.085Z",
-    "updatedAt": "2026-12-02T06:25:02.085Z"
+    "updatedAt": "2026-12-02T06:25:02.085Z",
+    "quantity": 0
   },
   {
     "id": "product-931afedc-4aee-4a53-b2e8-9c0af7f6d9c4",
@@ -347,7 +672,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:17:04.641Z",
-    "updatedAt": "2026-12-02T06:17:04.641Z"
+    "updatedAt": "2026-12-02T06:17:04.641Z",
+    "quantity": 0
   },
   {
     "id": "product-17c03a22-7cee-4110-9266-d6c8c5a0abdf",
@@ -372,7 +698,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:14:31.301Z",
-    "updatedAt": "2026-12-02T06:14:31.301Z"
+    "updatedAt": "2026-12-02T06:14:31.301Z",
+    "quantity": 0
   },
   {
     "id": "product-679bd54f-f32b-4fd2-84a3-fd8371cc04f6",
@@ -397,7 +724,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:12:40.565Z",
-    "updatedAt": "2026-12-02T06:12:40.565Z"
+    "updatedAt": "2026-12-02T06:12:40.565Z",
+    "quantity": 0
   },
   {
     "id": "product-2760f3e0-84ae-4e57-b31e-e9e3502fa5d5",
@@ -422,7 +750,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:07:50.719Z",
-    "updatedAt": "2026-12-02T06:07:50.719Z"
+    "updatedAt": "2026-12-02T06:07:50.719Z",
+    "quantity": 0
   },
   {
     "id": "product-2fb36882-3aa1-4128-8c78-349a1d932654",
@@ -447,7 +776,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:05:22.805Z",
-    "updatedAt": "2026-12-02T06:08:01.211Z"
+    "updatedAt": "2026-12-02T06:08:01.211Z",
+    "quantity": 0
   },
   {
     "id": "product-2e651e6e-9c70-4ed2-be34-caa28389e936",
@@ -472,7 +802,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:03:37.794Z",
-    "updatedAt": "2026-12-02T06:08:09.242Z"
+    "updatedAt": "2026-12-02T06:08:09.242Z",
+    "quantity": 0
   },
   {
     "id": "product-b1f2aa9a-552a-496e-bd80-9b83e8c49899",
@@ -497,7 +828,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:02:26.246Z",
-    "updatedAt": "2026-12-02T06:08:19.740Z"
+    "updatedAt": "2026-12-02T06:08:19.740Z",
+    "quantity": 0
   },
   {
     "id": "product-c8462e8b-570d-4799-9c2c-f1d8bf585be2",
@@ -522,7 +854,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T06:00:33.228Z",
-    "updatedAt": "2026-12-02T06:08:27.877Z"
+    "updatedAt": "2026-12-02T06:08:27.877Z",
+    "quantity": 0
   },
   {
     "id": "product-82b69c47-1031-4622-a584-5d6e1303688d",
@@ -547,7 +880,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T05:59:27.235Z",
-    "updatedAt": "2026-12-02T06:08:44.551Z"
+    "updatedAt": "2026-12-02T06:08:44.551Z",
+    "quantity": 0
   },
   {
     "id": "product-12f2cd1f-f064-4ca0-a081-75bc6c7a6021",
@@ -572,7 +906,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T05:57:36.151Z",
-    "updatedAt": "2026-12-02T06:08:52.038Z"
+    "updatedAt": "2026-12-02T06:08:52.038Z",
+    "quantity": 0
   },
   {
     "id": "product-08141180-533f-495a-9e32-3c49914201d9",
@@ -597,7 +932,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T05:56:34.027Z",
-    "updatedAt": "2026-12-02T06:08:59.384Z"
+    "updatedAt": "2026-12-02T06:08:59.384Z",
+    "quantity": 0
   },
   {
     "id": "product-d2563c8a-2d64-4648-b5ae-162dc9b7256e",
@@ -622,7 +958,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T05:55:10.173Z",
-    "updatedAt": "2026-12-02T06:09:11.812Z"
+    "updatedAt": "2026-12-02T06:09:11.812Z",
+    "quantity": 0
   },
   {
     "id": "product-c3870a33-8184-4cbf-81e0-7d1a0165e38c",
@@ -647,7 +984,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-02T05:53:59.533Z",
-    "updatedAt": "2026-12-02T06:09:21.756Z"
+    "updatedAt": "2026-12-02T06:09:21.756Z",
+    "quantity": 0
   },
   {
     "id": "product-ac8ff1de-599e-4593-959a-5eeac581fcf5",
@@ -672,7 +1010,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:14:06.951Z",
-    "updatedAt": "2026-12-02T06:09:32.745Z"
+    "updatedAt": "2026-12-02T06:09:32.745Z",
+    "quantity": 0
   },
   {
     "id": "product-ad6cedd1-0f7c-4b3b-98eb-04033626df74",
@@ -697,7 +1036,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:12:47.141Z",
-    "updatedAt": "2026-12-02T06:09:41.257Z"
+    "updatedAt": "2026-12-02T06:09:41.257Z",
+    "quantity": 0
   },
   {
     "id": "product-70501122-a1cf-484a-8059-e52a9bcacc0f",
@@ -722,7 +1062,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:10:12.059Z",
-    "updatedAt": "2026-12-02T06:09:51.003Z"
+    "updatedAt": "2026-12-02T06:09:51.003Z",
+    "quantity": 0
   },
   {
     "id": "product-37a5bf97-bf77-4865-b697-9a6e0e39bcbf",
@@ -747,7 +1088,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:09:01.068Z",
-    "updatedAt": "2026-12-02T06:10:06.485Z"
+    "updatedAt": "2026-12-02T06:10:06.485Z",
+    "quantity": 0
   },
   {
     "id": "product-f4535285-fcc5-4dfa-ae48-d49ae84193f3",
@@ -772,7 +1114,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:07:27.305Z",
-    "updatedAt": "2026-12-02T06:10:16.541Z"
+    "updatedAt": "2026-12-02T06:10:16.541Z",
+    "quantity": 0
   },
   {
     "id": "product-91d3cb59-ef1d-4f5c-9c2a-97a8a437c1b5",
@@ -797,7 +1140,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:05:51.291Z",
-    "updatedAt": "2026-12-02T06:10:28.530Z"
+    "updatedAt": "2026-12-02T06:10:28.530Z",
+    "quantity": 0
   },
   {
     "id": "product-7126c609-0f22-4881-9ab3-317a672d28d6",
@@ -822,7 +1166,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:02:14.719Z",
-    "updatedAt": "2026-12-02T06:10:36.827Z"
+    "updatedAt": "2026-12-02T06:10:36.827Z",
+    "quantity": 0
   },
   {
     "id": "product-cd62229f-fbce-4977-ac81-9f1ee11b23ce",
@@ -847,7 +1192,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T20:01:04.746Z",
-    "updatedAt": "2026-12-02T06:10:45.553Z"
+    "updatedAt": "2026-12-02T06:10:45.553Z",
+    "quantity": 0
   },
   {
     "id": "product-15cf72f8-a5a8-4fbb-a9a1-b739eef83663",
@@ -872,7 +1218,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T19:58:41.880Z",
-    "updatedAt": "2026-12-02T06:10:55.513Z"
+    "updatedAt": "2026-12-02T06:10:55.513Z",
+    "quantity": 0
   },
   {
     "id": "product-4efb9702-6cac-467e-a345-1f9a5e4afde5",
@@ -897,7 +1244,8 @@
     "imageAlt": "✨ Each slim booster pack contains 5 slim cards.",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T19:55:50.422Z",
-    "updatedAt": "2026-12-02T06:11:06.724Z"
+    "updatedAt": "2026-12-02T06:11:06.724Z",
+    "quantity": 0
   },
   {
     "id": "product-7814d4d9-9b6d-414d-b55e-411806e6c678",
@@ -922,7 +1270,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T19:51:26.516Z",
-    "updatedAt": "2026-12-02T06:11:18.823Z"
+    "updatedAt": "2026-12-02T06:11:18.823Z",
+    "quantity": 0
   },
   {
     "id": "product-4b61823f-3331-49c5-bc60-52753ea65855",
@@ -947,7 +1296,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-01T19:43:21.447Z",
-    "updatedAt": "2026-12-02T06:11:27.986Z"
+    "updatedAt": "2026-12-02T06:11:27.986Z",
+    "quantity": 0
   },
   {
     "id": "product-65087bb9-d8ff-4fea-bc92-31dbdb67c445",
@@ -972,7 +1322,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-30T14:53:52.567Z",
-    "updatedAt": "2026-11-30T14:53:52.567Z"
+    "updatedAt": "2026-11-30T14:53:52.567Z",
+    "quantity": 0
   },
   {
     "id": "product-799cfae2-ce5a-4448-a3be-81673928da0e",
@@ -997,7 +1348,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T17:07:28.758Z",
-    "updatedAt": "2026-12-01T19:48:41.232Z"
+    "updatedAt": "2026-12-01T19:48:41.232Z",
+    "quantity": 0
   },
   {
     "id": "product-3eeb25ef-7126-41a9-9948-ce95e77a5ca8",
@@ -1022,7 +1374,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T17:04:04.981Z",
-    "updatedAt": "2026-12-01T19:48:16.356Z"
+    "updatedAt": "2026-12-01T19:48:16.356Z",
+    "quantity": 0
   },
   {
     "id": "product-f711db01-5c80-45b7-8ad6-dd7925af2c7c",
@@ -1047,7 +1400,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T17:01:05.636Z",
-    "updatedAt": "2026-12-01T19:48:02.242Z"
+    "updatedAt": "2026-12-01T19:48:02.242Z",
+    "quantity": 0
   },
   {
     "id": "product-792613d7-7781-4679-846a-45db827898bb",
@@ -1072,7 +1426,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T16:58:39.044Z",
-    "updatedAt": "2026-12-01T19:47:15.857Z"
+    "updatedAt": "2026-12-01T19:47:15.857Z",
+    "quantity": 0
   },
   {
     "id": "product-219a63c4-3085-43fd-bc1f-40b721d36eb6",
@@ -1097,7 +1452,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T16:57:09.857Z",
-    "updatedAt": "2026-12-01T19:46:24.299Z"
+    "updatedAt": "2026-12-01T19:46:24.299Z",
+    "quantity": 0
   },
   {
     "id": "product-ed72b9ed-727c-4684-bc4a-247609e97fe9",
@@ -1122,7 +1478,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T16:24:33.759Z",
-    "updatedAt": "2026-12-01T19:45:32.647Z"
+    "updatedAt": "2026-12-01T19:45:32.647Z",
+    "quantity": 0
   },
   {
     "id": "product-0d7575f6-5043-4730-b76f-d8080c79af4d",
@@ -1147,7 +1504,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T14:58:16.052Z",
-    "updatedAt": "2026-11-29T14:58:16.052Z"
+    "updatedAt": "2026-11-29T14:58:16.052Z",
+    "quantity": 0
   },
   {
     "id": "product-94d02ea3-f394-440e-9b57-47d1dc6753ac",
@@ -1172,7 +1530,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T14:45:45.477Z",
-    "updatedAt": "2026-11-29T14:45:45.477Z"
+    "updatedAt": "2026-11-29T14:45:45.477Z",
+    "quantity": 0
   },
   {
     "id": "product-11574b5b-7356-41a3-ab07-756648953b51",
@@ -1197,7 +1556,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T14:42:41.548Z",
-    "updatedAt": "2026-11-29T14:42:41.548Z"
+    "updatedAt": "2026-11-29T14:42:41.548Z",
+    "quantity": 0
   },
   {
     "id": "product-a5fe22c9-ec5d-45b7-91a3-e88b91f52fab",
@@ -1222,7 +1582,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T14:00:15.726Z",
-    "updatedAt": "2026-11-29T14:00:15.726Z"
+    "updatedAt": "2026-11-29T14:00:15.726Z",
+    "quantity": 0
   },
   {
     "id": "product-511e5ed0-5dd2-41f8-a01c-ee54f7f1516c",
@@ -1247,7 +1608,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T13:58:28.849Z",
-    "updatedAt": "2026-11-29T13:58:40.936Z"
+    "updatedAt": "2026-11-29T13:58:40.936Z",
+    "quantity": 0
   },
   {
     "id": "product-a5b28b2f-d0a5-4a31-b8c5-2e0fc4df0b64",
@@ -1272,7 +1634,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T13:55:58.448Z",
-    "updatedAt": "2026-11-29T13:55:58.448Z"
+    "updatedAt": "2026-11-29T13:55:58.448Z",
+    "quantity": 0
   },
   {
     "id": "product-65f535f1-a3d0-4173-b6ea-f68fe82caee3",
@@ -1297,7 +1660,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T13:37:22.072Z",
-    "updatedAt": "2026-11-29T13:37:38.377Z"
+    "updatedAt": "2026-11-29T13:37:38.377Z",
+    "quantity": 0
   },
   {
     "id": "product-3d7b9264-b3b0-4f96-8df8-aa2cdf63cf31",
@@ -1322,7 +1686,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T13:25:34.706Z",
-    "updatedAt": "2026-11-29T13:25:34.706Z"
+    "updatedAt": "2026-11-29T13:25:34.706Z",
+    "quantity": 0
   },
   {
     "id": "product-d5a625fa-d70b-45c5-a723-7de8156777bf",
@@ -1347,7 +1712,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T13:15:36.336Z",
-    "updatedAt": "2026-11-29T13:15:36.336Z"
+    "updatedAt": "2026-11-29T13:15:36.336Z",
+    "quantity": 0
   },
   {
     "id": "product-34d1f910-6d35-4a5b-9b5b-cd8e597a0a7e",
@@ -1372,7 +1738,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:46:47.617Z",
-    "updatedAt": "2026-11-29T10:02:10.432Z"
+    "updatedAt": "2026-11-29T10:02:10.432Z",
+    "quantity": 0
   },
   {
     "id": "product-b6aae880-9328-49b3-86db-dfb51905540d",
@@ -1397,7 +1764,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:44:48.462Z",
-    "updatedAt": "2026-11-29T10:02:23.442Z"
+    "updatedAt": "2026-11-29T10:02:23.442Z",
+    "quantity": 0
   },
   {
     "id": "product-2eee4331-6f39-4d4a-b1b0-06630c3f5cb5",
@@ -1422,7 +1790,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:40:01.116Z",
-    "updatedAt": "2026-11-29T10:02:35.431Z"
+    "updatedAt": "2026-11-29T10:02:35.431Z",
+    "quantity": 0
   },
   {
     "id": "product-10611776-1492-4d27-b9c9-da64ba07af47",
@@ -1447,7 +1816,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:37:28.640Z",
-    "updatedAt": "2026-11-29T10:02:47.664Z"
+    "updatedAt": "2026-11-29T10:02:47.664Z",
+    "quantity": 0
   },
   {
     "id": "product-8bae31da-10e0-4c62-891a-a6baf8830160",
@@ -1472,7 +1842,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:20:06.896Z",
-    "updatedAt": "2026-11-29T10:03:02.186Z"
+    "updatedAt": "2026-11-29T10:03:02.186Z",
+    "quantity": 0
   },
   {
     "id": "product-00358272-6baf-462b-966a-7680089bc997",
@@ -1497,7 +1868,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:18:33.441Z",
-    "updatedAt": "2026-11-29T10:03:19.662Z"
+    "updatedAt": "2026-11-29T10:03:19.662Z",
+    "quantity": 0
   },
   {
     "id": "product-f5f21e95-1b58-46d7-b574-8ed97b8eae27",
@@ -1522,7 +1894,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:12:05.704Z",
-    "updatedAt": "2026-11-29T10:03:32.902Z"
+    "updatedAt": "2026-11-29T10:03:32.902Z",
+    "quantity": 0
   },
   {
     "id": "product-6867d1f5-d6d5-43d7-8b2d-11f92969d3f1",
@@ -1547,7 +1920,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T03:17:18.748Z",
-    "updatedAt": "2026-11-29T03:29:04.788Z"
+    "updatedAt": "2026-11-29T03:29:04.788Z",
+    "quantity": 0
   },
   {
     "id": "product-18ee8f6f-7cc2-4c65-b241-00741d46c8bf",
@@ -1572,7 +1946,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T02:57:07.884Z",
-    "updatedAt": "2026-11-29T03:29:15.214Z"
+    "updatedAt": "2026-11-29T03:29:15.214Z",
+    "quantity": 0
   },
   {
     "id": "product-fb89c677-cc43-4cc5-ad8a-1ca6148cdd36",
@@ -1597,7 +1972,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T02:40:48.541Z",
-    "updatedAt": "2026-11-29T10:03:53.305Z"
+    "updatedAt": "2026-11-29T10:03:53.305Z",
+    "quantity": 0
   },
   {
     "id": "product-ffd8d196-fefe-4156-b041-1aab28676e6d",
@@ -1622,7 +1998,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T02:38:50.381Z",
-    "updatedAt": "2026-11-29T10:04:11.817Z"
+    "updatedAt": "2026-11-29T10:04:11.817Z",
+    "quantity": 0
   },
   {
     "id": "product-d03f419e-0519-41a2-aa9c-52b563bf9c66",
@@ -1647,7 +2024,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:47:46.768Z",
-    "updatedAt": "2026-11-28T18:47:46.768Z"
+    "updatedAt": "2026-11-28T18:47:46.768Z",
+    "quantity": 0
   },
   {
     "id": "product-ccfa6a50-41e5-4e64-8370-035c1c830a6e",
@@ -1672,7 +2050,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:46:32.508Z",
-    "updatedAt": "2026-11-28T18:46:32.508Z"
+    "updatedAt": "2026-11-28T18:46:32.508Z",
+    "quantity": 0
   },
   {
     "id": "product-648d9d87-422d-461a-a225-94f8c7197e7e",
@@ -1697,7 +2076,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:36:08.523Z",
-    "updatedAt": "2026-11-28T18:36:08.523Z"
+    "updatedAt": "2026-11-28T18:36:08.523Z",
+    "quantity": 0
   },
   {
     "id": "product-bc81a459-ed01-4252-ba32-f5c164206b0d",
@@ -1722,7 +2102,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:34:52.106Z",
-    "updatedAt": "2026-11-28T18:34:52.106Z"
+    "updatedAt": "2026-11-28T18:34:52.106Z",
+    "quantity": 0
   },
   {
     "id": "product-ffd1a89e-bd3d-426c-b317-c8e2d0fc0106",
@@ -1747,7 +2128,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:21:13.140Z",
-    "updatedAt": "2026-11-28T18:21:13.140Z"
+    "updatedAt": "2026-11-28T18:21:13.140Z",
+    "quantity": 0
   },
   {
     "id": "product-be6b6108-8cde-4f58-99d4-fbe8719a0f38",
@@ -1772,7 +2154,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:18:11.417Z",
-    "updatedAt": "2026-11-28T18:18:11.417Z"
+    "updatedAt": "2026-11-28T18:18:11.417Z",
+    "quantity": 0
   },
   {
     "id": "product-fa9b6e32-ed09-496b-be97-23a4fa3cfc1e",
@@ -1797,7 +2180,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:04:18.160Z",
-    "updatedAt": "2026-11-28T18:04:18.160Z"
+    "updatedAt": "2026-11-28T18:04:18.160Z",
+    "quantity": 0
   },
   {
     "id": "product-719567b1-7b55-40cd-aaea-e249700c390e",
@@ -1822,7 +2206,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T17:54:41.563Z",
-    "updatedAt": "2026-11-28T17:54:41.563Z"
+    "updatedAt": "2026-11-28T17:54:41.563Z",
+    "quantity": 0
   },
   {
     "id": "product-f07af6cb-6c7e-422c-8279-852bf1d63ec3",
@@ -1847,7 +2232,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T17:37:03.786Z",
-    "updatedAt": "2026-11-28T17:37:03.786Z"
+    "updatedAt": "2026-11-28T17:37:03.786Z",
+    "quantity": 0
   },
   {
     "id": "product-c812186d-82a4-40ad-bdc9-950024f60a28",
@@ -1872,7 +2258,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T17:27:32.189Z",
-    "updatedAt": "2026-11-28T17:27:52.835Z"
+    "updatedAt": "2026-11-28T17:27:52.835Z",
+    "quantity": 0
   },
   {
     "id": "product-0754ea73-a4e6-4259-a5a5-4df4bb0e6d20",
@@ -1897,7 +2284,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T17:20:10.733Z",
-    "updatedAt": "2026-11-28T17:20:10.733Z"
+    "updatedAt": "2026-11-28T17:20:10.733Z",
+    "quantity": 0
   },
   {
     "id": "product-b89f0f64-24b1-4ee6-b3c8-a5bb07aa53aa",
@@ -1922,7 +2310,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T17:08:50.910Z",
-    "updatedAt": "2026-11-28T17:08:50.910Z"
+    "updatedAt": "2026-11-28T17:08:50.910Z",
+    "quantity": 0
   },
   {
     "id": "product-01db443f-6b7f-4766-ac2b-dd8c69b10366",
@@ -1947,7 +2336,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T16:52:53.775Z",
-    "updatedAt": "2026-11-28T18:21:25.184Z"
+    "updatedAt": "2026-11-28T18:21:25.184Z",
+    "quantity": 0
   },
   {
     "id": "product-c23dc745-0121-4658-bc98-987d400aba91",
@@ -1972,7 +2362,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T16:50:15.686Z",
-    "updatedAt": "2026-11-28T16:50:15.686Z"
+    "updatedAt": "2026-11-28T16:50:15.686Z",
+    "quantity": 0
   },
   {
     "id": "product-34a8b1db-f3d7-4773-9d4d-748fa31d5620",
@@ -1997,7 +2388,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T16:39:01.795Z",
-    "updatedAt": "2026-11-29T02:04:53.241Z"
+    "updatedAt": "2026-11-29T02:04:53.241Z",
+    "quantity": 0
   },
   {
     "id": "product-c0a1eeac-542d-4c7e-8c4f-80ab4e0aadd8",
@@ -2082,7 +2474,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T13:16:36.499Z",
-    "updatedAt": "2026-11-28T13:16:36.499Z"
+    "updatedAt": "2026-11-28T13:16:36.499Z",
+    "quantity": 0
   },
   {
     "id": "product-47ca0c32-ebbf-43b0-a0f4-c2912ab2990b",
@@ -2127,7 +2520,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T13:12:16.534Z",
-    "updatedAt": "2026-11-28T13:12:16.534Z"
+    "updatedAt": "2026-11-28T13:12:16.534Z",
+    "quantity": 0
   },
   {
     "id": "product-4d67e1fb-68f4-41f5-b84f-527aaae03352",
@@ -2176,7 +2570,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T13:09:09.229Z",
-    "updatedAt": "2026-11-28T13:09:09.229Z"
+    "updatedAt": "2026-11-28T13:09:09.229Z",
+    "quantity": 0
   },
   {
     "id": "product-dd54958e-0163-473e-9cd6-c55556c2fbfa",
@@ -2201,7 +2596,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T00:31:19.233Z",
-    "updatedAt": "2026-11-28T00:31:38.142Z"
+    "updatedAt": "2026-11-28T00:31:38.142Z",
+    "quantity": 0
   },
   {
     "id": "product-4b97c406-1099-4d17-b664-3a29d88323d1",
@@ -2250,7 +2646,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T00:21:50.223Z",
-    "updatedAt": "2026-11-28T00:32:02.831Z"
+    "updatedAt": "2026-11-28T00:32:02.831Z",
+    "quantity": 0
   },
   {
     "id": "product-4e87cf9f-e682-4b86-a8eb-1543ae4c036f",
@@ -2275,7 +2672,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T00:03:37.324Z",
-    "updatedAt": "2026-11-28T00:03:37.324Z"
+    "updatedAt": "2026-11-28T00:03:37.324Z",
+    "quantity": 0
   },
   {
     "id": "product-198e67f7-0c19-462a-9d81-83ff6fb82674",
@@ -2300,7 +2698,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-27T23:58:52.959Z",
-    "updatedAt": "2026-11-28T00:03:50.942Z"
+    "updatedAt": "2026-11-28T00:03:50.942Z",
+    "quantity": 0
   },
   {
     "id": "product-9ad27de8-cc53-4d62-80f5-bef72ea83b83",
@@ -2341,7 +2740,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-27T23:54:52.796Z",
-    "updatedAt": "2026-11-28T00:02:01.165Z"
+    "updatedAt": "2026-11-28T00:02:01.165Z",
+    "quantity": 0
   },
   {
     "id": "product-ea341234-be67-499a-bcdc-55f77c4e1595",
@@ -2366,7 +2766,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-27T23:39:01.910Z",
-    "updatedAt": "2026-11-27T23:40:11.456Z"
+    "updatedAt": "2026-11-27T23:40:11.456Z",
+    "quantity": 0
   },
   {
     "id": "product-904d52ae-028d-4695-a6d5-ede0e38b739c",
@@ -2391,7 +2792,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-27T23:23:48.775Z",
-    "updatedAt": "2026-11-27T23:39:48.461Z"
+    "updatedAt": "2026-11-27T23:39:48.461Z",
+    "quantity": 0
   },
   {
     "id": "product-4b87eec9-cd61-4e4e-b4ab-ba06721ef0bf",
@@ -2428,7 +2830,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-27T23:21:35.258Z",
-    "updatedAt": "2026-11-27T23:21:35.258Z"
+    "updatedAt": "2026-11-27T23:21:35.258Z",
+    "quantity": 0
   },
   {
     "id": "product-49b78bfc-62ce-4a5e-9b0d-3368d3b88feb",
@@ -2465,7 +2868,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-27T23:03:39.683Z",
-    "updatedAt": "2026-11-27T23:03:39.683Z"
+    "updatedAt": "2026-11-27T23:03:39.683Z",
+    "quantity": 0
   },
   {
     "id": "product-f09556eb-35c4-450a-a340-0d1e5a133a85",
@@ -2490,7 +2894,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-27T22:37:29.192Z",
-    "updatedAt": "2026-11-27T22:37:29.192Z"
+    "updatedAt": "2026-11-27T22:37:29.192Z",
+    "quantity": 0
   },
   {
     "id": "product-c0f2d629-4cc7-4e6b-a867-1bd203e1b244",
@@ -2527,7 +2932,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-27T18:20:04.798Z",
-    "updatedAt": "2026-11-27T18:20:04.798Z"
+    "updatedAt": "2026-11-27T18:20:04.798Z",
+    "quantity": 0
   },
   {
     "id": "product-3434ad98-afa8-40c2-87f0-d07f437d33da",
@@ -2560,7 +2966,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-27T18:07:08.325Z",
-    "updatedAt": "2026-11-27T22:48:55.199Z"
+    "updatedAt": "2026-11-27T22:48:55.199Z",
+    "quantity": 0
   },
   {
     "id": "product-c95b67dc-890e-4fa3-a2ca-051c653fe883",
@@ -2597,7 +3004,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-27T17:43:48.386Z",
-    "updatedAt": "2026-11-27T17:43:48.386Z"
+    "updatedAt": "2026-11-27T17:43:48.386Z",
+    "quantity": 0
   },
   {
     "id": "product-6e46cd36-6527-4cab-9235-128fcd903d15",
@@ -2642,7 +3050,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-26T20:54:43.262Z",
-    "updatedAt": "2026-11-26T20:54:43.262Z"
+    "updatedAt": "2026-11-26T20:54:43.262Z",
+    "quantity": 0
   },
   {
     "id": "product-c1c3cbe4-1ded-49d9-a8b6-8eddea6aae70",
@@ -2675,7 +3084,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-26T20:39:44.258Z",
-    "updatedAt": "2026-11-26T20:39:44.258Z"
+    "updatedAt": "2026-11-26T20:39:44.258Z",
+    "quantity": 0
   },
   {
     "id": "product-c23f91dd-ba40-49aa-8294-cb9831ffc965",
@@ -2708,7 +3118,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-26T20:34:47.441Z",
-    "updatedAt": "2026-11-26T20:34:47.441Z"
+    "updatedAt": "2026-11-26T20:34:47.441Z",
+    "quantity": 0
   },
   {
     "id": "product-b3a2fac6-ad18-49a9-99dc-a392b15dba44",
@@ -2741,7 +3152,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-26T20:27:25.324Z",
-    "updatedAt": "2026-11-26T20:33:26.494Z"
+    "updatedAt": "2026-11-26T20:33:26.494Z",
+    "quantity": 0
   },
   {
     "id": "product-a27b6197-583f-4fb3-b467-92e7e34019c4",
@@ -2770,7 +3182,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-26T20:06:40.054Z",
-    "updatedAt": "2026-11-26T20:11:29.620Z"
+    "updatedAt": "2026-11-26T20:11:29.620Z",
+    "quantity": 0
   },
   {
     "id": "product-a063a492-d4a1-4414-99be-1364cad17db1",
@@ -2839,7 +3252,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-26T19:49:20.072Z",
-    "updatedAt": "2026-11-26T19:49:20.072Z"
+    "updatedAt": "2026-11-26T19:49:20.072Z",
+    "quantity": 0
   },
   {
     "id": "product-4b7a6a94-1600-41fe-a209-9f94224ce21a",
@@ -2876,7 +3290,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T19:04:40.299Z",
-    "updatedAt": "2026-11-23T19:04:40.299Z"
+    "updatedAt": "2026-11-23T19:04:40.299Z",
+    "quantity": 0
   },
   {
     "id": "product-a0a46232-cddf-4631-b871-6673943beb63",
@@ -2929,7 +3344,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T16:16:34.729Z",
-    "updatedAt": "2026-11-23T16:16:34.729Z"
+    "updatedAt": "2026-11-23T16:16:34.729Z",
+    "quantity": 0
   },
   {
     "id": "product-2ab818f6-c707-4ca0-a922-872774c608a4",
@@ -2982,7 +3398,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T16:07:01.358Z",
-    "updatedAt": "2026-11-23T16:07:01.358Z"
+    "updatedAt": "2026-11-23T16:07:01.358Z",
+    "quantity": 0
   },
   {
     "id": "product-531df201-3ff0-4a1b-bf27-57269ca0c1a7",
@@ -3019,7 +3436,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T15:12:28.191Z",
-    "updatedAt": "2026-11-23T15:12:28.191Z"
+    "updatedAt": "2026-11-23T15:12:28.191Z",
+    "quantity": 0
   },
   {
     "id": "product-fbf1cbfe-3bf0-431a-aee8-81918396843b",
@@ -3064,7 +3482,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T10:06:06.456Z",
-    "updatedAt": "2026-11-23T10:06:06.456Z"
+    "updatedAt": "2026-11-23T10:06:06.456Z",
+    "quantity": 0
   },
   {
     "id": "product-823af1bc-39e3-440d-86d0-3600ee5af61d",
@@ -3105,7 +3524,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T09:48:55.183Z",
-    "updatedAt": "2026-11-23T09:48:55.183Z"
+    "updatedAt": "2026-11-23T09:48:55.183Z",
+    "quantity": 0
   },
   {
     "id": "product-1f8438b7-4e67-40f8-aedb-ba24f526b177",
@@ -3142,7 +3562,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T09:28:10.226Z",
-    "updatedAt": "2026-11-23T09:28:10.226Z"
+    "updatedAt": "2026-11-23T09:28:10.226Z",
+    "quantity": 0
   },
   {
     "id": "product-4fe024a9-174c-4e39-b4e9-e202c4a6ff13",
@@ -3179,7 +3600,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T09:07:57.801Z",
-    "updatedAt": "2026-11-23T09:07:57.801Z"
+    "updatedAt": "2026-11-23T09:07:57.801Z",
+    "quantity": 0
   },
   {
     "id": "product-bb3f5131-c72d-479f-bfeb-845c4a62f3d1",
@@ -3216,7 +3638,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T08:29:07.546Z",
-    "updatedAt": "2026-11-23T08:29:07.546Z"
+    "updatedAt": "2026-11-23T08:29:07.546Z",
+    "quantity": 0
   },
   {
     "id": "product-c6f749ff-0297-4ee4-8b22-af0281be0765",
@@ -3253,7 +3676,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T08:04:11.389Z",
-    "updatedAt": "2026-11-23T08:04:11.389Z"
+    "updatedAt": "2026-11-23T08:04:11.389Z",
+    "quantity": 0
   },
   {
     "id": "product-cc6df73c-eb04-4d30-914c-c2d1bc0a7bd6",
@@ -3290,7 +3714,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T07:42:18.650Z",
-    "updatedAt": "2026-11-23T07:42:18.650Z"
+    "updatedAt": "2026-11-23T07:42:18.650Z",
+    "quantity": 0
   },
   {
     "id": "product-fe19b9be-d908-4f78-981c-3499c369e343",
@@ -3315,7 +3740,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T07:21:47.827Z",
-    "updatedAt": "2026-11-23T07:21:47.827Z"
+    "updatedAt": "2026-11-23T07:21:47.827Z",
+    "quantity": 0
   },
   {
     "id": "product-e8594c30-7267-4317-865b-7a3d2b4bf3ca",
@@ -3340,7 +3766,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T07:19:44.190Z",
-    "updatedAt": "2026-11-23T07:19:44.190Z"
+    "updatedAt": "2026-11-23T07:19:44.190Z",
+    "quantity": 0
   },
   {
     "id": "product-e126fc90-166c-48d8-be75-e74c3d56b444",
@@ -3369,7 +3796,8 @@
     "imageAlt": "✨ Available in both clear blue or white.",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T07:09:31.154Z",
-    "updatedAt": "2026-11-23T07:09:31.154Z"
+    "updatedAt": "2026-11-23T07:09:31.154Z",
+    "quantity": 0
   },
   {
     "id": "product-a50af0ab-d1f6-4118-b4f6-a4deed225e25",
@@ -3394,7 +3822,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T06:48:02.901Z",
-    "updatedAt": "2026-11-23T06:48:02.901Z"
+    "updatedAt": "2026-11-23T06:48:02.901Z",
+    "quantity": 0
   },
   {
     "id": "product-2e7410c6-b0b9-439b-965c-bf030df3a15a",
@@ -3419,7 +3848,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T06:41:30.645Z",
-    "updatedAt": "2026-11-23T06:41:30.645Z"
+    "updatedAt": "2026-11-23T06:41:30.645Z",
+    "quantity": 0
   },
   {
     "id": "product-5f3414d7-c7e7-4e9b-a9fb-a330239e5461",
@@ -3444,7 +3874,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T06:37:33.055Z",
-    "updatedAt": "2026-11-23T06:37:33.055Z"
+    "updatedAt": "2026-11-23T06:37:33.055Z",
+    "quantity": 0
   },
   {
     "id": "product-0b12ccd7-556c-4d9e-8064-f3c4f536d839",
@@ -3469,7 +3900,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T06:34:22.000Z",
-    "updatedAt": "2026-11-23T06:34:22.000Z"
+    "updatedAt": "2026-11-23T06:34:22.000Z",
+    "quantity": 0
   },
   {
     "id": "product-aaafd287-e27d-4b41-acf1-4dd12f2a9737",
@@ -3494,7 +3926,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T06:32:05.414Z",
-    "updatedAt": "2026-11-23T06:32:05.414Z"
+    "updatedAt": "2026-11-23T06:32:05.414Z",
+    "quantity": 0
   },
   {
     "id": "product-60153ad6-ab8c-4130-8db0-b41959c1c65d",
@@ -3519,7 +3952,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T06:25:38.816Z",
-    "updatedAt": "2026-11-23T06:25:38.816Z"
+    "updatedAt": "2026-11-23T06:25:38.816Z",
+    "quantity": 0
   },
   {
     "id": "product-03449b82-323d-4ba1-ae96-7aaa318243f2",
@@ -3544,7 +3978,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T06:18:24.353Z",
-    "updatedAt": "2026-11-23T06:18:24.353Z"
+    "updatedAt": "2026-11-23T06:18:24.353Z",
+    "quantity": 0
   },
   {
     "id": "product-639e3914-775c-4d3d-9045-7086ca1c6c58",
@@ -3569,7 +4004,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T06:11:51.606Z",
-    "updatedAt": "2026-11-23T06:11:51.606Z"
+    "updatedAt": "2026-11-23T06:11:51.606Z",
+    "quantity": 0
   },
   {
     "id": "product-0a822e18-ad34-4115-8f2a-67fe0e659c2d",
@@ -3594,7 +4030,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T06:06:55.482Z",
-    "updatedAt": "2026-11-23T06:06:55.482Z"
+    "updatedAt": "2026-11-23T06:06:55.482Z",
+    "quantity": 0
   },
   {
     "id": "product-b4ee3e2b-2e95-46d7-9109-d281fe5afa4d",
@@ -3619,7 +4056,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T05:59:54.887Z",
-    "updatedAt": "2026-11-23T05:59:54.887Z"
+    "updatedAt": "2026-11-23T05:59:54.887Z",
+    "quantity": 0
   },
   {
     "id": "product-27b34efc-d214-44c6-b352-18fae2623002",
@@ -3644,7 +4082,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T05:52:07.790Z",
-    "updatedAt": "2026-11-23T05:52:07.790Z"
+    "updatedAt": "2026-11-23T05:52:07.790Z",
+    "quantity": 0
   },
   {
     "id": "product-62923085-83ca-4315-8fac-3a12e3ad639c",
@@ -3669,7 +4108,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T04:39:27.599Z",
-    "updatedAt": "2026-11-23T04:39:27.599Z"
+    "updatedAt": "2026-11-23T04:39:27.599Z",
+    "quantity": 0
   },
   {
     "id": "product-18bbd973-4fd9-48cb-9bf2-ec4586f7fb09",
@@ -3694,7 +4134,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T04:31:37.034Z",
-    "updatedAt": "2026-11-23T04:31:37.034Z"
+    "updatedAt": "2026-11-23T04:31:37.034Z",
+    "quantity": 0
   },
   {
     "id": "product-f561fc6a-2f00-4566-b276-7941e7448b5a",
@@ -3719,7 +4160,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T04:24:27.498Z",
-    "updatedAt": "2026-11-23T04:24:27.498Z"
+    "updatedAt": "2026-11-23T04:24:27.498Z",
+    "quantity": 0
   },
   {
     "id": "product-cb47d898-5dc4-4a71-be12-92e96e987a2b",
@@ -3748,7 +4190,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T01:08:41.733Z",
-    "updatedAt": "2026-11-23T01:08:41.733Z"
+    "updatedAt": "2026-11-23T01:08:41.733Z",
+    "quantity": 0
   },
   {
     "id": "product-51848b7f-4d47-4b89-b0bd-acd690abbe23",
@@ -3773,7 +4216,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T00:55:59.294Z",
-    "updatedAt": "2026-11-23T00:55:59.294Z"
+    "updatedAt": "2026-11-23T00:55:59.294Z",
+    "quantity": 0
   },
   {
     "id": "product-25ca1c16-e3c2-4dc7-89d3-8836222cae4c",
@@ -3798,7 +4242,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T00:53:18.281Z",
-    "updatedAt": "2026-11-23T00:53:18.281Z"
+    "updatedAt": "2026-11-23T00:53:18.281Z",
+    "quantity": 0
   },
   {
     "id": "product-41d39049-d766-4cad-b1a4-1da5ea7b36b3",
@@ -3843,7 +4288,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T00:41:08.306Z",
-    "updatedAt": "2026-11-23T00:41:08.306Z"
+    "updatedAt": "2026-11-23T00:41:08.306Z",
+    "quantity": 0
   },
   {
     "id": "product-304bec02-d78f-47a5-bea6-751dcecf7c11",
@@ -3880,7 +4326,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T00:26:59.438Z",
-    "updatedAt": "2026-11-23T00:32:37.678Z"
+    "updatedAt": "2026-11-23T00:32:37.678Z",
+    "quantity": 0
   },
   {
     "id": "product-abb313c1-06d0-449e-8d42-0e1d2ba72f52",
@@ -3921,7 +4368,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T00:06:41.427Z",
-    "updatedAt": "2026-11-23T00:06:41.427Z"
+    "updatedAt": "2026-11-23T00:06:41.427Z",
+    "quantity": 0
   },
   {
     "id": "product-aae30892-f67e-496d-acb2-a358a0e0416f",
@@ -3958,7 +4406,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-22T23:56:20.613Z",
-    "updatedAt": "2026-11-22T23:56:20.613Z"
+    "updatedAt": "2026-11-22T23:56:20.613Z",
+    "quantity": 0
   },
   {
     "id": "product-2a21c2ac-7738-4c7c-9653-cba4f8e30f98",
@@ -4027,7 +4476,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-22T23:38:42.429Z",
-    "updatedAt": "2026-11-22T23:38:42.429Z"
+    "updatedAt": "2026-11-22T23:38:42.429Z",
+    "quantity": 0
   },
   {
     "id": "product-f0fbc756-20bd-4c9d-8b43-862b5c149d11",
@@ -4064,7 +4514,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-22T23:10:27.914Z",
-    "updatedAt": "2026-11-22T23:10:27.914Z"
+    "updatedAt": "2026-11-22T23:10:27.914Z",
+    "quantity": 0
   },
   {
     "id": "product-78a8a6cc-d424-42b0-9e4e-4b59b54c26d5",
@@ -4097,7 +4548,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-22T22:59:56.226Z",
-    "updatedAt": "2026-11-22T22:59:56.226Z"
+    "updatedAt": "2026-11-22T22:59:56.226Z",
+    "quantity": 0
   },
   {
     "id": "product-44a90a25-ea60-42be-8c9b-fc2081aaf7d6",
@@ -4126,7 +4578,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-17T12:01:50.976Z",
-    "updatedAt": "2026-11-29T13:16:30.049Z"
+    "updatedAt": "2026-11-29T13:16:30.049Z",
+    "quantity": 0
   },
   {
     "id": "product-8797b1af-5e2a-4a36-b134-d7a8e7b63dab",
@@ -4159,7 +4612,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-15T03:06:41.062Z",
-    "updatedAt": "2026-11-15T03:06:41.062Z"
+    "updatedAt": "2026-11-15T03:06:41.062Z",
+    "quantity": 0
   },
   {
     "id": "product-26b14ebf-b877-4a1c-baf1-75a621d79ee9",
@@ -4192,7 +4646,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-14T16:21:46.181Z",
-    "updatedAt": "2026-11-14T16:21:46.181Z"
+    "updatedAt": "2026-11-14T16:21:46.181Z",
+    "quantity": 0
   },
   {
     "id": "product-504d18b8-4cac-4cd0-b32d-3476fd640b66",
@@ -4241,7 +4696,8 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-13T18:51:45.719Z",
-    "updatedAt": "2026-11-13T18:51:45.719Z"
+    "updatedAt": "2026-11-13T18:51:45.719Z",
+    "quantity": 0
   },
   {
     "id": "product-8c54c3fc-d218-4c4e-8a88-2666eef2c9f0",
@@ -4266,7 +4722,8 @@
     "imageAlt": "Shanks [Ryuda]",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-13T18:12:07.651Z",
-    "updatedAt": "2026-11-28T18:50:54.983Z"
+    "updatedAt": "2026-11-28T18:50:54.983Z",
+    "quantity": 0
   },
   {
     "id": "product-ea375182-835a-4737-8ead-ea27a6c3d0b2",
@@ -4291,7 +4748,8 @@
         "src": "images/products/onepiece/OP Base Shop Limited Card Collection Vol 1.jpg",
         "alt": "Base Shop Limited Card Collection Vol.1"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-28ddafdb-8e4f-4f69-8889-ee71696c6ea7",
@@ -4316,7 +4774,8 @@
         "src": "images/products/onepiece/OP Promotion Pack 2022 Vol 2.jpg",
         "alt": "Promotion Pack 2022 Vol. 2"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-f6f6f777-49f7-461d-b738-4c0b5ffaae6b",
@@ -4341,7 +4800,8 @@
         "src": "images/products/onepiece/OP Promotion Pack Vol 9.jpg",
         "alt": "Promotion Pack Vol. 9"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-82bb26bb-6c53-44c9-8f4d-58c057b5a117",
@@ -4366,7 +4826,8 @@
     "imageAlt": "Pitch Black Booster Pack",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T18:59:06.243Z",
-    "updatedAt": "2026-11-29T08:48:59.573Z"
+    "updatedAt": "2026-11-29T08:48:59.573Z",
+    "quantity": 0
   },
   {
     "id": "product-7516fb79-63fc-4aa8-aa04-ba0f5ee842aa",
@@ -4391,7 +4852,8 @@
     "imageAlt": "Chaos Rising Booster Pack",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T18:55:40.546Z",
-    "updatedAt": "2026-11-29T03:21:19.987Z"
+    "updatedAt": "2026-11-29T03:21:19.987Z",
+    "quantity": 0
   },
   {
     "id": "product-75e1acca-9bf3-48ca-a5fc-61e38a96c8a3",
@@ -4416,7 +4878,8 @@
     "imageAlt": "Perfect Order Booster Pack",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T18:50:53.370Z",
-    "updatedAt": "2026-11-29T03:23:16.603Z"
+    "updatedAt": "2026-11-29T03:23:16.603Z",
+    "quantity": 0
   },
   {
     "id": "product-ff32a967-0a67-4138-b26f-518285463cd5",
@@ -4441,7 +4904,8 @@
     "imageAlt": "Pikachu WCS 2026 (English/Sealed)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T18:41:43.428Z",
-    "updatedAt": "2026-11-29T16:06:39.563Z"
+    "updatedAt": "2026-11-29T16:06:39.563Z",
+    "quantity": 0
   },
   {
     "id": "product-9b1f6436-3053-4128-bf26-3bb80b626a05",
@@ -4466,7 +4930,8 @@
     "imageAlt": "Pikachu WCS 2026 (Japanese)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T18:37:54.015Z",
-    "updatedAt": "2026-11-29T16:06:51.841Z"
+    "updatedAt": "2026-11-29T16:06:51.841Z",
+    "quantity": 0
   },
   {
     "id": "product-6e89c81c-f496-4483-a7d9-0f66511ee522",
@@ -4491,7 +4956,8 @@
     "imageAlt": "Mega Lucario ex Premium Figure Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T16:30:18.740Z",
-    "updatedAt": "2026-11-29T15:18:50.923Z"
+    "updatedAt": "2026-11-29T15:18:50.923Z",
+    "quantity": 0
   },
   {
     "id": "product-e0065eda-30d6-42ea-ae7d-c1d715a37bc1",
@@ -4516,7 +4982,8 @@
     "imageAlt": "Enhanced 2-Pack Blister (Palafin, Baxcalibur & Garganacl)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T16:21:21.209Z",
-    "updatedAt": "2026-11-29T13:38:06.182Z"
+    "updatedAt": "2026-11-29T13:38:06.182Z",
+    "quantity": 0
   },
   {
     "id": "product-0f5f7324-d6b3-436d-8451-c0ad46098380",
@@ -4541,7 +5008,8 @@
     "imageAlt": "Hop's Snorlax Journey Together Stamped",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T16:17:18.938Z",
-    "updatedAt": "2026-11-29T16:06:13.357Z"
+    "updatedAt": "2026-11-29T16:06:13.357Z",
+    "quantity": 0
   },
   {
     "id": "product-23f9bcd9-a6ae-44d0-9f91-621f7a2f17b7",
@@ -4566,7 +5034,8 @@
     "imageAlt": "Iono Premium Tournament Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T10:03:28.202Z",
-    "updatedAt": "2026-11-29T16:12:51.570Z"
+    "updatedAt": "2026-11-29T16:12:51.570Z",
+    "quantity": 0
   },
   {
     "id": "product-aba04223-f0c3-4a06-be3b-2aa9b6e9e87a",
@@ -4591,7 +5060,8 @@
     "imageAlt": "Mega Evolutions 1-Pack Checklane Blister (Tyranitar)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T09:57:22.781Z",
-    "updatedAt": "2026-11-29T13:17:19.740Z"
+    "updatedAt": "2026-11-29T13:17:19.740Z",
+    "quantity": 0
   },
   {
     "id": "product-cec8f6b5-40e0-4492-9694-9e46e4e96203",
@@ -4616,7 +5086,8 @@
     "imageAlt": "Mega Evolutions 1-Pack Checklane Blister (Meowscarada)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T09:55:59.664Z",
-    "updatedAt": "2026-11-29T13:18:27.616Z"
+    "updatedAt": "2026-11-29T13:18:27.616Z",
+    "quantity": 0
   },
   {
     "id": "product-309332da-9ab3-403c-bed7-e2af45909bf6",
@@ -4641,7 +5112,8 @@
     "imageAlt": "Destined Rivals 1-Pack Checklane Blister (Skeledirge)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T09:47:10.149Z",
-    "updatedAt": "2026-11-29T10:16:51.954Z"
+    "updatedAt": "2026-11-29T10:16:51.954Z",
+    "quantity": 0
   },
   {
     "id": "product-f7373317-a0fa-452a-ad67-5933cefa293e",
@@ -4666,7 +5138,8 @@
     "imageAlt": "Destined Rivals 1-Pack Checklane Blister (Togekiss)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T09:44:19.526Z",
-    "updatedAt": "2026-11-29T10:17:03.763Z"
+    "updatedAt": "2026-11-29T10:17:03.763Z",
+    "quantity": 0
   },
   {
     "id": "product-51b57212-18a6-42d4-a0e5-703383f1eed0",
@@ -4691,7 +5164,8 @@
     "imageAlt": "Mega Evolutions 3-Pack Blister (Golduck)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T09:09:58.988Z",
-    "updatedAt": "2026-11-29T15:53:24.106Z"
+    "updatedAt": "2026-11-29T15:53:24.106Z",
+    "quantity": 0
   },
   {
     "id": "product-a1a67187-2fcd-49ae-8a54-d77810f914e3",
@@ -4716,7 +5190,8 @@
     "imageAlt": "Lumiose City Mini Tin",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T08:59:41.203Z",
-    "updatedAt": "2026-11-29T15:57:18.707Z"
+    "updatedAt": "2026-11-29T15:57:18.707Z",
+    "quantity": 0
   },
   {
     "id": "product-df7da132-acb5-40b2-93f2-e1c339953e8a",
@@ -4741,7 +5216,8 @@
     "imageAlt": "Mega Moonlit Tin (Mega Gengar ex + Mega Clefable ex)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T08:29:14.351Z",
-    "updatedAt": "2026-11-29T15:57:33.375Z"
+    "updatedAt": "2026-11-29T15:57:33.375Z",
+    "quantity": 0
   },
   {
     "id": "product-5042e8e3-7954-47aa-87ad-50e2f69554f6",
@@ -4766,7 +5242,8 @@
     "imageAlt": "Mega Evolutions 1-Pack Blister (Drifloon)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T08:18:00.715Z",
-    "updatedAt": "2026-11-29T15:52:46.378Z"
+    "updatedAt": "2026-11-29T15:52:46.378Z",
+    "quantity": 0
   },
   {
     "id": "product-f98ba7fa-5452-46f7-9767-3c1891d048d7",
@@ -4791,7 +5268,8 @@
     "imageAlt": "2024 Pokémon TCG World Championships Decks (Set of 4)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T08:10:01.534Z",
-    "updatedAt": "2026-11-29T16:03:49.632Z"
+    "updatedAt": "2026-11-29T16:03:49.632Z",
+    "quantity": 0
   },
   {
     "id": "product-00c86889-f9b4-4925-94a0-c079ef262449",
@@ -4816,7 +5294,8 @@
     "imageAlt": "Team Rocket's Zapdos Destined Rivals Stamped",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T07:56:21.585Z",
-    "updatedAt": "2026-11-29T16:09:55.033Z"
+    "updatedAt": "2026-11-29T16:09:55.033Z",
+    "quantity": 0
   },
   {
     "id": "product-9056241a-f4cb-4345-be53-2c8295b88012",
@@ -4841,7 +5320,8 @@
     "imageAlt": "Mega Evolutions Booster Sleeve Art Set (4 sleeves)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T05:29:21.159Z",
-    "updatedAt": "2026-11-29T15:49:40.339Z"
+    "updatedAt": "2026-11-29T15:49:40.339Z",
+    "quantity": 0
   },
   {
     "id": "product-2537a5f4-5561-4bda-9466-4323817cf263",
@@ -4866,7 +5346,8 @@
     "imageAlt": "Mega Evolutions Booster Sleeve",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T05:27:39.965Z",
-    "updatedAt": "2026-11-29T15:49:51.482Z"
+    "updatedAt": "2026-11-29T15:49:51.482Z",
+    "quantity": 0
   },
   {
     "id": "product-eeae566b-13ae-4933-bebe-cadae306ea70",
@@ -4891,7 +5372,8 @@
     "imageAlt": "Mega Evolutions Booster Pack Art Set (4 packs)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T05:17:13.462Z",
-    "updatedAt": "2026-11-29T15:50:08.310Z"
+    "updatedAt": "2026-11-29T15:50:08.310Z",
+    "quantity": 0
   },
   {
     "id": "product-d3c21a05-ee01-4517-b67d-1fdf7b73bb17",
@@ -4916,7 +5398,8 @@
     "imageAlt": "Mega Evolutions Booster Pack",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T05:14:55.248Z",
-    "updatedAt": "2026-11-29T15:50:14.283Z"
+    "updatedAt": "2026-11-29T15:50:14.283Z",
+    "quantity": 0
   },
   {
     "id": "product-ea1ffbb5-a486-4649-b4e9-140bfa0fe609",
@@ -4941,7 +5424,8 @@
     "imageAlt": "Shrouded Fable Booster Bundle",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T04:58:17.714Z",
-    "updatedAt": "2026-11-29T15:38:26.981Z"
+    "updatedAt": "2026-11-29T15:38:26.981Z",
+    "quantity": 0
   },
   {
     "id": "product-83eb48e5-afe6-46e6-a59f-0acec2d2bb20",
@@ -4966,7 +5450,8 @@
     "imageAlt": "Shrouded Fable Elite Trainer Box",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T04:49:21.207Z",
-    "updatedAt": "2026-11-29T15:37:41.613Z"
+    "updatedAt": "2026-11-29T15:37:41.613Z",
+    "quantity": 0
   },
   {
     "id": "product-e740fcc9-d88c-40e4-8a6f-a6d36d1555f8",
@@ -4991,7 +5476,8 @@
     "imageAlt": "Shrouded Fable Mini Tin Display",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T04:38:24.209Z",
-    "updatedAt": "2026-11-29T15:57:51.103Z"
+    "updatedAt": "2026-11-29T15:57:51.103Z",
+    "quantity": 0
   },
   {
     "id": "product-0ac8a927-09c8-4f03-b210-fe1b8f346c49",
@@ -5016,7 +5502,8 @@
     "imageAlt": "Shrouded Fable Kingdra & Greninja Ex Illustration Collection Set",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T04:29:42.451Z",
-    "updatedAt": "2026-11-29T15:38:11.994Z"
+    "updatedAt": "2026-11-29T15:38:11.994Z",
+    "quantity": 0
   },
   {
     "id": "product-25fdd247-ed15-461f-9e7f-e60497b4da34",
@@ -5041,7 +5528,8 @@
     "imageAlt": "Paldea Evolved 1-Pack Checklane Blister (Dondozo)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T04:18:00.457Z",
-    "updatedAt": "2026-11-29T16:00:11.150Z"
+    "updatedAt": "2026-11-29T16:00:11.150Z",
+    "quantity": 0
   },
   {
     "id": "product-461b1759-57f5-45a8-a5b5-873b2d4134d9",
@@ -5066,7 +5554,8 @@
     "imageAlt": "Paldea Evolved 1-Pack Checklane Blister (Armarouge)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T03:59:06.915Z",
-    "updatedAt": "2026-11-29T15:59:57.971Z"
+    "updatedAt": "2026-11-29T15:59:57.971Z",
+    "quantity": 0
   },
   {
     "id": "product-4f919784-c27f-48f1-ba8a-cab544b044f2",
@@ -5091,7 +5580,8 @@
     "imageAlt": "Back To School Eraser Blister",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T03:38:35.837Z",
-    "updatedAt": "2026-11-29T16:03:12.192Z"
+    "updatedAt": "2026-11-29T16:03:12.192Z",
+    "quantity": 0
   },
   {
     "id": "product-e9972b52-8621-42e4-85c2-989decb33691",
@@ -5116,7 +5606,8 @@
     "imageAlt": "Stella Crown 1-Pack Checklane Blister Koraidon)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T03:33:15.312Z",
-    "updatedAt": "2026-11-29T16:11:15.914Z"
+    "updatedAt": "2026-11-29T16:11:15.914Z",
+    "quantity": 0
   },
   {
     "id": "product-e5402566-f232-4365-98c4-1aaa548d6e09",
@@ -5141,7 +5632,8 @@
     "imageAlt": "Stella Crown 1-Pack  Checklane Blister (Iron Thorns)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T03:20:48.979Z",
-    "updatedAt": "2026-11-29T16:10:35.777Z"
+    "updatedAt": "2026-11-29T16:10:35.777Z",
+    "quantity": 0
   },
   {
     "id": "product-ac1ef396-4058-4d32-89f5-5774b385aef5",
@@ -5166,7 +5658,8 @@
     "imageAlt": "Stella Crown 1-Pack Blister (Horsea)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T03:07:52.524Z",
-    "updatedAt": "2026-11-29T16:10:54.728Z"
+    "updatedAt": "2026-11-29T16:10:54.728Z",
+    "quantity": 0
   },
   {
     "id": "product-1ba16fdc-056c-4727-b161-80bf5ac17f6a",
@@ -5191,7 +5684,8 @@
     "imageAlt": "Astral Radiance 1-Pack Blister (Oricorio)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T02:57:19.177Z",
-    "updatedAt": "2026-11-29T10:01:51.710Z"
+    "updatedAt": "2026-11-29T10:01:51.710Z",
+    "quantity": 0
   },
   {
     "id": "product-5e039ccb-610f-4fe0-b170-bbb3ac5fef83",
@@ -5216,7 +5710,8 @@
     "imageAlt": "Venusaur Ex & Blastoise ex Premium Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T22:07:42.624Z",
-    "updatedAt": "2026-11-29T15:29:40.454Z"
+    "updatedAt": "2026-11-29T15:29:40.454Z",
+    "quantity": 0
   },
   {
     "id": "product-0ec76b91-9061-4fb6-9caf-b9c61a98442f",
@@ -5241,7 +5736,8 @@
     "imageAlt": "Blaziken Ex Special Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T22:03:26.951Z",
-    "updatedAt": "2026-11-29T15:17:13.640Z"
+    "updatedAt": "2026-11-29T15:17:13.640Z",
+    "quantity": 0
   },
   {
     "id": "product-7d9621ed-efe7-4523-bcbc-a50b90079ff6",
@@ -5266,7 +5762,8 @@
     "imageAlt": "Salamence ex & Reshiram ex Premium Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:49:15.739Z",
-    "updatedAt": "2026-11-29T15:28:12.005Z"
+    "updatedAt": "2026-11-29T15:28:12.005Z",
+    "quantity": 0
   },
   {
     "id": "product-1ae93da8-cfd4-4cf9-bd8f-eb26e646ccd5",
@@ -5291,7 +5788,8 @@
     "imageAlt": "Team Rocket’s Moltres ex Ultra-Premium Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:44:09.740Z",
-    "updatedAt": "2026-11-29T15:29:08.129Z"
+    "updatedAt": "2026-11-29T15:29:08.129Z",
+    "quantity": 0
   },
   {
     "id": "product-64da1c48-3a94-40e5-934e-93d53a072d1d",
@@ -5316,7 +5814,8 @@
     "imageAlt": "Terapagos Ex Ultra Premium Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:40:31.192Z",
-    "updatedAt": "2026-11-29T15:41:04.120Z"
+    "updatedAt": "2026-11-29T15:41:04.120Z",
+    "quantity": 0
   },
   {
     "id": "product-8f31a344-5b8a-457f-9f92-96c79676ad83",
@@ -5341,7 +5840,8 @@
     "imageAlt": "Mega Latias Ex Box",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:36:33.522Z",
-    "updatedAt": "2026-11-29T15:18:23.115Z"
+    "updatedAt": "2026-11-29T15:18:23.115Z",
+    "quantity": 0
   },
   {
     "id": "product-0d33ef18-53a3-40d9-bd94-bf9dca0c5354",
@@ -5366,7 +5866,8 @@
     "imageAlt": "Houndstone Ex Box",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:31:27.605Z",
-    "updatedAt": "2026-11-29T15:17:35.747Z"
+    "updatedAt": "2026-11-29T15:17:35.747Z",
+    "quantity": 0
   },
   {
     "id": "product-7bcaf3b8-78d8-449f-a9b3-41e3a7061582",
@@ -5391,7 +5892,8 @@
     "imageAlt": "Scarlet & Violet 3 Pack Blister (Dondozo)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:25:19.650Z",
-    "updatedAt": "2026-11-29T15:02:17.172Z"
+    "updatedAt": "2026-11-29T15:02:17.172Z",
+    "quantity": 0
   },
   {
     "id": "product-4c98ffc4-61ab-4261-ab77-80670b62e68d",
@@ -5416,7 +5918,8 @@
     "imageAlt": "Mega Venusaur Ex Premium Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:19:55.447Z",
-    "updatedAt": "2026-11-29T15:19:17.707Z"
+    "updatedAt": "2026-11-29T15:19:17.707Z",
+    "quantity": 0
   },
   {
     "id": "product-fc322b52-14d0-47b3-8403-4bd99db4041f",
@@ -5441,7 +5944,8 @@
     "imageAlt": "Pokémon Day 2026 Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:16:40.233Z",
-    "updatedAt": "2026-11-29T15:27:27.638Z"
+    "updatedAt": "2026-11-29T15:27:27.638Z",
+    "quantity": 0
   },
   {
     "id": "product-bd21c514-647d-4e29-8396-4db307405fae",
@@ -5466,7 +5970,8 @@
     "imageAlt": "Mega Kangaskhan Ex Box",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:10:44.499Z",
-    "updatedAt": "2026-11-29T15:18:02.968Z"
+    "updatedAt": "2026-11-29T15:18:02.968Z",
+    "quantity": 0
   },
   {
     "id": "product-8e08e6c5-cc1a-4022-b5f2-0c8ff8c5e591",
@@ -5491,7 +5996,8 @@
         "src": "images/products/onepiece/OP Promotion Pack Vol 8.jpg",
         "alt": "Promotion Pack Vol. 8"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-abab2557-cb78-4c37-a8fb-e6796946fe5c",
@@ -5516,7 +6022,8 @@
         "src": "images/products/onepiece/OP Elbaf Luffy 29th Anniversary Edition.jpeg",
         "alt": "Elbaf Luffy 29th Anniversary Edition"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-1e1caf1e-9be3-4b54-b73e-10dd51039155",
@@ -5541,7 +6048,8 @@
         "src": "images/products/onepiece/OP ST-33 Starter Deck.jpg",
         "alt": "ST-33 Starter Deck"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-a9861f0c-aa49-43d9-8c58-8450196e7fd6",
@@ -5566,7 +6074,8 @@
         "src": "images/products/onepiece/OP ST-31 Starter Deck.jpg",
         "alt": "ST-31 Starter Deck"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-45987f6b-db16-4221-b76b-e090e4a72839",
@@ -5591,7 +6100,8 @@
         "src": "images/products/onepiece/OP ST31-36 Starter Deck.jpg",
         "alt": "ST-31 to ST-36 Starter Deck Complete Set"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-ed5c9366-dae1-4731-896e-635dd45cb07b",
@@ -5616,7 +6126,8 @@
         "src": "images/products/onepiece/OP Whole Cake Island playmat.jpg",
         "alt": "Official Playmat - Whole Cake Island Arc"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-0780c395-d970-4aa9-b96f-8883d1e6f59a",
@@ -5641,7 +6152,8 @@
         "src": "images/products/onepiece/OP Whole Cake Island Nami.jpg",
         "alt": "PSA10 Whole Cake Island Nami OP11-041"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-9a062760-f488-4ef3-8176-285227ce54ac",
@@ -5666,7 +6178,8 @@
         "src": "images/products/onepiece/OP Whole Cake Island playmat set.jpg",
         "alt": "Official Playmat & Card Set -Whole Cake Island Arc"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-fb052319-c5ef-4c75-89ee-ccd7b1157517",
@@ -5691,7 +6204,8 @@
         "src": "images/products/onepiece/OP AC-01 Case.jpeg",
         "alt": "Admirable Collection Vol.1 Master Case"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-f40553be-ffc7-4660-a55b-efca002d6eaf",
@@ -5716,7 +6230,8 @@
         "src": "images/products/onepiece/OP Round 1.jpg",
         "alt": "Round 1 x One Piece"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-690b72fb-a3e1-4ae4-b6df-47fd30fd2084",
@@ -5741,7 +6256,8 @@
         "src": "images/products/onepiece/OP Metakira.png",
         "alt": "Luffy NatsuComi Metakira Card"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-3aabf6b7-a929-4a9b-bd25-0e72b15f19cc",
@@ -5766,7 +6282,8 @@
         "src": "images/products/onepiece/OP DP-01.jpg",
         "alt": "Double Pack Set Vol.1"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-1a654c9c-a704-4e08-b176-217eb418275c",
@@ -5791,7 +6308,8 @@
         "src": "images/products/onepiece/OP Ichiban Luffy.jpg",
         "alt": "Ichiban Luffy Promo Card"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-3b78ae4a-fa61-453f-96ae-536fd402dd2a",
@@ -5816,7 +6334,8 @@
         "src": "images/products/accessories/Acc_Card Design Sticker.jpg",
         "alt": "One Piece Card Design Sticker Booster Pack"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-832da6d3-a9a3-437a-80a9-f17cf54f4bc6",
@@ -5841,7 +6360,8 @@
         "src": "images/products/accessories/Acc_Acrylic Charms.jpg",
         "alt": "One Piece Acrylic Charms"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-980d9407-bbc1-4ee9-9934-82f52c0037e4",
@@ -5866,7 +6386,8 @@
         "src": "images/products/accessories/Acc_Acrylic Stand.jpg",
         "alt": "One Piece Card-Design Acrylic Stand"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-3c61fe44-489c-4904-8d01-2fd75bba86ac",
@@ -5891,7 +6412,8 @@
         "src": "images/products/accessories/Acc_Card Sleeve Design Towel Collection.jpg",
         "alt": "One Piece Card Sleeve Design Towel"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-9c3a4572-359f-40f5-9927-c4ec04e53666",
@@ -5916,7 +6438,8 @@
         "src": "images/products/accessories/ACC_Plush Multi Card Case.jpg",
         "alt": "One Piece Plush Deck Box"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-bdd31b17-8d48-4a56-be7d-90ed2f5e52c0",
@@ -5941,7 +6464,8 @@
         "src": "images/products/accessories/Acc_Tote Bag.jpg",
         "alt": "One Piece Tote Bag"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-4b8d296a-1fc0-46fa-bb99-2e75906cb2b7",
@@ -5966,7 +6490,8 @@
         "src": "images/products/accessories/Acc_Dice Cushion.jpg",
         "alt": "One Piece Dice Cushion"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-f1f725fd-b41f-4591-b03e-e22a7fd835b6",
@@ -5991,7 +6516,8 @@
     "imageAlt": "Monkey D. Luffy One Piece Figure",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T05:54:52.339Z",
-    "updatedAt": "2026-11-30T14:58:48.244Z"
+    "updatedAt": "2026-11-30T14:58:48.244Z",
+    "quantity": 0
   },
   {
     "id": "product-34b26bd9-1cf8-4bc0-800f-70eaa3e4bfbf",
@@ -6016,7 +6542,8 @@
         "src": "images/products/onepiece/OP_3rd Anniversary Promo Card.jpg",
         "alt": "3rd Anniversary Promo Pack"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-7f842a7a-6aba-4492-b08e-8a7266f15504",
@@ -6041,7 +6568,8 @@
         "src": "images/products/onepiece/OP_Let’s Get Started Campaign Promo Pack.jpg",
         "alt": "Let’s Get Started Campaign"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-28b80fcc-1040-453d-8ad7-5b732d315d67",
@@ -6066,7 +6594,8 @@
         "src": "images/products/onepiece/OP_Kuzan Promo Card.jpg",
         "alt": "Kuzan Promo Card (Vjump July 2026)"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-b7316161-1efa-4ac1-99c9-80a2a35cd336",
@@ -6091,7 +6620,8 @@
         "src": "images/products/onepiece/OP_Brook Promo Set .jpg",
         "alt": "Brook Promo Set (Saikyo Jump April 2026)"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-cf4a5f4e-5ef5-4383-92ef-792a00b4cc63",
@@ -6116,7 +6646,8 @@
     "imageAlt": "Premium Poster Collection Gardevoir",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-10T10:11:46.770Z",
-    "updatedAt": "2026-11-29T15:33:04.191Z"
+    "updatedAt": "2026-11-29T15:33:04.191Z",
+    "quantity": 0
   },
   {
     "id": "product-1291d6bc-29c3-44b0-bedc-086b46ff22cc",
@@ -6141,7 +6672,8 @@
     "imageAlt": "Premium Poster Collection Lucario",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-10T09:32:33.913Z",
-    "updatedAt": "2026-11-29T15:33:38.620Z"
+    "updatedAt": "2026-11-29T15:33:38.620Z",
+    "quantity": 0
   },
   {
     "id": "product-810434a9-52a3-45f2-addd-25b82e9a0a1c",
@@ -6166,7 +6698,8 @@
         "src": "images/products/lego/LEGO_10261.jpeg",
         "alt": "Roller Coaster"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-d16d64e6-4e0c-4140-9c97-a1f2bea58392",
@@ -6191,7 +6724,8 @@
         "src": "images/products/onepiece/OP_Promotional Card Set 2026.jpg",
         "alt": "Promotional Card Set 2026"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-8b6b6f6b-48b7-42c7-a77f-865f08ee4bf4",
@@ -6216,7 +6750,8 @@
         "src": "images/products/onepiece/OP_Standard Battle Pack Vol. 13.jpg",
         "alt": "Standard Battle Pack Vol. 13"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-423e6d18-8c5e-43c7-8f3f-b4e47e2e5fd6",
@@ -6241,7 +6776,8 @@
     "imageAlt": "Mega Charizard X ex Ultra Premium Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-09T20:12:43.430Z",
-    "updatedAt": "2026-11-29T15:30:15.447Z"
+    "updatedAt": "2026-11-29T15:30:15.447Z",
+    "quantity": 0
   },
   {
     "id": "product-98f716af-0e57-4649-8f8a-cc15318e725b",
@@ -6266,7 +6802,8 @@
     "imageAlt": "Mega Zygarde Ex Premium Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-09T20:01:34.749Z",
-    "updatedAt": "2026-11-29T15:30:38.119Z"
+    "updatedAt": "2026-11-29T15:30:38.119Z",
+    "quantity": 0
   },
   {
     "id": "product-6d30642e-9da7-46d1-b291-60598b7392fe",
@@ -6291,7 +6828,8 @@
         "src": "images/products/lego/LEGO_71039.jpg",
         "alt": "Marvel Series 2 (Set of 12)"
       }
-    ]
+    ],
+    "quantity": 0
   },
   {
     "id": "product-86d54aef-912f-4ff5-9411-af49aef0310f",
@@ -6316,6 +6854,7 @@
         "src": "images/products/accessories/Acc_PikachuPlush.jpg",
         "alt": "Pokémon Center Pikachu Plush Deck Box"
       }
-    ]
+    ],
+    "quantity": 0
   }
 ]
