@@ -1,5 +1,121 @@
 [
   {
+    "id": "product-b0e884dc-97f9-4175-9611-3c938ebc4e56",
+    "name": "Brilliant Illusions Coin Set",
+    "category": "Pokémon",
+    "price": 11,
+    "quantity": 7,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Coin Set",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each set contains:\n- 3x CSV8C Brilliant Illusions 5-card booster packs\n- 1x Foiled Card (Poke Ball / Master Ball Reverse Holo or Double Rare)\n- 1x Collectible Coin corresponding to the card",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/brilliant illusions/Brilliant Illusions Coin Set1.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/brilliant illusions/Brilliant Illusions Coin Set2.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/brilliant illusions/Brilliant Illusions Coin Set3.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/brilliant illusions/Brilliant Illusions Coin Set4.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/brilliant illusions/Brilliant Illusions Coin Set5.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/brilliant illusions/Brilliant Illusions Coin Set6.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/brilliant illusions/Brilliant Illusions Coin Set7.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/brilliant illusions/Brilliant Illusions Coin Set8.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/brilliant illusions/Brilliant Illusions Coin Set9.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/coin set/brilliant illusions/Brilliant Illusions Coin Set1.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-04T05:10:54.302Z",
+    "updatedAt": "2026-12-04T05:10:54.302Z"
+  },
+  {
+    "id": "product-5827ae6c-e651-4ee2-8254-cf0ff45439aa",
+    "name": "Blade Awakening Coin Set",
+    "category": "Pokémon",
+    "price": 11,
+    "quantity": 9,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Coin Set",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each set contains:\n- 3x CSV7 Blade Awakening 5-card booster packs\n- 1x Foiled Card (Poke Ball / Master Ball Reverse Holo or Double Rare)\n- 1x Collectible Coin corresponding to the card",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/blade awakening/Blade Awakening Coin Set1.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/blade awakening/Blade Awakening Coin Set2.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/blade awakening/Blade Awakening Coin Set3.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/blade awakening/Blade Awakening Coin Set4.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/blade awakening/Blade Awakening Coin Set5.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/blade awakening/Blade Awakening Coin Set6.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/blade awakening/Blade Awakening Coin Set7.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/blade awakening/Blade Awakening Coin Set8.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/blade awakening/Blade Awakening Coin Set9.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/coin set/blade awakening/Blade Awakening Coin Set1.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-04T04:56:31.836Z",
+    "updatedAt": "2026-12-04T04:56:31.836Z"
+  },
+  {
     "id": "product-afee9cea-daed-4f51-9fa6-d809d0754d05",
     "name": "Paldea Metal Magnet Set Series 2",
     "category": "Pokémon",
@@ -2000,8 +2116,9 @@
     "name": "SV04 Paradox Rift 1-Pack Blister (Pineco)",
     "category": "Pokémon",
     "price": 15,
+    "quantity": 0,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Sold Out",
     "popular": false,
     "subCategory": "Blister",
     "setNumber": "",
@@ -2018,16 +2135,16 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:40:01.116Z",
-    "updatedAt": "2026-11-29T10:02:35.431Z",
-    "quantity": 0
+    "updatedAt": "2026-12-04T21:16:46.084Z"
   },
   {
     "id": "product-10611776-1492-4d27-b9c9-da64ba07af47",
     "name": "SV04 Paradox Rift 1-Pack Blister (Sinistea)",
     "category": "Pokémon",
     "price": 15,
+    "quantity": 0,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Sold Out",
     "popular": false,
     "subCategory": "Blister",
     "setNumber": "",
@@ -2044,8 +2161,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T09:37:28.640Z",
-    "updatedAt": "2026-11-29T10:02:47.664Z",
-    "quantity": 0
+    "updatedAt": "2026-12-04T21:16:57.524Z"
   },
   {
     "id": "product-8bae31da-10e0-4c62-891a-a6baf8830160",
