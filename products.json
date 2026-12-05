@@ -1,5 +1,443 @@
 [
   {
+    "id": "product-4f1fc008-3d44-4892-81dd-5f68c20993b4",
+    "name": "Collect 151 Gathering Coin Set No.0109",
+    "category": "Pokémon",
+    "price": 20,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Coin Set",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Release Date: 17 October 2025\n✨ Each Set contains\n- 1x 151 Coin\n- 3x 151C Collect 151 Gathering 5-card booster pack\n- 1x Sealed Holo Card",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/collect 151 gathering/109.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/collect 151 gathering/Collect 151 Gathering Packs.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/coin set/collect 151 gathering/109.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-05T09:00:21.226Z",
+    "updatedAt": "2026-12-05T09:00:21.226Z"
+  },
+  {
+    "id": "product-e26808b0-c891-4e29-84ca-e869359c37f3",
+    "name": "Collect 151 Gathering Coin Set No.0105",
+    "category": "Pokémon",
+    "price": 20,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Coin Set",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Release Date: 17 October 2025\n✨ Each Set contains\n- 1x 151 Coin\n- 3x 151C Collect 151 Gathering 5-card booster pack\n- 1x Sealed Holo Card",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/collect 151 gathering/105.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/collect 151 gathering/Collect 151 Gathering Packs.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/coin set/collect 151 gathering/105.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-05T08:59:15.075Z",
+    "updatedAt": "2026-12-05T08:59:15.075Z"
+  },
+  {
+    "id": "product-4295eabf-96e0-400c-8e1f-90a336f79395",
+    "name": "Collect 151 Gathering Coin Set No.0101",
+    "category": "Pokémon",
+    "price": 20,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Coin Set",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Release Date: 17 October 2025\n✨ Each Set contains\n- 1x 151 Coin\n- 3x 151C Collect 151 Gathering 5-card booster pack\n- 1x Sealed Holo Card",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/collect 151 gathering/101.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/collect 151 gathering/Collect 151 Gathering Packs.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/coin set/collect 151 gathering/101.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-05T08:58:03.326Z",
+    "updatedAt": "2026-12-05T08:58:03.326Z"
+  },
+  {
+    "id": "product-8577608d-a52f-4d01-b276-b517a3e04d4a",
+    "name": "Collect 151 Gathering Coin Set No.0081",
+    "category": "Pokémon",
+    "price": 20,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Coin Set",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each Set contains\n- 1x 151 Coin\n- 3x 151C Collect 151 Gathering 5-card booster pack\n- 1x Sealed Holo Card",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/collect 151 gathering/081.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/collect 151 gathering/Collect 151 Gathering Packs.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/coin set/collect 151 gathering/081.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-05T08:56:42.407Z",
+    "updatedAt": "2026-12-05T08:56:42.407Z"
+  },
+  {
+    "id": "product-ec910b22-ebcf-4c0b-96c0-b8b52aac6a34",
+    "name": "Limited Edition Charizard EX Beijing Masters Stamp 2025",
+    "category": "Pokémon",
+    "price": 120,
+    "quantity": 3,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Promo Card",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Sealed in original plastic\n✨ Limited edition Stamped Charizard EX only obtainable at Beijing Masters 2025",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/promo card/Charizard EX Beijing Masters Stamp 2025.jpeg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/promo card/Charizard EX Beijing Masters Stamp 2025.jpeg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-05T08:54:42.587Z",
+    "updatedAt": "2026-12-05T08:54:42.587Z"
+  },
+  {
+    "id": "product-0666f8df-5876-49d3-a3b1-d974daf6dcd3",
+    "name": "Gem Pack Pikachu Promo Pack",
+    "category": "Pokémon",
+    "price": 30,
+    "quantity": 6,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Promo Pack",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Contains Pikachu (004/SV-P)",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/gem pack/promo/Gem Pack Promo Pack1.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/gem pack/promo/Gem Pack Promo Pack2.jpeg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/gem pack/promo/Gem Pack Promo Pack1.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-05T08:18:12.379Z",
+    "updatedAt": "2026-12-05T08:18:12.379Z"
+  },
+  {
+    "id": "product-bb916c81-2208-45d0-ae39-c4486eb73b28",
+    "name": "CBB5 Gem Pack Volume 5 Booster Pack",
+    "category": "Pokémon",
+    "price": 2.8,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Gem Pack",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each booster pack contains 4 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/gem pack/vol 5/CBB5 Booster Pack.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/gem pack/vol 5/CBB5 Cards.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/gem pack/vol 5/CBB5 Booster Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-05T08:09:26.980Z",
+    "updatedAt": "2026-12-05T08:09:26.980Z"
+  },
+  {
+    "id": "product-1aa03efd-51b3-4fcc-a70e-636ae28778ee",
+    "name": "CBB5 Gem Pack Volume 5 Booster Box",
+    "category": "Pokémon",
+    "price": 45,
+    "quantity": 9,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Gem Pack",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each booster box contains 18 booster packs.\n✨ Each booster pack contains 4 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/gem pack/vol 5/CBB5 Booster Box.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/gem pack/vol 5/CBB5 Cards.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/gem pack/vol 5/CBB5 Booster Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-05T08:07:36.601Z",
+    "updatedAt": "2026-12-05T08:07:36.601Z"
+  },
+  {
+    "id": "product-a64ba2b7-29e7-45d0-8059-5cfbd4cf3193",
+    "name": "CBB1 Gem Pack Volume 1 Booster Box",
+    "category": "Pokémon",
+    "price": 110,
+    "quantity": 9,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Gem Pack",
+    "setNumber": "",
+    "year": 2025,
+    "language": "Simplified Chinese",
+    "description": "✨ Each booster box contains 15 booster packs.\n✨ Each booster pack contains 4 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/gem pack/vol 1/CBB1 Booster Box.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/gem pack/vol 1/CBB1 cards1.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/gem pack/vol 1/CBB1 cards2.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/gem pack/vol 1/CBB1 Booster Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-05T08:05:05.567Z",
+    "updatedAt": "2026-12-05T08:05:05.567Z"
+  },
+  {
+    "id": "product-adb50fca-4f68-4923-92cd-6f0e7d1ac88e",
+    "name": "30th Anniversary Original Partner Set Vol 2",
+    "category": "Pokémon",
+    "price": 13,
+    "quantity": 18,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "30th Anniversary",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each Set contains\n- 1x Random first partner promo card\n- 1x Acrylic Magnetic Display Frame\n- 1x CSV9C Stellar Crystal 5-card booster pack",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/original partner set/vol 2/Original Partner Set Vol 2a.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/original partner set/vol 2/Original Partner Set Vol 2b.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/original partner set/vol 2/Original Partner Set Vol 2c.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/original partner set/vol 2/Original Partner Set Vol 2a.jpeg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-05T02:50:05.387Z",
+    "updatedAt": "2026-12-05T02:50:05.387Z"
+  },
+  {
+    "id": "product-fe2f8968-e812-49c9-ad21-cfc507916b75",
+    "name": "30th Anniversary Original Partner Set Vol 1",
+    "category": "Pokémon",
+    "price": 13,
+    "quantity": 15,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "30th Anniversary",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each Set contains\n- 1x Random first partner promo card\n- 1x Acrylic Magnetic Display Frame\n- 1x CSV8C Brilliant Illusions 5 card booster pack",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/original partner set/vol 1/Original Partner Set Vol 1a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/original partner set/vol 1/Original Partner Set Vol 1b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/original partner set/vol 1/Original Partner Set Vol 1c.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/original partner set/vol 1/Original Partner Set Vol 1a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-05T02:48:21.319Z",
+    "updatedAt": "2026-12-05T02:48:21.319Z"
+  },
+  {
+    "id": "product-183efe67-4b8e-4a68-9bc7-0321eda0f132",
+    "name": "Chasing Glory Together Coin Set",
+    "category": "Pokémon",
+    "price": 11,
+    "quantity": 8,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Coin Set",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each set contains:\n- 3x CSV10 Chasing Glory Together 5-card booster packs\n- 1x Foiled Card (Poke Ball / Master Ball Reverse Holo or Double Rare)\n- 1x Collectible Coin corresponding to the card",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/chasing glory together/Chasing Glory Together Coin Set1.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/chasing glory together/Chasing Glory Together Coin Set2.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/chasing glory together/Chasing Glory Together Coin Set3.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/chasing glory together/Chasing Glory Together Coin Set4.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/chasing glory together/Chasing Glory Together Coin Set5.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/chasing glory together/Chasing Glory Together Coin Set6.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/chasing glory together/Chasing Glory Together Coin Set7.jpeg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/coin set/chasing glory together/Chasing Glory Together Coin Set1.jpeg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-04T22:35:07.736Z",
+    "updatedAt": "2026-12-04T22:35:07.736Z"
+  },
+  {
+    "id": "product-0a376036-389c-40bf-9273-8a50bb71f244",
+    "name": "Stellar Crystal Coin Set",
+    "category": "Pokémon",
+    "price": 11,
+    "quantity": 12,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Coin Set",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each set contains:\n- 3x CSV9 Stellar Crystal 5-card booster packs\n- 1x Foiled Card (Poke Ball / Master Ball Reverse Holo or Double Rare)\n- 1x Collectible Coin corresponding to the card",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/stellar crystal/Stellar Crystal Coin Set1.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/stellar crystal/Stellar Crystal Coin Set2.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/stellar crystal/Stellar Crystal Coin Set3.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/stellar crystal/Stellar Crystal Coin Set4.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/stellar crystal/Stellar Crystal Coin Set5.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/stellar crystal/Stellar Crystal Coin Set6.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/stellar crystal/Stellar Crystal Coin Set7.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/coin set/stellar crystal/Stellar Crystal Coin Set1.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-04T22:22:53.477Z",
+    "updatedAt": "2026-12-04T22:22:53.477Z"
+  },
+  {
     "id": "product-b0e884dc-97f9-4175-9611-3c938ebc4e56",
     "name": "Brilliant Illusions Coin Set",
     "category": "Pokémon",
@@ -191,7 +629,7 @@
     "id": "product-a64ff988-3ae8-4d68-bd50-69e50eab62e4",
     "name": "CBB4 Gem Pack Volume 4 Booster Pack",
     "category": "Pokémon",
-    "price": 2.8,
+    "price": 2.5,
     "quantity": 3,
     "currency": "SGD",
     "status": "In Stock",
@@ -203,21 +641,25 @@
     "description": "✨ Each booster pack contains 4 cards.",
     "images": [
       {
-        "src": "images/products/pokemon/simplified chinese/gem pack/CBB4 Slim Pack.jpg",
+        "src": "images/products/pokemon/simplified chinese/gem pack/vol 4/CBB4 Slim Pack.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/gem pack/vol 4/CBB4.jpg",
         "alt": ""
       }
     ],
-    "image": "images/products/pokemon/simplified chinese/gem pack/CBB4 Slim Pack.jpg",
+    "image": "images/products/pokemon/simplified chinese/gem pack/vol 4/CBB4 Slim Pack.jpg",
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-03T23:24:39.084Z",
-    "updatedAt": "2026-12-03T23:24:48.641Z"
+    "updatedAt": "2026-12-05T08:01:42.325Z"
   },
   {
     "id": "product-c1a7d28b-edc9-45d3-8f62-59e789830faf",
     "name": "CBB4 Gem Pack Volume 4 Booster Box",
     "category": "Pokémon",
-    "price": 45,
+    "price": 40,
     "quantity": 5,
     "currency": "SGD",
     "status": "In Stock",
@@ -229,15 +671,19 @@
     "description": "✨ Each booster box contains 18 booster packs.\n✨ Each booster pack contains 4 cards.",
     "images": [
       {
-        "src": "images/products/pokemon/simplified chinese/gem pack/CBB4 Slim Box.jpg",
+        "src": "images/products/pokemon/simplified chinese/gem pack/vol 4/CBB4 Slim Box.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/gem pack/vol 4/CBB4.jpg",
         "alt": ""
       }
     ],
-    "image": "images/products/pokemon/simplified chinese/gem pack/CBB4 Slim Box.jpg",
+    "image": "images/products/pokemon/simplified chinese/gem pack/vol 4/CBB4 Slim Box.jpg",
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-03T23:22:31.125Z",
-    "updatedAt": "2026-12-03T23:22:31.125Z"
+    "updatedAt": "2026-12-05T08:01:02.674Z"
   },
   {
     "id": "product-ffcc26de-e2a6-425c-85b4-8c4179cdaf37",
@@ -2350,10 +2796,11 @@
     "name": "OP15-EB04 Adventure on KAMI's Island / Egghead Crisis",
     "category": "One Piece",
     "price": 10,
+    "quantity": 0,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Booster Pack",
+    "subCategory": "Booster Pack • OP15",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -2368,18 +2815,18 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:47:46.768Z",
-    "updatedAt": "2026-11-28T18:47:46.768Z",
-    "quantity": 0
+    "updatedAt": "2026-12-05T08:14:01.698Z"
   },
   {
     "id": "product-ccfa6a50-41e5-4e64-8370-035c1c830a6e",
     "name": "EB-03 Extra Booster: One Piece Heroines Edition",
     "category": "One Piece",
     "price": 14,
+    "quantity": 0,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Booster Pack",
+    "subCategory": "Booster Pack • EB03",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -2394,19 +2841,18 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:46:32.508Z",
-    "updatedAt": "2026-11-28T18:46:32.508Z",
-    "quantity": 0
+    "updatedAt": "2026-12-05T08:14:14.879Z"
   },
   {
     "id": "product-648d9d87-422d-461a-a225-94f8c7197e7e",
-    "name": "P-18 The Dominance of God Master Case",
+    "name": "OP-18 The Dominance of God Master Case",
     "category": "One Piece",
     "price": 1020,
     "quantity": 5,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Master Case",
+    "subCategory": "Master Case • OP18",
     "setNumber": "",
     "year": 2026,
     "language": "Japanese",
@@ -2421,18 +2867,18 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:36:08.523Z",
-    "updatedAt": "2026-12-04T03:26:05.351Z"
+    "updatedAt": "2026-12-05T08:12:14.669Z"
   },
   {
     "id": "product-bc81a459-ed01-4252-ba32-f5c164206b0d",
     "name": "OP-18 The Dominance of God",
     "category": "One Piece",
     "price": 90,
-    "quantity": 8,
+    "quantity": 7,
     "currency": "SGD",
     "status": "In Stock",
     "popular": true,
-    "subCategory": "Booster Box",
+    "subCategory": "Booster Box • OP18",
     "setNumber": "",
     "year": 2026,
     "language": "Japanese",
@@ -2447,7 +2893,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:34:52.106Z",
-    "updatedAt": "2026-12-04T03:03:43.955Z"
+    "updatedAt": "2026-12-05T08:12:22.989Z"
   },
   {
     "id": "product-ffd1a89e-bd3d-426c-b317-c8e2d0fc0106",
@@ -2458,7 +2904,7 @@
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Master Case",
+    "subCategory": "Master Case • EB05",
     "setNumber": "",
     "year": 2026,
     "language": "Japanese",
@@ -2473,18 +2919,18 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:21:13.140Z",
-    "updatedAt": "2026-12-04T03:28:08.981Z"
+    "updatedAt": "2026-12-05T08:12:45.780Z"
   },
   {
     "id": "product-be6b6108-8cde-4f58-99d4-fbe8719a0f38",
     "name": "EB-05 Extra Booster: Heroines Edition Vol. 2",
     "category": "One Piece",
     "price": 100,
-    "quantity": 4,
+    "quantity": 3,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Booster Box",
+    "subCategory": "Booster Box • EB05",
     "setNumber": "",
     "year": 2026,
     "language": "Japanese",
@@ -2499,7 +2945,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:18:11.417Z",
-    "updatedAt": "2026-12-04T03:27:20.645Z"
+    "updatedAt": "2026-12-05T08:12:54.900Z"
   },
   {
     "id": "product-fa9b6e32-ed09-496b-be97-23a4fa3cfc1e",
@@ -2510,7 +2956,7 @@
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Booster Box",
+    "subCategory": "Booster Box • OP17",
     "setNumber": "",
     "year": 2026,
     "language": "Japanese",
@@ -2525,17 +2971,18 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:04:18.160Z",
-    "updatedAt": "2026-12-04T03:29:25.337Z"
+    "updatedAt": "2026-12-05T08:13:23.512Z"
   },
   {
     "id": "product-719567b1-7b55-40cd-aaea-e249700c390e",
     "name": "EB-03 Extra Booster: One Piece Heroines Edition",
     "category": "One Piece",
     "price": 370,
+    "quantity": 0,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Booster Box",
+    "subCategory": "Booster Box • EB03",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -2550,18 +2997,18 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T17:54:41.563Z",
-    "updatedAt": "2026-11-28T17:54:41.563Z",
-    "quantity": 0
+    "updatedAt": "2026-12-05T08:14:39.641Z"
   },
   {
     "id": "product-f07af6cb-6c7e-422c-8279-852bf1d63ec3",
     "name": "PRB-02 Premium Booster The Best Vol. 2",
     "category": "One Piece",
     "price": 420,
+    "quantity": 0,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Booster Box",
+    "subCategory": "Booster Box • PRB02",
     "setNumber": "",
     "year": 2025,
     "language": "English",
@@ -2576,18 +3023,18 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T17:37:03.786Z",
-    "updatedAt": "2026-11-28T17:37:03.786Z",
-    "quantity": 0
+    "updatedAt": "2026-12-05T08:14:55.118Z"
   },
   {
     "id": "product-c812186d-82a4-40ad-bdc9-950024f60a28",
     "name": "OP-16 The Time of Battle",
     "category": "One Piece",
     "price": 320,
+    "quantity": 0,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Booster Box",
+    "subCategory": "Booster Box • OP16",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -2602,18 +3049,18 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T17:27:32.189Z",
-    "updatedAt": "2026-11-28T17:27:52.835Z",
-    "quantity": 0
+    "updatedAt": "2026-12-05T08:15:08.273Z"
   },
   {
     "id": "product-0754ea73-a4e6-4259-a5a5-4df4bb0e6d20",
     "name": "OP15-EB04 Adventure on KAMI's Island / Egghead Crisis",
     "category": "One Piece",
     "price": 320,
+    "quantity": 0,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Booster Box",
+    "subCategory": "Booster Box • OP15",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -2628,18 +3075,18 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T17:20:10.733Z",
-    "updatedAt": "2026-11-28T17:20:10.733Z",
-    "quantity": 0
+    "updatedAt": "2026-12-05T08:15:18.525Z"
   },
   {
     "id": "product-b89f0f64-24b1-4ee6-b3c8-a5bb07aa53aa",
     "name": "OP14-EB04 The Azure Sea's Seven / Egghead Crisis",
     "category": "One Piece",
     "price": 290,
+    "quantity": 0,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Booster Box",
+    "subCategory": "Booster Box • OP14",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -2654,8 +3101,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T17:08:50.910Z",
-    "updatedAt": "2026-11-28T17:08:50.910Z",
-    "quantity": 0
+    "updatedAt": "2026-12-05T08:15:29.043Z"
   },
   {
     "id": "product-01db443f-6b7f-4766-ac2b-dd8c69b10366",
@@ -2666,7 +3112,7 @@
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Master  Case",
+    "subCategory": "Master  Case • OP10",
     "setNumber": "",
     "year": 2024,
     "language": "Japanese",
@@ -2681,7 +3127,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T16:52:53.775Z",
-    "updatedAt": "2026-12-04T03:30:17.579Z"
+    "updatedAt": "2026-12-05T08:15:40.087Z"
   },
   {
     "id": "product-c23dc745-0121-4658-bc98-987d400aba91",
@@ -2692,7 +3138,7 @@
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Booster Box",
+    "subCategory": "Booster Box • OP10",
     "setNumber": "",
     "year": 2024,
     "language": "Japanese",
@@ -2707,17 +3153,18 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T16:50:15.686Z",
-    "updatedAt": "2026-12-04T03:30:29.125Z"
+    "updatedAt": "2026-12-05T08:15:50.466Z"
   },
   {
     "id": "product-34a8b1db-f3d7-4773-9d4d-748fa31d5620",
     "name": "OPC-03 Pillars of Strength",
     "category": "One Piece",
     "price": 60,
+    "quantity": 0,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Booster Box",
+    "subCategory": "Booster Box • OPC03",
     "setNumber": "",
     "year": 2023,
     "language": "Simplified Chinese",
@@ -2732,8 +3179,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T16:39:01.795Z",
-    "updatedAt": "2026-11-29T02:04:53.241Z",
-    "quantity": 0
+    "updatedAt": "2026-12-05T08:16:04.173Z"
   },
   {
     "id": "product-c0a1eeac-542d-4c7e-8c4f-80ab4e0aadd8",
