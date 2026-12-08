@@ -1,18 +1,408 @@
 [
   {
+    "id": "product-d37aaae5-9bc1-4711-8fc9-7f9c289af751",
+    "name": "SV10.5 30th Unova Poster Collection",
+    "category": "Pokémon",
+    "price": 56,
+    "quantity": 24,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "SV-10.5 • Black Bolt White Flare",
+    "setNumber": "",
+    "year": 2025,
+    "language": "English",
+    "description": "✨ Each Unova Poster Collection includes:\n• 4x Booster packs (2x Black Bolt + 2x White Flare).\n• 3x Foil cards featuring the Unova first-partner Pokémon: Snivy, Tepig, and Oshawott.\n• 1x Full-size, double-sided poster (26.875\" × 39\") showcasing artwork from the Black Bolt and White Flare expansions.\n• 1x Code card for Pokémon TCG Live",
+    "images": [
+      {
+        "src": "images/products/pokemon/SV10.5/Unova Poster Collection.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/SV10.5/Unova Poster Collection.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T21:01:52.735Z",
+    "updatedAt": "2026-12-08T21:01:52.735Z"
+  },
+  {
+    "id": "product-d5e64f52-efd5-4e85-9d9d-8151fec94e95",
+    "name": "ME5.5 30th Celebration Elite Trainer Box",
+    "category": "Pokémon",
+    "price": 135,
+    "quantity": 17,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": true,
+    "subCategory": "ME-5.5 • Elite Trainer Box",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each 30th Celebration Elite Trainer Box includes:\n• 9 30th Celebration booster packs\n• 1 full-art foil promo card featuring Nidorina\n• 16 foil Basic Energy cards\n• 65 card sleeves\n• Player's guide to the 30th Celebration expansion\n• Accessories: 6 damage-counter dice, 1 competition-legal coin-flip die, and 1 plastic coin\n• Storage & digital: Collector's box with 6 dividers and a Pokémon TCG Live code",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME5.5/30th Celebration ETB.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME5.5/30th Celebration ETB.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T20:48:21.334Z",
+    "updatedAt": "2026-12-08T21:03:35.699Z"
+  },
+  {
+    "id": "product-bea480fe-aa23-4288-8a81-b771de6426e8",
+    "name": "ME5.5 30th Celebration Figure Collection Set (Mew + Mewtwo)",
+    "category": "Pokémon",
+    "price": 180,
+    "quantity": 2,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME-5.5 • Figure Collection",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Includes 1x 30th Celebration Figure Collection (Mew) and 1x 30th Celebration Figure Collection (Mewtwo)\n✨ Each 30th Celebration Figure Collection contains:\n• Sculpted figure: Either Mew or Mewtwo.\n• Promo card: 1 foil promo card featuring Mew or Mewtwo\n• Oversize card: 1 oversize foil card featuring Mew or Mewtwo\n• Booster packs: 5 packs from the 30th Celebration expansion",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME5.5/30th Celebration Figure Collection.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME5.5/30th Celebration Figure Collection.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T11:20:23.530Z",
+    "updatedAt": "2026-12-08T11:21:51.967Z"
+  },
+  {
+    "id": "product-4f9c9036-c195-49a9-b1f8-2a482432c848",
+    "name": "ME5.5 30th Celebration Poster Collection",
+    "category": "Pokémon",
+    "price": 45,
+    "quantity": 7,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME-5.5 • Poster Collection",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each 30th Celebration Poster Collection contains:\n• 3 foil promo cards: Kanto’s Legendary Birds—Articuno, Zapdos, and Moltres.\n• 1 double-sided poster (26.875\" × 39\"): Features artwork from over 160 cards in the 30th Celebration expansion.\n• 3 booster packs: Each 30th Celebration pack contains 5 foil cards, 1 foil Basic Energy, and 1 Pokémon TCG Live code card",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME5.5/30th Celebration Poster Collection.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME5.5/30th Celebration Poster Collection.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T11:15:40.964Z",
+    "updatedAt": "2026-12-08T11:20:47.841Z"
+  },
+  {
+    "id": "product-9be846cc-ea7c-4529-8150-52d0e8a43a64",
+    "name": "ME5.5 30th Celebration Ex Tin Set",
+    "category": "Pokémon",
+    "price": 120,
+    "quantity": 12,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME-5.5 • EX Tin",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Include 1x 30th Celebration Ex Tin (Sylveon ex) + 1x 30th Celebration Ex Tin (Greninja ex)\n✨ Each 30th Celebration Ex Tin contains:\n• 1x foil promo card: Sylveon ex or Greninja ex (varies by tin design)\n• 4x 30th Celebration booster packs\n• Collectible metal tin: Storage tin featuring the chosen artwork",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME5.5/30th Celebration Ex Tin.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME5.5/30th Celebration Ex Tin.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T11:12:36.035Z",
+    "updatedAt": "2026-12-08T11:21:39.230Z"
+  },
+  {
+    "id": "product-97bea2c6-d451-490b-8741-53c338cf9675",
+    "name": "ME5.5 30th Celebration Tech Sticker (Lucario)",
+    "category": "Pokémon",
+    "price": 46,
+    "quantity": 5,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME-5.5 • Tech Sticker",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each 30th Celebration Tech Sticker (Lucario) contains:\n• 1 foil promo card featuring Lucario\n• 1 tech sticker sheet featuring Lucario alongside Pikachu and MewTwo\n• 3 Pokémon TCG: 30th Celebration booster packs",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME5.5/30th Celebration Tech Sticker (Lucario).jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME5.5/30th Celebration Tech Sticker (Lucario).jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T11:09:14.133Z",
+    "updatedAt": "2026-12-08T11:12:48.755Z"
+  },
+  {
+    "id": "product-bb4328f5-6a2c-460f-9d35-5f6501dff28b",
+    "name": "ME5.5 30th Celebration Tech Sticker (Alolan Exeggutor)",
+    "category": "Pokémon",
+    "price": 46,
+    "quantity": 5,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME-5.5 • Tech Sticker",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each 30th Celebration Tech Sticker (Alolan Exeggutor) contains:\n• 1 foil promo card featuring Alolan Exeggutor\n• 1 tech sticker sheet featuring Alolan Exeggutor alongside Pikachu and Mew\n• 3 Pokémon TCG: 30th Celebration booster packs",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME5.5/30th Celebration Tech Sticker (Alolan Exeggutor).jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME5.5/30th Celebration Tech Sticker (Alolan Exeggutor).jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T11:06:29.486Z",
+    "updatedAt": "2026-12-08T11:12:54.746Z"
+  },
+  {
+    "id": "product-3f8ef6c3-49ac-4e06-beb5-7fc738296554",
+    "name": "ME5.5 30th Celebration 2-Pack Blister (Eevee)",
+    "category": "Pokémon",
+    "price": 32,
+    "quantity": 13,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME-5.5 • Blister",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each 30th Celebration 2-Pack Blister (Eevee) includes:\n• 1 foil promo card featuring Eevee (reported as a Cosmo foil variant in openings)\n• 1 commemorative coin (plastic/metallic 30th-anniversary coin)\n• 2 Pokémon TCG: 30th Celebration booster packs\n• Pokémon TCG Live code card (per pack/listing details on official and retailer pages)",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME5.5/30th Celebration 2 Pack Blister (Eevee).jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME5.5/30th Celebration 2 Pack Blister (Eevee).jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T11:01:28.429Z",
+    "updatedAt": "2026-12-08T11:16:00.930Z"
+  },
+  {
+    "id": "product-1c4445b8-a300-4f19-84c4-ce55327b9517",
+    "name": "ME06 Delta Reign Elite Trainer Box",
+    "category": "Pokémon",
+    "price": 135,
+    "quantity": 4,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME-06 • ETB",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each Delta Reign ETB contains:\n• Booster Packs: 9 Delta Reign booster packs\n• Promo Card: 1 full-art foil Kyogre promo card\n• Card Sleeves: 65 Mega Rayquaza-themed card sleeves\n• Energy Cards: 40 Basic Energy cards\n• Dice & Coin: 6 damage-counter dice, 1 competition-legal coin-flip die, and 1 plastic coin\n• Storage: 1 collector's box with 6 dividers\n• Extras: 1 player's guide to the expansion and 1 code card for Pokémon TCG Live",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME06/Delta Reign ETB.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME06/Delta Reign ETB.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T09:46:02.902Z",
+    "updatedAt": "2026-12-08T09:46:02.902Z"
+  },
+  {
+    "id": "product-c35be13a-e583-431b-ab68-592374d36188",
+    "name": "ME06 Delta Reign Booster Box",
+    "category": "Pokémon",
+    "price": 280,
+    "quantity": 5,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME-06",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each Booster Box includes 36 booster packs from the Mega Evolution Delta Reign expansion.",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME06/Delta Reign Booster Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME06/Delta Reign Booster Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T09:41:51.538Z",
+    "updatedAt": "2026-12-08T09:41:51.538Z"
+  },
+  {
+    "id": "product-6a45a078-2a14-491f-b74f-7fb42bb714bf",
+    "name": "ME05 Pitch Black 3-Pack Blister (Binacle)",
+    "category": "Pokémon",
+    "price": 30,
+    "quantity": 21,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME-05",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each Blister contains:\n• Promotional Card. 1 special foil promo card featuring Binacle (Black Star Promo).\n• Booster Packs. 3 booster packs from the Mega Evolution—Pitch Black (ME05) expansion.\n• Pack Contents. Each individual booster pack contains 10 game cards, 1 Basic Energy card, and 1 Pokémon TCG Live code card.",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME05/3 Packs Blister (Binacle).jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME05/3 Packs Blister (Binacle).jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T09:22:10.070Z",
+    "updatedAt": "2026-12-08T09:22:10.070Z"
+  },
+  {
+    "id": "product-c94039fd-a8cd-456c-acef-9e980b997fd9",
+    "name": "ME05 Pitch Black Booster Bundle",
+    "category": "Pokémon",
+    "price": 56,
+    "quantity": 10,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME-05",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each Booster Bundle includes 6 booster packs",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME05/Pitch Black Booster Bundle.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME05/Pitch Black Booster Bundle.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T09:17:27.591Z",
+    "updatedAt": "2026-12-08T09:17:27.591Z"
+  },
+  {
+    "id": "product-41b84d65-f665-4bb9-a14f-d8deeb6905f8",
+    "name": "ME05 Pitch Black Elite Trainer Box",
+    "category": "Pokémon",
+    "price": 130,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME-05 • ETB",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each Pitch Black ETB contains:\n• 9 Booster Packs.\n• 1 Full-art foil Illustration Rare Zarude promo card.\n• 65 Mega Darkrai card sleeves, 40 Energy cards, 6 damage-counter dice, 1 competition-legal coin-flip die, and 1 plastic Mega Darkrai coin.\n• Collector's box with 4 dividers, a player’s guide to the expansion, and a code card for Pokémon TCG Live",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME05/Pitch Black ETB.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME05/Pitch Black ETB.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T09:14:22.989Z",
+    "updatedAt": "2026-12-08T09:14:22.989Z"
+  },
+  {
+    "id": "product-c3e04af5-572c-4c07-b931-4adf8380710f",
+    "name": "ME05 Pitch Black Half Booster Box",
+    "category": "Pokémon",
+    "price": 140,
+    "quantity": 15,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME-05",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each Half Booster Box includes 18 booster packs from the Mega Evolution Pitch Black expansion.",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME05/Pitch Black Half Booster Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME05/Pitch Black Half Booster Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T09:11:11.186Z",
+    "updatedAt": "2026-12-08T09:11:11.186Z"
+  },
+  {
+    "id": "product-a20c7d17-3791-4d52-81ff-6517e11ecec6",
+    "name": "ME05 Pitch Black Booster Box",
+    "category": "Pokémon",
+    "price": 280,
+    "quantity": 11,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "ME-05",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each Booster Box includes 36 booster packs from the Mega Evolution Pitch Black expansion.",
+    "images": [
+      {
+        "src": "images/products/pokemon/ME05/Pitch Black Booster Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/ME05/Pitch Black Booster Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T09:05:35.137Z",
+    "updatedAt": "2026-12-08T09:05:35.137Z"
+  },
+  {
     "id": "product-fc597074-9608-408e-b767-d17a8a74fce2",
-    "name": "Chaos Rising Elite Trainer Box",
+    "name": "ME04 Chaos Rising Elite Trainer Box",
     "category": "Pokémon",
     "price": 120,
     "quantity": 2,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "ME04 • ETB",
+    "subCategory": "ME-04 • ETB",
     "setNumber": "",
     "year": 2026,
     "language": "English",
-    "description": "✨ Each ETB contains:\n• 9 booster packs and 1 full-art foil Fennekin promo card\n• 65 card sleeves and 40 Pokémon TCG Energy cards\n• 6 damage-counter dice and 1 competition-legal coin-flip die\n• 1 plastic coin, 1 player's guide, 1 collector's box with 6 dividers, and 1 TCG Live code card",
+    "description": "✨ Each Chaos Rising ETB contains:\n• 9 booster packs and 1 full-art foil Fennekin promo card\n• 65 card sleeves and 40 Pokémon TCG Energy cards\n• 6 damage-counter dice and 1 competition-legal coin-flip die\n• 1 plastic coin, 1 player's guide, 1 collector's box with 6 dividers, and 1 TCG Live code card",
     "images": [
       {
         "src": "images/products/pokemon/ME04/Chaos Rising ETB.jpg",
@@ -23,22 +413,22 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-08T08:28:46.193Z",
-    "updatedAt": "2026-12-08T08:28:46.193Z"
+    "updatedAt": "2026-12-08T09:14:40.899Z"
   },
   {
     "id": "product-1d74c9e2-0ce2-4f83-af84-e87532c3df71",
-    "name": "Chaos Rising Half Booster Box",
+    "name": "ME04 Chaos Rising Half Booster Box",
     "category": "Pokémon",
     "price": 135,
     "quantity": 1,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "ME04",
+    "subCategory": "ME-04",
     "setNumber": "",
     "year": 2026,
     "language": "English",
-    "description": "✨ Each half booster box contains 18 booster packs.\n✨ Each booster pack contains:\n• 10 game cards\n• 1 Basic Energy card\n• 1 Pokémon TCG Live code card",
+    "description": "✨ Each Half Booster Box contains 18 booster packs.\n✨ Each booster pack contains:\n• 10 game cards\n• 1 Basic Energy card\n• 1 Pokémon TCG Live code card",
     "images": [
       {
         "src": "images/products/pokemon/ME04/Chaos Rising Hlaf Booster Box.jpg",
@@ -49,7 +439,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-08T08:26:29.426Z",
-    "updatedAt": "2026-12-08T08:26:29.426Z"
+    "updatedAt": "2026-12-08T09:15:06.213Z"
   },
   {
     "id": "product-a99e52f8-4a86-4130-ad53-c6014c07e573",
@@ -2266,7 +2656,7 @@
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "ETB",
+    "subCategory": "ME-03 • ETB",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -2281,7 +2671,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T17:07:28.758Z",
-    "updatedAt": "2026-12-08T08:41:13.678Z"
+    "updatedAt": "2026-12-08T09:06:48.848Z"
   },
   {
     "id": "product-3eeb25ef-7126-41a9-9948-ce95e77a5ca8",
@@ -2292,7 +2682,7 @@
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Booster Box",
+    "subCategory": "ME-03",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -2307,7 +2697,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T17:04:04.981Z",
-    "updatedAt": "2026-12-08T08:41:27.718Z"
+    "updatedAt": "2026-12-08T09:07:07.475Z"
   },
   {
     "id": "product-f711db01-5c80-45b7-8ad6-dd7925af2c7c",
@@ -2318,7 +2708,7 @@
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Booster Bundle",
+    "subCategory": "ME-03",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -2333,7 +2723,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T17:01:05.636Z",
-    "updatedAt": "2026-12-08T08:41:45.321Z"
+    "updatedAt": "2026-12-08T09:07:24.611Z"
   },
   {
     "id": "product-792613d7-7781-4679-846a-45db827898bb",
@@ -2344,7 +2734,7 @@
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Sleeved Booster",
+    "subCategory": "ME-03",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -2359,7 +2749,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T16:58:39.044Z",
-    "updatedAt": "2026-12-08T08:42:12.121Z"
+    "updatedAt": "2026-12-08T09:07:45.479Z"
   },
   {
     "id": "product-219a63c4-3085-43fd-bc1f-40b721d36eb6",
@@ -2370,7 +2760,7 @@
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "Blister",
+    "subCategory": "ME-03",
     "setNumber": "",
     "year": 2026,
     "language": "English",
@@ -2385,17 +2775,18 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T16:57:09.857Z",
-    "updatedAt": "2026-12-08T08:42:33.179Z"
+    "updatedAt": "2026-12-08T09:08:02.098Z"
   },
   {
     "id": "product-ed72b9ed-727c-4684-bc4a-247609e97fe9",
     "name": "SS08 Fusion Strike Pokemon Center Elite Trainer Box",
     "category": "Pokémon",
     "price": 740,
+    "quantity": 0,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
-    "subCategory": "PC ETB",
+    "subCategory": "SS-08 • PC ETB",
     "setNumber": "",
     "year": 2021,
     "language": "English",
@@ -2410,8 +2801,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T16:24:33.759Z",
-    "updatedAt": "2026-12-01T19:45:32.647Z",
-    "quantity": 0
+    "updatedAt": "2026-12-08T09:08:33.697Z"
   },
   {
     "id": "product-0d7575f6-5043-4730-b76f-d8080c79af4d",
