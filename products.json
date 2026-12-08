@@ -1,5 +1,95 @@
 [
   {
+    "id": "product-a99e52f8-4a86-4130-ad53-c6014c07e573",
+    "name": "Mewtwo Coin Album",
+    "category": "Pokémon",
+    "price": 12,
+    "quantity": 2,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Coin Album",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each album holds 30 collection coins.\n✨ Coins not included.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/accessories/Mewtwo Coin Album.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/accessories/Mewtwo Coin Album.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T07:58:49.476Z",
+    "updatedAt": "2026-12-08T07:58:49.476Z"
+  },
+  {
+    "id": "product-ab0318e6-380e-4e61-a4e4-a2767d02ef32",
+    "name": "Terastal Grand Gathering Eevee Coin Set",
+    "category": "Pokémon",
+    "price": 100,
+    "quantity": 3,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Coin Set",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each box contains :\n- 1x Eevee Coin\n- 1x Eevee Card\n- 1x CSV9.5C Terastal Gathering 10-card booster pack",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/Terastal Grand Gathering Eevee/Terastal Grand Gathering Eevee1.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/Terastal Grand Gathering Eevee/Terastal Grand Gathering Eevee2.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/Terastal Grand Gathering Eevee/Terastal Grand Gathering Eevee3.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/pokemon/simplified chinese/coin set/Terastal Grand Gathering Eevee/Terastal Grand Gathering Eevee4.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/coin set/Terastal Grand Gathering Eevee/Terastal Grand Gathering Eevee1.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T07:51:34.954Z",
+    "updatedAt": "2026-12-08T07:51:34.954Z"
+  },
+  {
+    "id": "product-9b4edda5-85d0-42fe-9ea6-38d183f29acb",
+    "name": "OP-17 The World's Strongest Warriors",
+    "category": "One Piece",
+    "price": 12,
+    "quantity": 10,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Booster Pack • OP17",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ 4th Anniversary expansion themed around the Elbaph arc, the original Four Emperors, and the Rocks Pirates.\n✨ Contain 24 packs with 12 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/OP-17 English Pack.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/OP-17 English Pack.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T01:48:29.572Z",
+    "updatedAt": "2026-12-08T01:49:03.299Z"
+  },
+  {
     "id": "product-4f1fc008-3d44-4892-81dd-5f68c20993b4",
     "name": "Collect 151 Gathering Coin Set No.0109",
     "category": "Pokémon",
@@ -2795,8 +2885,8 @@
     "id": "product-d03f419e-0519-41a2-aa9c-52b563bf9c66",
     "name": "OP15-EB04 Adventure on KAMI's Island / Egghead Crisis",
     "category": "One Piece",
-    "price": 10,
-    "quantity": 0,
+    "price": 9,
+    "quantity": 4,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -2815,14 +2905,14 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:47:46.768Z",
-    "updatedAt": "2026-12-05T08:14:01.698Z"
+    "updatedAt": "2026-12-08T01:39:01.944Z"
   },
   {
     "id": "product-ccfa6a50-41e5-4e64-8370-035c1c830a6e",
     "name": "EB-03 Extra Booster: One Piece Heroines Edition",
     "category": "One Piece",
     "price": 14,
-    "quantity": 0,
+    "quantity": 16,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -2841,7 +2931,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:46:32.508Z",
-    "updatedAt": "2026-12-05T08:14:14.879Z"
+    "updatedAt": "2026-12-08T01:40:09.036Z"
   },
   {
     "id": "product-648d9d87-422d-461a-a225-94f8c7197e7e",
@@ -2978,7 +3068,7 @@
     "name": "EB-03 Extra Booster: One Piece Heroines Edition",
     "category": "One Piece",
     "price": 370,
-    "quantity": 0,
+    "quantity": 7,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -2997,7 +3087,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T17:54:41.563Z",
-    "updatedAt": "2026-12-05T08:14:39.641Z"
+    "updatedAt": "2026-12-08T01:40:22.744Z"
   },
   {
     "id": "product-f07af6cb-6c7e-422c-8279-852bf1d63ec3",
@@ -3056,7 +3146,7 @@
     "name": "OP15-EB04 Adventure on KAMI's Island / Egghead Crisis",
     "category": "One Piece",
     "price": 320,
-    "quantity": 0,
+    "quantity": 3,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -3075,7 +3165,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T17:20:10.733Z",
-    "updatedAt": "2026-12-05T08:15:18.525Z"
+    "updatedAt": "2026-12-08T01:39:25.389Z"
   },
   {
     "id": "product-b89f0f64-24b1-4ee6-b3c8-a5bb07aa53aa",
