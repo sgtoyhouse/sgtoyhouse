@@ -1,5 +1,47 @@
 [
   {
+    "id": "product-00c7ee83-cb53-4974-82da-05f03e0d9af2",
+    "name": "K.K.'s Concert at the Plaza",
+    "category": "LEGO",
+    "price": 100,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Animal Crossing",
+    "setNumber": "77052",
+    "year": 2024,
+    "language": "",
+    "description": "Girls and boys aged 7 plus create their own stories inspired by the Animal Crossing™ video game series with the K.K.'s Concert in the Plaza (77052) building toy. First, they build scenes from their screens, then with the LEGO® Animal Crossing 3 minifigures and many recognizable toy accessories from the video games series, they take the pretend play wherever their imaginations want to go!",
+    "images": [
+      {
+        "src": "images/products/lego/77052/77052a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/77052/77052b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/77052/77052c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/77052/77052d.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/77052/77052e.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/77052/77052a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-08T21:36:38.507Z",
+    "updatedAt": "2026-12-08T21:36:38.507Z"
+  },
+  {
     "id": "product-d37aaae5-9bc1-4711-8fc9-7f9c289af751",
     "name": "SV10.5 30th Unova Poster Collection",
     "category": "Pokémon",
