@@ -7560,26 +7560,26 @@
     "name": "Luffy NatsuComi Metakira Card",
     "category": "One Piece",
     "price": 45,
+    "quantity": 0,
     "currency": "SGD",
     "status": "In Stock",
-    "popular": true,
+    "popular": false,
     "subCategory": "Promo Card",
     "setNumber": "",
     "year": 2026,
     "language": "",
     "description": "✨ Features Eiichiro Oda's signature on the front\n✨ Metallic foil glossy finish, which gives the entire surface a reflective, premium texture.",
-    "image": "images/products/onepiece/OP Metakira.png",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-11T10:44:41.689Z",
-    "updatedAt": "2026-11-11T10:54:31.807Z",
     "images": [
       {
         "src": "images/products/onepiece/OP Metakira.png",
         "alt": "Luffy NatsuComi Metakira Card"
       }
     ],
-    "quantity": 0
+    "image": "images/products/onepiece/OP Metakira.png",
+    "imageAlt": "Luffy NatsuComi Metakira Card",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-11T10:44:41.689Z",
+    "updatedAt": "2026-12-08T21:15:17.631Z"
   },
   {
     "id": "product-3aabf6b7-a929-4a9b-bd25-0e72b15f19cc",
