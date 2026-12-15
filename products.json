@@ -1,5 +1,46 @@
 [
   {
+    "id": "product-e3c50e1f-cd63-49ce-993d-0ed439ba2991",
+    "name": "The Rolling Stones",
+    "category": "LEGO",
+    "price": 250,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Art",
+    "setNumber": "31206",
+    "year": 2022,
+    "language": "",
+    "description": "LEGO Art The Rolling Stones (Set 31206) is a retired 1,998-piece 3D wall-art building set for adults that recreates the band's iconic lips and tongue logo.\n• Theme & Status. Part of the LEGO Art series (Music subtheme); originally released in June 2022 and officially retired in December 2023.\n• Piece Count & Age. 1,998 pieces, designed for builders aged 18+.\n• Finished Dimensions. Measures over 57 cm (22 in.) high and 47 cm (18.5 in.) wide.\n• Mounting. Built on an internal Technic frame with two integrated hanger elements specifically designed for wall mounting.",
+    "images": [
+      {
+        "src": "images/products/lego/31206/31206a.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/31206/31206b.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/31206/31206c.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/31206/31206d.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/31206/31206e.jpeg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/31206/31206a.jpeg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-15T09:45:42.584Z",
+    "updatedAt": "2026-12-15T09:45:42.584Z"
+  },
+  {
     "id": "product-00c7ee83-cb53-4974-82da-05f03e0d9af2",
     "name": "K.K.'s Concert at the Plaza",
     "category": "LEGO",
@@ -5957,7 +5998,7 @@
     "setNumber": "77905",
     "year": 2020,
     "language": "",
-    "description": "",
+    "description": "• Piece Count & Age. 230 pieces, recommended for ages 7 and up.\n• Minifigures. Includes three minifigures: Taskmaster, an exclusive white-suit Black Widow, and an exclusive Red Guardian.\n• Build Features. Features a rocky display base and Taskmaster's 6-wheel vehicle with articulating axles that can detach for play.",
     "images": [
       {
         "src": "images/products/lego/77905/77905a.jpeg",
@@ -5976,8 +6017,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-15T03:06:41.062Z",
-    "updatedAt": "2026-11-15T03:06:41.062Z",
-    "quantity": 0
+    "updatedAt": "2026-12-15T09:48:13.242Z"
   },
   {
     "id": "product-26b14ebf-b877-4a1c-baf1-75a621d79ee9",
@@ -8052,18 +8092,17 @@
     "year": 2018,
     "language": "",
     "description": "✨ Box may have dents/crease.",
-    "image": "images/products/lego/LEGO_10261.jpeg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-09T22:48:52.431Z",
-    "updatedAt": "2026-11-11T03:28:22.506Z",
     "images": [
       {
-        "src": "images/products/lego/LEGO_10261.jpeg",
+        "src": "images/products/lego/10261/10261.jpeg",
         "alt": "Roller Coaster"
       }
     ],
-    "quantity": 0
+    "image": "images/products/lego/10261/10261.jpeg",
+    "imageAlt": "Roller Coaster",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-09T22:48:52.431Z",
+    "updatedAt": "2026-12-15T09:15:12.490Z"
   },
   {
     "id": "product-d16d64e6-4e0c-4140-9c97-a1f2bea58392",
@@ -8182,18 +8221,17 @@
     "year": 2023,
     "language": "",
     "description": "✨ Contains 12 pcs (Complete Set / Loose)",
-    "image": "images/products/lego/LEGO_71039.jpg",
-    "imageAlt": "",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-09T19:25:02.501Z",
-    "updatedAt": "2026-11-11T03:27:22.305Z",
     "images": [
       {
-        "src": "images/products/lego/LEGO_71039.jpg",
+        "src": "images/products/lego/71039/71039.jpg",
         "alt": "Marvel Series 2 (Set of 12)"
       }
     ],
-    "quantity": 0
+    "image": "images/products/lego/71039/71039.jpg",
+    "imageAlt": "Marvel Series 2 (Set of 12)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-11-09T19:25:02.501Z",
+    "updatedAt": "2026-12-15T09:15:54.469Z"
   },
   {
     "id": "product-86d54aef-912f-4ff5-9411-af49aef0310f",
