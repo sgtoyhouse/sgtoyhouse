@@ -1,5 +1,43 @@
 [
   {
+    "id": "product-072b73da-6d81-4ef5-8e10-b54aac7aa930",
+    "name": "Singapore Skyline",
+    "category": "LEGO",
+    "price": 95,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Architecture",
+    "setNumber": "21057",
+    "year": 2022,
+    "language": "",
+    "description": "• A building project for adults – This LEGO® Architecture Skyline Collection model (21057) recreates some of the most iconic buildings in Singapore in LEGO style\n• Brick-built landmarks – Marina Bay Sands, the OCBC Centre, One Raffles Place, Lau Pa Sat (also known as Telok Ayer Market), The Fullerton Hotel Singapore and Supertree Grove at Gardens by the Bay\n• Landscaping details – Attach LEGO® elements symbolizing the Singapore River and trees, and discover building techniques to attach buildings at angles to the base\n• Gift idea – Treat yourself or give this creative building set to like-minded friends who have visited or dream of visiting Singapore or are simply lovers of travel, history or architecture\n• Build and display – Measuring over 6.5 in. (16 cm) high, 11 in (28 cm) wide and 3.5 in. (9 cm) deep, this buildable city skyline model can be displayed in your home or office",
+    "images": [
+      {
+        "src": "images/products/lego/21057/21057a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21057/21057b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21057/21057c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21057/21057d.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/21057/21057a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-17T12:51:19.885Z",
+    "updatedAt": "2026-12-17T12:51:19.885Z"
+  },
+  {
     "id": "product-e424b994-8875-4780-adee-24f778b07c73",
     "name": "21055",
     "category": "LEGO",
