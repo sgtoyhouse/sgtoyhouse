@@ -1,5 +1,73 @@
 [
   {
+    "id": "product-ab153086-e8c8-4fba-a97a-2f28ee15d8d2",
+    "name": "Lucky Cat",
+    "category": "LEGO",
+    "price": 25,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Brickheadz",
+    "setNumber": "40436",
+    "year": 2020,
+    "language": "",
+    "description": "• This collectible LEGO® BrickHeadz™ buildable model of a traditional Chinese Lucky Cat sits on a sturdy base, making it ideal for play or display.\n• A great way to wish anyone ‘Happy New Year’, this set is suitable for anyone aged 10 and up.\n• With 134 pieces and standing more than 3” (8cm) tall, this buildable Lucky Cat is a fun, traditional way to wish the recipient good luck at any time of the year.",
+    "images": [
+      {
+        "src": "images/products/lego/40436/40436a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40436/40436b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40436/40436c.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/40436/40436a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-17T16:17:14.784Z",
+    "updatedAt": "2026-12-17T16:17:49.991Z"
+  },
+  {
+    "id": "product-d2f1de82-20e9-44bd-b2c5-19d5e0dd0b97",
+    "name": "Hagrid & Buckbeak",
+    "category": "LEGO",
+    "price": 40,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Brickheadz",
+    "setNumber": "40412",
+    "year": 2020,
+    "language": "",
+    "description": "• This collectible LEGO® BrickHeadz™ set shows Hagrid™, the famous Hogwarts™ gamekeeper, with his beloved Buckbeak™, the Hippogriff.\n• Hagrid™ holds a lantern and his famous wand hidden inside a pink umbrella.\n• With 270 pieces and standing more than 3” (9cm) tall, this set is suitable for anyone aged 10 and up.",
+    "images": [
+      {
+        "src": "images/products/lego/40412/40412a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40412/40412b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40412/40412c.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/40412/40412a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-17T16:12:53.230Z",
+    "updatedAt": "2026-12-17T16:12:53.230Z"
+  },
+  {
     "id": "product-072b73da-6d81-4ef5-8e10-b54aac7aa930",
     "name": "Singapore Skyline",
     "category": "LEGO",
