@@ -1,11 +1,174 @@
 [
   {
+    "id": "product-93f3fd42-11d8-40d2-a075-3754bca07e8d",
+    "name": "One Piece Magazine Volume 21 (Magazine + Promo Card)",
+    "category": "One Piece",
+    "price": 40,
+    "quantity": 3,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Promo Card",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Japanese",
+    "description": "• Japanese Heroines special issue (196 pages, B5 format, ISBN-13: 9784081024414), with a made-to-order card-bundled version featuring a One Piece Card Game promo card (ST29-001 Luffy Leader artwork inspired by Magazine Vol. 2).\n• Magazine is not sealed. Promo card is sealed.",
+    "images": [
+      {
+        "src": "images/products/onepiece/promo card/One Piece Magazine Vol 21b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/promo card/One Piece Magazine Vol 21a.jpeg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/promo card/One Piece Magazine Vol 21b.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-17T05:38:22.686Z",
+    "updatedAt": "2026-12-17T05:38:22.686Z"
+  },
+  {
+    "id": "product-146e0700-0d0e-4871-8d77-78bd8b2836d2",
+    "name": "One Piece Magazine Volume 21 (Promo Card only)",
+    "category": "One Piece",
+    "price": 35,
+    "quantity": 20,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Promo Card",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Japanese",
+    "description": "• Promo card is sealed",
+    "images": [
+      {
+        "src": "images/products/onepiece/promo card/One Piece Magazine Vol 21a.jpeg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/promo card/One Piece Magazine Vol 21a.jpeg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-17T05:36:03.225Z",
+    "updatedAt": "2026-12-17T05:36:03.225Z"
+  },
+  {
+    "id": "product-b20a4d3c-e02e-424d-8079-6043a95d2357",
+    "name": "London",
+    "category": "LEGO",
+    "price": 65,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Architecture",
+    "setNumber": "21034",
+    "year": 2017,
+    "language": "",
+    "description": "• Build a detailed model of the London skyline!\n• Model features the National Gallery, Nelson’s Column, London Eye, Big Ben and Tower Bridge\n• Includes collectible booklet containing information about the design, architecture and history of the building\n• LEGO Archiecture models are compatible with all LEGO construction sets for creative building\n• Measures over 5” high, 11” wide and 3” deep\n• 468 pieces – For boys and girls ages 12 and older",
+    "images": [
+      {
+        "src": "images/products/lego/21034/21034a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21034/21034b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21034/21034c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21034/21034d.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/21034/21034a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-17T04:06:26.534Z",
+    "updatedAt": "2026-12-17T04:06:26.534Z"
+  },
+  {
+    "id": "product-98ba6579-78a8-405d-ae99-5acf4456bc4b",
+    "name": "New York City",
+    "category": "LEGO",
+    "price": 85,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Architecture",
+    "setNumber": "21028",
+    "year": 2016,
+    "language": "",
+    "description": "• Build a detailed model of the New York City Skyline, including the Statue of Liberty!\n• Dimensions. Measures roughly 26 cm (10 in.) high, 25 cm (9 in.) wide, and 4 cm (1 in.) deep.\n• 598 pieces – For boys and girls over the age of 12 years old",
+    "images": [
+      {
+        "src": "images/products/lego/21028/21028a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21028/21028b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21028/21028c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21028/21028d.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/21028/21028a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-17T03:58:32.877Z",
+    "updatedAt": "2026-12-17T03:58:32.877Z"
+  },
+  {
+    "id": "product-f48eb2d8-b249-4ce9-8b5e-b9bb2c73dedb",
+    "name": "Monkie Kid’s Delivery Bike",
+    "category": "LEGO",
+    "price": 13,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "Almost Gone",
+    "popular": false,
+    "subCategory": "Monkie Kid",
+    "setNumber": "30341",
+    "year": 2020,
+    "language": "",
+    "description": "• Pieces & Minifigures. 22 pieces, including 1 Monkie Kid minifigure in his delivery outfit (featuring dual nervous and angry facial expressions).",
+    "images": [
+      {
+        "src": "images/products/lego/30341/30341a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/30341/30341b.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/30341/30341a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-17T03:46:48.422Z",
+    "updatedAt": "2026-12-17T03:58:43.588Z"
+  },
+  {
     "id": "product-e3c50e1f-cd63-49ce-993d-0ed439ba2991",
     "name": "The Rolling Stones",
     "category": "LEGO",
     "price": 250,
+    "quantity": 1,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Almost Gone",
     "popular": false,
     "subCategory": "Art",
     "setNumber": "31206",
@@ -38,7 +201,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-15T09:45:42.584Z",
-    "updatedAt": "2026-12-15T09:45:42.584Z"
+    "updatedAt": "2026-12-17T03:49:59.375Z"
   },
   {
     "id": "product-00c7ee83-cb53-4974-82da-05f03e0d9af2",
@@ -47,13 +210,13 @@
     "price": 100,
     "quantity": 1,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Almost Gone",
     "popular": false,
     "subCategory": "Animal Crossing",
     "setNumber": "77052",
     "year": 2024,
     "language": "",
-    "description": "Girls and boys aged 7 plus create their own stories inspired by the Animal Crossing™ video game series with the K.K.'s Concert in the Plaza (77052) building toy. First, they build scenes from their screens, then with the LEGO® Animal Crossing 3 minifigures and many recognizable toy accessories from the video games series, they take the pretend play wherever their imaginations want to go!",
+    "description": "• Girls and boys aged 7 plus create their own stories inspired by the Animal Crossing™ video game series with the K.K.'s Concert in the Plaza (77052) building toy. First, they build scenes from their screens, then with the LEGO® Animal Crossing 3 minifigures and many recognizable toy accessories from the video games series, they take the pretend play wherever their imaginations want to go!",
     "images": [
       {
         "src": "images/products/lego/77052/77052a.jpg",
@@ -80,7 +243,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-08T21:36:38.507Z",
-    "updatedAt": "2026-12-08T21:36:38.507Z"
+    "updatedAt": "2026-12-17T03:59:01.095Z"
   },
   {
     "id": "product-d37aaae5-9bc1-4711-8fc9-7f9c289af751",
@@ -2864,10 +3027,10 @@
     "id": "product-ed72b9ed-727c-4684-bc4a-247609e97fe9",
     "name": "SS08 Fusion Strike Pokemon Center Elite Trainer Box",
     "category": "Pokémon",
-    "price": 740,
-    "quantity": 0,
+    "price": 770,
+    "quantity": 2,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Almost Gone",
     "popular": false,
     "subCategory": "SS-08 • PC ETB",
     "setNumber": "",
@@ -2884,7 +3047,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T16:24:33.759Z",
-    "updatedAt": "2026-12-08T09:08:33.697Z"
+    "updatedAt": "2026-12-16T15:48:03.792Z"
   },
   {
     "id": "product-0d7575f6-5043-4730-b76f-d8080c79af4d",
@@ -5991,8 +6154,9 @@
     "name": "Black Widow Taskmaster’s Ambush (San Diego Comic-Con 2020 Exclusive",
     "category": "LEGO",
     "price": 120,
+    "quantity": 1,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Almost Gone",
     "popular": false,
     "subCategory": "Marvel",
     "setNumber": "77905",
@@ -6017,7 +6181,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-15T03:06:41.062Z",
-    "updatedAt": "2026-12-15T09:48:13.242Z"
+    "updatedAt": "2026-12-17T03:49:39.271Z"
   },
   {
     "id": "product-26b14ebf-b877-4a1c-baf1-75a621d79ee9",
@@ -8084,8 +8248,9 @@
     "name": "Roller Coaster",
     "category": "LEGO",
     "price": 450,
+    "quantity": 1,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Almost Gone",
     "popular": false,
     "subCategory": "Icons",
     "setNumber": "10261",
@@ -8102,7 +8267,7 @@
     "imageAlt": "Roller Coaster",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-09T22:48:52.431Z",
-    "updatedAt": "2026-12-15T09:15:12.490Z"
+    "updatedAt": "2026-12-17T03:49:29.033Z"
   },
   {
     "id": "product-d16d64e6-4e0c-4140-9c97-a1f2bea58392",
@@ -8213,6 +8378,7 @@
     "name": "Marvel Series 2 (Set of 12)",
     "category": "LEGO",
     "price": 90,
+    "quantity": 2,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -8231,7 +8397,7 @@
     "imageAlt": "Marvel Series 2 (Set of 12)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-09T19:25:02.501Z",
-    "updatedAt": "2026-12-15T09:15:54.469Z"
+    "updatedAt": "2026-12-17T03:50:31.043Z"
   },
   {
     "id": "product-86d54aef-912f-4ff5-9411-af49aef0310f",
