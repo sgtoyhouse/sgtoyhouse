@@ -1,5 +1,81 @@
 [
   {
+    "id": "product-e424b994-8875-4780-adee-24f778b07c73",
+    "name": "21055",
+    "category": "LEGO",
+    "price": 140,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Architecture",
+    "setNumber": "21055",
+    "year": 2020,
+    "language": "",
+    "description": "• Build and display a detailed model of Dubai’s spectacular Burj Khalifa building with this LEGO® Architecture construction set (21055).\n• Authentic architectural details of the Burj Khalifa are beautifully reproduced in LEGO® bricks. The base with a nameplate completes a conversation-starting display piece.\n• The included booklet contains information about the design and history of this landmark building (English language only. Other languages available for download at LEGO.com/architecture).\n• A cool, creative gift idea for ages 16 and up, including LEGO® fans, Dubai residents and visitors, and any admirers of the magnificent architectural achievement that is the Burj Khalifa.\n• Measuring over 15 in. (39 cm) high, 3 in. (9 cm) wide and 3 in. (9 cm) deep, this 333-piece buildable model makes an eye-catching centerpiece for any home or workplace.",
+    "images": [
+      {
+        "src": "images/products/lego/21055/21055a.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21055/21055b.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21055/21055c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21055/21055d.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/21055/21055a.jpeg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-17T07:30:44.157Z",
+    "updatedAt": "2026-12-17T07:30:44.157Z"
+  },
+  {
+    "id": "product-e1265316-82a3-489c-9f23-35ff3caec8d3",
+    "name": "LEGO House",
+    "category": "LEGO",
+    "price": 120,
+    "quantity": 2,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Architecture",
+    "setNumber": "21037",
+    "year": 2017,
+    "language": "",
+    "description": "• LEGO® Architecture interpretation of the real-world architectural landmark, the LEGO® House.\n• Features 21 unique, interlocking, brick-shaped rooms, transparent facade elements, multicolored roof sections and giant outdoor stairways.\n• Remove the brick-shaped keystone roof section to access the interior public square complete with a staircase and the LEGO Tree of Creativity.\n• Includes a decorative “LEGO® House” nameplate.\n• The included booklet contains information about the design, architecture and history of the building (English and Danish language only).\n• LEGO® Architecture celebrates the world of architecture through the medium of the LEGO brick, and is developed for all with an interest in travel, architecture, history and design.\n• This set includes over 770 LEGO® pieces.\n• Measures over 2” (6cm) high, 8” (22cm) wide and 7” (19cm) deep.",
+    "images": [
+      {
+        "src": "images/products/lego/21037/21037a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21037/21037b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21037/21037c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/21037/21037d.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/21037/21037a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-17T07:19:15.006Z",
+    "updatedAt": "2026-12-17T07:19:15.006Z"
+  },
+  {
     "id": "product-93f3fd42-11d8-40d2-a075-3754bca07e8d",
     "name": "One Piece Magazine Volume 21 (Magazine + Promo Card)",
     "category": "One Piece",
@@ -5058,8 +5134,9 @@
     "name": "One Piece Premium Booster Box Acrylic Case",
     "category": "Accessories",
     "price": 10,
+    "quantity": 0,
     "currency": "SGD",
-    "status": "Sold Out",
+    "status": "In Stock",
     "popular": false,
     "subCategory": "Acrylic Case",
     "setNumber": "",
@@ -5092,8 +5169,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T09:48:55.183Z",
-    "updatedAt": "2026-11-23T09:48:55.183Z",
-    "quantity": 0
+    "updatedAt": "2026-12-17T07:12:31.689Z"
   },
   {
     "id": "product-1f8438b7-4e67-40f8-aedb-ba24f526b177",
