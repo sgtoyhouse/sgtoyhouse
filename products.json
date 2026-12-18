@@ -1,5 +1,99 @@
 [
   {
+    "id": "product-f066dd51-fadc-4cf1-aaff-c3ad4afaf512",
+    "name": "Spice Girls Tribute",
+    "category": "LEGO",
+    "price": 75,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Brickheadz",
+    "setNumber": "40548",
+    "year": 2022,
+    "language": "",
+    "description": "• The Spice Girls, LEGO® BrickHeadz™ style – This buildable LEGO BrickHeadz Spice Girls Tribute (40548) brings Emma, Geri, Melanie C, Mel B and Victoria , in iconic costumes, to superfans’ bedrooms\n• Colorful display piece – This 578-piece LEGO® set for BrickHeadz™ fans aged 16 and up comes with step-by-step building instructions and includes baseplates for display\n• Gift idea – The models measure over 3 in. (8 cm) high, 1 in. (5 cm) wide and 1 in. (5 cm) deep. They make the ideal birthday present or holiday gift for any Spice Girl fan",
+    "images": [
+      {
+        "src": "images/products/lego/40548/40548a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40548/40548b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40548/40548c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40548/40548d.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40548/40548e.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/40548/40548a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-18T16:20:01.134Z",
+    "updatedAt": "2026-12-18T16:20:01.134Z"
+  },
+  {
+    "id": "product-1ea16e63-fa28-4f27-a39c-255126d317e4",
+    "name": "ST-38 Baroque Works Starter Deck",
+    "category": "One Piece",
+    "price": 30,
+    "quantity": 4,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Starter Deck",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Japanese",
+    "description": "✨ Each starter deck contains:\n- 1x Pre-built 51-card deck (17 card types)\n- 10x DON!! cards\n- 1x Playsheet\n- 1x Bonus pack (3 cards)",
+    "images": [
+      {
+        "src": "images/products/onepiece/starter deck/ST38 Jap.jpeg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/starter deck/ST38 Jap.jpeg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-18T16:12:42.132Z",
+    "updatedAt": "2026-12-18T16:12:42.132Z"
+  },
+  {
+    "id": "product-97256745-b30c-484f-81ef-b4bd1884e05d",
+    "name": "ST-37 The Desert Princess and the Pirates Starter Deck",
+    "category": "One Piece",
+    "price": 30,
+    "quantity": 6,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Starter Deck",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Japanese",
+    "description": "✨ Each starter deck contains:\n- 1x Pre-built 51-card deck (17 card types)\n- 10x DON!! cards\n- 1x Playsheet\n- 1x Bonus pack (3 cards)",
+    "images": [
+      {
+        "src": "images/products/onepiece/starter deck/ST37 Jap.jpeg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/starter deck/ST37 Jap.jpeg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-18T16:08:48.327Z",
+    "updatedAt": "2026-12-18T16:08:48.327Z"
+  },
+  {
     "id": "product-bd2dc4bb-a190-433f-ab14-048e7f436bb1",
     "name": "Scrooge McDuck Huey Dewey & Louie",
     "category": "LEGO",
