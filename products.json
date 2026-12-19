@@ -1,5 +1,231 @@
 [
   {
+    "id": "product-d5458d8c-03d2-4acc-8c31-8b0d14c5d388",
+    "name": "Popcorn Wagon",
+    "category": "LEGO",
+    "price": 120,
+    "quantity": 2,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Bricklink",
+    "setNumber": "910052",
+    "year": 2025,
+    "language": "",
+    "description": "• The wagon is placed on a display stand and can be easily removed for play. The stand features a cobblestone road, a pavement, a lamp, and bright flowers. Animal lovers will surely notice a bird and a butterfly curiously approaching the spot! Three minifigures are included in the set: the wagon owner and a girl with her grandma. \n• The model was inspired by colorful popcorn carts seen in amusement parks. The aim of the project was to design a smaller model that would fit a variety of city setups including parks, city squares, and beaches. A bit of rework and it can also turn into a great winter village addition! \n• Model dimensions: \nH: 10.9 cm / 4.3 in \nL: 24.0 cm / 9.4 in \nW: 15.0 cm / 5.9 in",
+    "images": [
+      {
+        "src": "images/products/lego/910052/910052a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910052/910052b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910052/910052c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910052/910052d.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910052/910052e.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910052/910052f.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910052/910052g.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/910052/910052a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-19T15:44:34.108Z",
+    "updatedAt": "2026-12-19T15:44:34.108Z"
+  },
+  {
+    "id": "product-0d46bb3d-79a2-4bd9-82e0-1b9482ca3c10",
+    "name": "Old Train Engine Shed",
+    "category": "LEGO",
+    "price": 450,
+    "quantity": 2,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Bricklink",
+    "setNumber": "910033",
+    "year": 2024,
+    "language": "",
+    "description": "• The Old Train Engine Shed can accommodate a train engine up to 37 studs long, whilst its wagon can pull up at the front tracks.\n• Model Dimensions:\nWidth: 27 cm / 10.6 in\nLength: 52.9 cm / 20.8 in\nHeight: 22.9 cm / 9 in",
+    "images": [
+      {
+        "src": "images/products/lego/910033/910033a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910033/910033b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910033/910033c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910033/910033d.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/910033/910033a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-19T15:36:03.622Z",
+    "updatedAt": "2026-12-19T15:36:03.622Z"
+  },
+  {
+    "id": "product-d5cdfc09-c777-4a15-843f-e72f68cbd4bb",
+    "name": "Parisian Street",
+    "category": "LEGO",
+    "price": 550,
+    "quantity": 2,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Bricklink",
+    "setNumber": "910032",
+    "year": 2024,
+    "language": "",
+    "description": "• The Parisian Street model consists of 3532 pieces and includes seven minifigures, as well as 16 stickers to decorate the model.\n• The model showcases Haussmann-style facades of varying heights and floor sizes and also features small interior scenes.\n• On the ground floor, there is a large bakery, a small flower shop as well as a Bistro placed in the corner\n• The second floor features a large luxury living room, a small kitchen with a dining area, as well as a billiard hall.\n• The third floor offers a two-rooms apartment with a bathroom, an atelier, as well as a small bedroom/apartment.\n• On the fourth floor, you can find a small apartment with a rooftop terrace, creating a nice Parisian atmosphere.\n• 7 Minifigures included.\n• Model Dimensions:\nWidth: 19.1 cm / 7.5 in\nLength: 51.3 cm / 20.2 in\nHeight: 33.6 cm / 13.2 in",
+    "images": [
+      {
+        "src": "images/products/lego/910032/910032a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910032/910032b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910032/910032c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910032/910032d.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/910032/910032a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-19T15:30:27.845Z",
+    "updatedAt": "2026-12-19T15:30:27.845Z"
+  },
+  {
+    "id": "product-a61f289a-1df4-4447-917a-d4cf2027e07f",
+    "name": "Snack Shack",
+    "category": "LEGO",
+    "price": 120,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Bricklink",
+    "setNumber": "910030",
+    "year": 2024,
+    "language": "",
+    "description": "• The Snack Shack is the best place in town to get your fried goodness and milkshakes!\n• This 539 piece build features a fully equiped snack bar with a detailed interior including a deep fryer, milkshake machine, press grill, condiment station and a fridge. The back hinges open for easy access. Beware of the animals though! They might try to get a bite of your delicous snacks.\n• The build is inspired by a foodtruck I visited during a trip to Key West (Florida) and resembles a classic travel trailer. A great addition to any LEGO city as the trailer can even be easily removed from to base to be placed wherever you’d like.\n• 2 Minifigures included.\n• Model Dimensions:\nWidth: 18.2 cm / 7.2 in\nLength: 20 cm / 7.9 in\nHeight: 14.6 cm / 5.7 in",
+    "images": [
+      {
+        "src": "images/products/lego/910030/910030a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910030/910030b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910030/910030c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/910030/910030d.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/910030/910030a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-19T10:12:34.595Z",
+    "updatedAt": "2026-12-19T10:12:34.595Z"
+  },
+  {
+    "id": "product-836876b1-50ea-40bd-92a6-2789fc597a2d",
+    "name": "Limited Edition Batman 85th Anniversary",
+    "category": "LEGO",
+    "price": 70,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Brickheadz",
+    "setNumber": "40726",
+    "year": 2024,
+    "language": "",
+    "description": "• 8 Super Hero™ posters – LEGO® Batman™ Limited Edition Batman 85th Anniversary celebrates 8 different versions of the iconic Super Hero with authentically designed posters for kids aged 10+\n• 8 in1 BrickHeadz™ Batman™ – This BrickHeadz Batman figure can be built in a choice of 8 different authentically detailed styles\n• 8 styles – Batman™ (comics); Batman classic TV series; Batman (1989); Batman: The Animated Series; The Dark Knight Trilogy; Batman vs. Superman™; The LEGO® Batman Movie; and The Batman\n• Fun to display – These colorful and historically accurate Batman™ posters show the evolution of the Caped Crusader™\n• Collectible Batman™ gift – Treat a Batman fan or budding superhero to this specially packaged 8-part poster set and 8in1buildable BrickHeadz™ version of the DC action figure\n• Dimensions – Comprising 325 pieces in total, the LEGO® Batman™ BrickHeadz™ figures vary slightly in height, but typically stand over 3 in. (8 cm) tall",
+    "images": [
+      {
+        "src": "images/products/lego/40726/40726a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40726/40726b.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40726/40726c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40726/40726d.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40726/40726e.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40726/40726f.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40726/40726g.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40726/40726h.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40726/40726i.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40726/40726j.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/40726/40726a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-19T10:04:07.734Z",
+    "updatedAt": "2026-12-19T10:04:07.734Z"
+  },
+  {
     "id": "product-37d1710b-1be6-4c55-bf3f-2dbfe15aefc8",
     "name": "Looney Tunes Road Runner & Wile E. Coyote",
     "category": "LEGO",
