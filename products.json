@@ -1,5 +1,111 @@
 [
   {
+    "id": "product-37d1710b-1be6-4c55-bf3f-2dbfe15aefc8",
+    "name": "Looney Tunes Road Runner & Wile E. Coyote",
+    "category": "LEGO",
+    "price": 35,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Brickheadz",
+    "setNumber": "40559",
+    "year": 2022,
+    "language": "",
+    "description": "• Wacky cartoon duo in LEGO® BrickHeadz™ style – adorable, buildable LEGO® BrickHeadz™ figures of Road Runner & Wile E. Coyote (40559) are perfect for a collection\n• Creative display pieces – this 205-piece LEGO® buildable figure set for kids ages 10 and up comes with step-by-step building instructions and includes baseplates for display\n• Nostalgic gift idea – the biggest figure measures over 3.5 in. (10 cm) high, 1.5 in. (4 cm) wide and 2 in. (6 cm) deep. Give the set to a cartoon fan as a surprise treat, birthday or holiday gift",
+    "images": [
+      {
+        "src": "images/products/lego/40559/40559a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40559/40559b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40559/40559c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40559/40559d.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/40559/40559a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-19T06:56:18.401Z",
+    "updatedAt": "2026-12-19T06:56:18.401Z"
+  },
+  {
+    "id": "product-60dbcd76-9f43-4686-b96f-319ef8546e65",
+    "name": "PRB-01 Master Case",
+    "category": "One Piece",
+    "price": 1700,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "Almost Gone",
+    "popular": false,
+    "subCategory": "Master Case • PRB01",
+    "setNumber": "",
+    "year": 2024,
+    "language": "Japanese",
+    "description": "✨ Premium Booster: One Piece Card The Best Master Case contains 10 booster boxes.\n✨ Each booster box contains 10 packs with 10 cards per pack.",
+    "images": [
+      {
+        "src": "images/products/onepiece/booster box/PRB-01 Master Case.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/onepiece/booster box/PRB-01.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/booster box/PRB-01 Master Case.jpeg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-19T06:35:04.676Z",
+    "updatedAt": "2026-12-19T06:51:13.445Z"
+  },
+  {
+    "id": "product-f0fb6535-7751-4bf2-a92d-951ed4525878",
+    "name": "Disney Chip & Dale",
+    "category": "LEGO",
+    "price": 35,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Brickheadz",
+    "setNumber": "40550",
+    "year": 2022,
+    "language": "",
+    "description": "• Brick-built cartoon characters – Buildable LEGO® BrickHeadz™ ǀ Disney Chip & Dale (40550), each in their iconic outfit from Disney’s Chip ‘n Dale: Rescue Rangers\n• Playful display piece – This 226-piece LEGO® ǀ Disney building toy for kids aged 10 and up comes with step-by-step building instructions and includes baseplates for display\n• Gift idea – These creative buildable LEGO® figures measure over 3.5 in. (9 cm) high, 1.5 in. (4 cm) wide and 1.5 in. (4 cm) deep. Give the set to a fan of cartoons or Disney’s Chip ‘n Dale as a treat",
+    "images": [
+      {
+        "src": "images/products/lego/40550/40550a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40550/40550b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40550/40550c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40550/40550d.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/40550/40550a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-18T16:27:26.951Z",
+    "updatedAt": "2026-12-18T16:27:26.951Z"
+  },
+  {
     "id": "product-f066dd51-fadc-4cf1-aaff-c3ad4afaf512",
     "name": "Spice Girls Tribute",
     "category": "LEGO",
@@ -3371,9 +3477,10 @@
     "id": "product-0d7575f6-5043-4730-b76f-d8080c79af4d",
     "name": "151 Blooming Waters Premium Collection",
     "category": "Pokémon",
-    "price": 410,
+    "price": 440,
+    "quantity": 1,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Almost Gone",
     "popular": false,
     "subCategory": "SV3.5",
     "setNumber": "",
@@ -3390,8 +3497,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-29T14:58:16.052Z",
-    "updatedAt": "2026-11-29T14:58:16.052Z",
-    "quantity": 0
+    "updatedAt": "2026-12-19T05:48:30.030Z"
   },
   {
     "id": "product-94d02ea3-f394-440e-9b57-47d1dc6753ac",
@@ -4100,9 +4206,9 @@
     "name": "PRB-02 Premium Booster The Best Vol. 2",
     "category": "One Piece",
     "price": 420,
-    "quantity": 0,
+    "quantity": 2,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Sold Out",
     "popular": false,
     "subCategory": "Booster Box • PRB02",
     "setNumber": "",
@@ -4119,7 +4225,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T17:37:03.786Z",
-    "updatedAt": "2026-12-05T08:14:55.118Z"
+    "updatedAt": "2026-12-19T06:02:59.510Z"
   },
   {
     "id": "product-c812186d-82a4-40ad-bdc9-950024f60a28",
@@ -4686,7 +4792,7 @@
     "name": "Weekly Shonen Jump Combined Issue 4・5 Ace & Sabo & Luffy",
     "category": "One Piece",
     "price": 38,
-    "quantity": 9,
+    "quantity": 5,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -4717,7 +4823,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-27T23:21:35.258Z",
-    "updatedAt": "2026-12-03T11:44:25.711Z"
+    "updatedAt": "2026-12-19T05:51:45.975Z"
   },
   {
     "id": "product-49b78bfc-62ce-4a5e-9b0d-3368d3b88feb",
@@ -6182,8 +6288,9 @@
     "name": "Pokémon Centre Pika Pika Mart Pikachu Plush",
     "category": "Accessories",
     "price": 35,
+    "quantity": 1,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Almost Gone",
     "popular": false,
     "subCategory": "Pika Pika Mart",
     "setNumber": "",
@@ -6212,8 +6319,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T00:26:59.438Z",
-    "updatedAt": "2026-11-23T00:32:37.678Z",
-    "quantity": 0
+    "updatedAt": "2026-12-19T05:39:24.963Z"
   },
   {
     "id": "product-abb313c1-06d0-449e-8d42-0e1d2ba72f52",
