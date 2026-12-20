@@ -1,5 +1,139 @@
 [
   {
+    "id": "product-1d22460b-1f8e-4aea-960c-3ad65160a8d2",
+    "name": "Marvel Series 2 (Set of 12)",
+    "category": "LEGO",
+    "price": 90,
+    "quantity": 2,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Minifigures",
+    "setNumber": "71039",
+    "year": 2023,
+    "language": "",
+    "description": "✨ Contains 12 pcs (Complete Set / Loose)\n\n• Collectible Marvel heroes – Marvel fans can build their collections with 1 of 12 characters from iconic Disney+ shows in every box\n• Highly detailed accessories – Each character is accompanied by at least 1 authentic accessory and a collector’s leaflet\n• Role-play action – These highly detailed Marvel minifigures let kids aged 5+ play out famous scenes or create their own action-packed stories\n• Gifts for Marvel fans – These durable LEGO® minifigures can be given to kids aged 5+ and adults as an unexpected treat to expand their collections",
+    "images": [
+      {
+        "src": "images/products/lego/71039/71039a.jpg",
+        "alt": "Marvel Series 2 (Set of 12)"
+      },
+      {
+        "src": "images/products/lego/71039/71039b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/71039/71039c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/71039/71039d.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/71039/71039a.jpg",
+    "imageAlt": "Marvel Series 2 (Set of 12)",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-20T16:25:39.776Z",
+    "updatedAt": "2026-12-20T16:25:39.776Z"
+  },
+  {
+    "id": "product-dfa3d9d4-7d92-4be0-8f02-8bf4fe106426",
+    "name": "Volkswagen T1 Camper Van",
+    "category": "LEGO",
+    "price": 180,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Creator Expert • Icons",
+    "setNumber": "10220",
+    "year": 2011,
+    "language": "",
+    "description": "• Build the classic 1962 camper van packed with authentic features!\n• Includes “V” shaped color split, “splittie” safari windshield, pop-up roof, textile curtains, “boxer” engine, wing mirrors and folding furniture\n• LEGO Creator Expert building toys are compatible with all LEGO construction sets for creative building\n• The Camper Van is over 5” high and 11” long\n• 1332 pieces – For LEGO fans over 16 years old",
+    "images": [
+      {
+        "src": "images/products/lego/10220/10220a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10220/10220b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10220/10220c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10220/10220d.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10220/10220e.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10220/10220f.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10220/10220g.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10220/10220h.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10220/10220i.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/10220/10220a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-20T08:59:41.802Z",
+    "updatedAt": "2026-12-20T08:59:41.802Z"
+  },
+  {
+    "id": "product-03692769-89e1-4948-8db5-417e0bfbb10f",
+    "name": "Light Up Carved Pumpkin",
+    "category": "LEGO",
+    "price": 20,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Creator",
+    "setNumber": "40697",
+    "year": 2024,
+    "language": "",
+    "description": "• Halloween pumpkin playset – Girls and boys aged 8+ can celebrate Halloween and play out fun-filled creepy tales with this LEGO® Creator Halloween Pumpkin for kids\n• Light up the pumpkin – Kids can light up the pumpkin’s wide orange face by pressing down on its lid to illuminate a light brick inside\n• 2 pumpkin faces – Pumpkin model can be built with a traditional scary and creepy face or a friendly and smiley face\n• Display model – The LEGO® brick-built pumpkin and ghost sit on a green baseplate and can be displayed around the house during Halloween celebrations\n• Halloween gift for kids – Pumpkin playset provides a fun build-and-play experience and can be given as a gift or unexpected treat to kids who love Halloween\n• Measurements – 254-piece LEGO® building set includes a Halloween Pumpkin measuring over 3 in. (8 cm) high, 3 in. (8 cm) wide and 4.5 in. (12 cm) deep",
+    "images": [
+      {
+        "src": "images/products/lego/40697/40697a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40697/40697b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40697/40697c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/40697/40697d.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/40697/40697a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-20T08:48:21.196Z",
+    "updatedAt": "2026-12-20T08:48:21.196Z"
+  },
+  {
     "id": "product-d85c8ba9-9077-45c3-91fb-a9c74a5cd2b9",
     "name": "Rocket Truck",
     "category": "LEGO",
@@ -7518,8 +7652,9 @@
     "name": "ME01 Mega Evolution 1-Pack Checklane Blister (Tyranitar)",
     "category": "Pokémon",
     "price": 34,
+    "quantity": 0,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Sold Out",
     "popular": false,
     "subCategory": "Blister",
     "setNumber": "",
@@ -7536,8 +7671,7 @@
     "imageAlt": "Mega Evolutions 1-Pack Checklane Blister (Tyranitar)",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T09:57:22.781Z",
-    "updatedAt": "2026-11-29T13:17:19.740Z",
-    "quantity": 0
+    "updatedAt": "2026-12-20T16:25:59.147Z"
   },
   {
     "id": "product-cec8f6b5-40e0-4492-9694-9e46e4e96203",
@@ -9167,15 +9301,39 @@
     "description": "✨ Box may have dents/crease.",
     "images": [
       {
-        "src": "images/products/lego/10261/10261.jpeg",
+        "src": "images/products/lego/10261/10261a.jpg",
         "alt": "Roller Coaster"
+      },
+      {
+        "src": "images/products/lego/10261/10261b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10261/10261c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10261/10261d.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10261/10261e.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10261/10261f.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10261/10261g.jpg",
+        "alt": ""
       }
     ],
-    "image": "images/products/lego/10261/10261.jpeg",
+    "image": "images/products/lego/10261/10261a.jpg",
     "imageAlt": "Roller Coaster",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-09T22:48:52.431Z",
-    "updatedAt": "2026-12-17T03:49:29.033Z"
+    "updatedAt": "2026-12-20T09:11:58.261Z"
   },
   {
     "id": "product-d16d64e6-4e0c-4140-9c97-a1f2bea58392",
