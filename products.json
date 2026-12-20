@@ -1,5 +1,263 @@
 [
   {
+    "id": "product-d85c8ba9-9077-45c3-91fb-a9c74a5cd2b9",
+    "name": "Rocket Truck",
+    "category": "LEGO",
+    "price": 30,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Creator",
+    "setNumber": "31103",
+    "year": 2020,
+    "language": "",
+    "description": "• Inspire creative role play with this exciting toy set, featuring 3 models in 1: A rocket truck, off-roader and quad bike. It makes a great gift for kids, while building and rebuilding extends the play endlessly.\n• Adventure awaits! Kids can stretch their building skills in new ways as they break the sound barrier in a toy Creator 3in1 Rocket Truck (31103), rock crawl in an off-roader, race on a quad bike or build whatever they like.\n• This set offers 3 building options in 1, so kids can create toy vehicles that can be played with alone or as part of LEGO® sets they already have. Kids enhance their building and creativity skills every time they play.\n• Fans of cool vehicles and creative building will love this awesome set. The jet engine-driven rocket truck, beefy off-roader and fast quad bike models work as a great all-occasion gift for boys and girls aged 7+.\n• Detailed and built for action. With the rocket truck measuring over 3” (8cm) high, 8” (22cm) long and 2” (7cm) wide, this great toy is small enough to take on the go, yet big enough to fit a minifigure (not included).",
+    "images": [
+      {
+        "src": "images/products/lego/31103/31103a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/31103/31103b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/31103/31103c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/31103/31103d.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/31103/31103e.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/31103/31103a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-20T03:46:03.273Z",
+    "updatedAt": "2026-12-20T03:46:42.686Z"
+  },
+  {
+    "id": "product-ff2e0b08-0f92-41c9-a834-d79200b11e39",
+    "name": "90 Years of Cars",
+    "category": "LEGO",
+    "price": 10,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Classic",
+    "setNumber": "30510",
+    "year": 2022,
+    "language": "",
+    "description": "",
+    "images": [
+      {
+        "src": "images/products/lego/30510/30510a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/30510/30510b.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/30510/30510a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-20T03:32:55.944Z",
+    "updatedAt": "2026-12-20T03:32:55.944Z"
+  },
+  {
+    "id": "product-7dc53ac4-5ab2-4abb-8a27-078912da6881",
+    "name": "Stunt Show Truck",
+    "category": "LEGO",
+    "price": 65,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "City",
+    "setNumber": "60294",
+    "year": 2021,
+    "language": "",
+    "description": "• Set the scene for action-packed play with this premium-quality LEGO® City Stunt Show Truck (60294) toy playset, including a flywheel-powered stunt bike and fun props for performing spectacular stunts.\n• What’s in the box? Everything kids need to build a huge truck with room for the launch and landing ramps, functioning dunk tank, flywheel-powered stunt bike, 4 minifigures with accessories and more.\n• This amazing truck toy has everything you need to stage exciting stunt events. Kids can activate and launch the stunt bike to trigger the dunk tank function and perform spectacular jumps and landings.\n• Makes an impressive birthday or any-other-day gift for kids aged 6 and up. Combine this set with others from the LEGO® City Stuntz range for even more spectacular stunt action!\n• When built, the Stunt Show Truck measures over 6 in. (16 cm) high, 19 in. (48 cm) long and 2.5 in. (7 cm) wide.",
+    "images": [
+      {
+        "src": "images/products/lego/60294/60294a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60294/60294b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60294/60294c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60294/60294d.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60294/60294e.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60294/60294f.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60294/60294g.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60294/60294h.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60294/60294i.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60294/60294j.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60294/60294k.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/60294/60294a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-20T03:28:10.998Z",
+    "updatedAt": "2026-12-20T03:28:10.998Z"
+  },
+  {
+    "id": "product-82254796-6527-463d-9bae-c78673bb2dc8",
+    "name": "Ocean Exploration Ship",
+    "category": "LEGO",
+    "price": 290,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "City",
+    "setNumber": "60266",
+    "year": 2020,
+    "language": "",
+    "description": "• This multi-model LEGO® City Ocean Exploration Ship (60266) playset is a perfect gift for little explorers and has all kids need for a fun and rewarding play experience.\n• What’s In the box? A floating toy exploration ship with working crane, shark cage, dinghy, submarine and helicopter, 8 minifigures, including the LEGO® City TV character Harl Hubbs, plus shark and stingray figures.\n• Kids can use the floating toy ship's crane to lower the sub and shark cage, pilot the helicopter and sub, explore the treasure-filled shipwreck or take the play inside the captain’s bridge with sleeping and research areas.\n• Looking for cool toys for kids aged 5 and up? This building set makes a great Christmas, birthday or any-other-day gift for kids with a passion for ocean exploration and for fans of the LEGO® City Adventures TV series.\n• When built, the toy exploration ship measures over 7\" (18cm) high, 24\" (63cm) long and 6\" (17cm) wide, while the pirate shipwreck measures over 6\" (16cm) high,5\" (13cm) long and 3\" (8cm) wide.\n• No batteries required. This exciting multi-model playset, including a toy boat that floats, is powered by little kids with big imaginations!",
+    "images": [
+      {
+        "src": "images/products/lego/60266/60266a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60266/60266b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60266/60266c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60266/60266d.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60266/60266e.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60266/60266f.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60266/60266g.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60266/60266h.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60266/60266i.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60266/60266j.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60266/60266k.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/60266/60266a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-20T03:18:03.071Z",
+    "updatedAt": "2026-12-20T03:18:03.071Z"
+  },
+  {
+    "id": "product-88bd3f37-08f3-4427-bde5-0a1bedbb28c0",
+    "name": "Passenger Train",
+    "category": "LEGO",
+    "price": 220,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "City",
+    "setNumber": "60197",
+    "year": 2018,
+    "language": "",
+    "description": "• Includes 4 LEGO® minifigures: 2 passengers, a train conductor and a train attendant.\n• Features a motorized engine with 10-speed Bluetooth remote control and opening nose cone, pantograph on the roof and driver’s cabin with opening window and control panel, • • plus a café car with removable roof and tables, and a passenger car with removable roof, seats and tables.\n• Also includes a platform with 2 seats and train services map, a full circular track with 16 curved rails and 4 straight rails, plus a buildable train signal pole.\n• Accessory elements include 3 mugs, 3 muffins, a hot dog, croissant, messenger bag and a suitcase with LEGO® box inside.\n• Lift off the roof to access the passenger train cabins filled with cool details.\n• Operate the train with the 10-speed Bluetooth remote control.\n• Drive to the platform and pick up or unload passengers.\n• Set the rails in different ways to fit your city's style.\n• This product requires batteries (not included). Please refer to the product packaging for types and quantities.\n• The included Bluetooth remote is not compatible with older infrared remote-controlled LEGO® train sets.\n• Passenger Train with cars measures over 4” (11cm) high, 27” (69cm) long and 1” (5cm) wide.\n• Engine section measures over 4” (11cm) high, 10” (26cm) long and 1” (5cm) wide.\n• Platform measures over 2” (7cm) high, 4” (11cm) wide and 2” (6cm) deep.",
+    "images": [
+      {
+        "src": "images/products/lego/60197/60197a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60197/60197b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60197/60197c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60197/60197d.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60197/60197e.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60197/60197f.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60197/60197g.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/60197/60197h.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/60197/60197a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-20T03:08:26.742Z",
+    "updatedAt": "2026-12-20T03:08:26.742Z"
+  },
+  {
     "id": "product-d5458d8c-03d2-4acc-8c31-8b0d14c5d388",
     "name": "Popcorn Wagon",
     "category": "LEGO",
