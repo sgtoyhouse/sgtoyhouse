@@ -1,5 +1,83 @@
 [
   {
+    "id": "product-5c718907-d7f2-456e-982f-e1665ca23e87",
+    "name": "Illustration Box Vol.10",
+    "category": "One Piece",
+    "price": 85,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Illustration Box",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each illustration box contains:\n• 2x OP-17 and 2x OP-18\n• Promo Cards (2 Types). Includes 1 foil alternate-art Shanks (OP16-006) and 1 foil alternate-art Benn Beckman (OP16-012).",
+    "images": [
+      {
+        "src": "images/products/onepiece/collection box/Illustration Box Vol.10.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/collection box/Illustration Box Vol.10.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-24T17:42:14.610Z",
+    "updatedAt": "2026-12-24T17:43:10.101Z"
+  },
+  {
+    "id": "product-7ef15021-dff6-47f9-8ab4-d838b37167cf",
+    "name": "Illustration Box Vol.9",
+    "category": "One Piece",
+    "price": 85,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Illustration Box",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each illustration box contains:\n• 2x OP-17 and 2x OP-18\n• Promo cards (2 types): Vinsmoke Sanji (OP10-063) and Charlotte Pudding (EB04-034) with exclusive new artwork (Whole Cake Island / sweets-themed)",
+    "images": [
+      {
+        "src": "images/products/onepiece/collection box/Illustration Box Vol.9.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/onepiece/collection box/Illustration Box Vol.9.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-24T17:40:29.945Z",
+    "updatedAt": "2026-12-24T17:40:29.945Z"
+  },
+  {
+    "id": "product-56fe085e-ee5c-4c7d-a476-062164d52ccb",
+    "name": "Mega Forces Tin (Set of 3)",
+    "category": "Pokémon",
+    "price": 135,
+    "quantity": 4,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Tin",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Set of 3 tins of different designs (Mega Dragonite ex, Mega Darkrai ex and Mega Zeraora ex)\n✨ Each tin contains :\n- 1x foil promo card featuring Mega Dragonite ex, Mega Darkrai ex, or Mega Zeraora ex.\n- 4x Pokémon TCG booster packs.\n- A code card for Pokémon TCG Live (https://tcg.pokemon.com/tcgl)",
+    "images": [
+      {
+        "src": "images/products/pokemon/tin/Mega Forces Tin.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/tin/Mega Forces Tin.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-24T16:59:24.137Z",
+    "updatedAt": "2026-12-24T16:59:24.137Z"
+  },
+  {
     "id": "product-1d22460b-1f8e-4aea-960c-3ad65160a8d2",
     "name": "Marvel Series 2 (Set of 12)",
     "category": "LEGO",
@@ -1291,7 +1369,7 @@
     "id": "product-d37aaae5-9bc1-4711-8fc9-7f9c289af751",
     "name": "SV10.5 30th Unova Poster Collection",
     "category": "Pokémon",
-    "price": 56,
+    "price": 55,
     "quantity": 24,
     "currency": "SGD",
     "status": "In Stock",
@@ -1311,7 +1389,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-08T21:01:52.735Z",
-    "updatedAt": "2026-12-08T21:01:52.735Z"
+    "updatedAt": "2026-12-24T16:46:44.619Z"
   },
   {
     "id": "product-d5e64f52-efd5-4e85-9d9d-8151fec94e95",
