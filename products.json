@@ -7715,7 +7715,8 @@
     "id": "product-6e89c81c-f496-4483-a7d9-0f66511ee522",
     "name": "Mega Lucario ex Premium Figure Collection",
     "category": "Pokémon",
-    "price": 105,
+    "price": 110,
+    "quantity": 1,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -7734,8 +7735,7 @@
     "imageAlt": "Mega Lucario ex Premium Figure Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T16:30:18.740Z",
-    "updatedAt": "2026-11-29T15:18:50.923Z",
-    "quantity": 0
+    "updatedAt": "2026-12-31T18:02:40.813Z"
   },
   {
     "id": "product-e0065eda-30d6-42ea-ae7d-c1d715a37bc1",
@@ -8599,7 +8599,8 @@
     "id": "product-8f31a344-5b8a-457f-9f92-96c79676ad83",
     "name": "Mega Latias Ex Box",
     "category": "Pokémon",
-    "price": 68,
+    "price": 73,
+    "quantity": 1,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -8618,8 +8619,7 @@
     "imageAlt": "Mega Latias Ex Box",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:36:33.522Z",
-    "updatedAt": "2026-11-29T15:18:23.115Z",
-    "quantity": 0
+    "updatedAt": "2026-12-31T15:27:42.849Z"
   },
   {
     "id": "product-0d33ef18-53a3-40d9-bd94-bf9dca0c5354",
@@ -8677,7 +8677,8 @@
     "id": "product-4c98ffc4-61ab-4261-ab77-80670b62e68d",
     "name": "Mega Venusaur Ex Premium Collection",
     "category": "Pokémon",
-    "price": 125,
+    "price": 115,
+    "quantity": 1,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -8696,8 +8697,7 @@
     "imageAlt": "Mega Venusaur Ex Premium Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:19:55.447Z",
-    "updatedAt": "2026-11-29T15:19:17.707Z",
-    "quantity": 0
+    "updatedAt": "2026-12-31T17:51:24.943Z"
   },
   {
     "id": "product-fc322b52-14d0-47b3-8403-4bd99db4041f",
@@ -8729,7 +8729,8 @@
     "id": "product-bd21c514-647d-4e29-8396-4db307405fae",
     "name": "Mega Kangaskhan Ex Box",
     "category": "Pokémon",
-    "price": 70,
+    "price": 73,
+    "quantity": 1,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -8748,8 +8749,7 @@
     "imageAlt": "Mega Kangaskhan Ex Box",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:10:44.499Z",
-    "updatedAt": "2026-11-29T15:18:02.968Z",
-    "quantity": 0
+    "updatedAt": "2026-12-31T17:55:50.140Z"
   },
   {
     "id": "product-8e08e6c5-cc1a-4022-b5f2-0c8ff8c5e591",
@@ -9585,7 +9585,8 @@
     "id": "product-98f716af-0e57-4649-8f8a-cc15318e725b",
     "name": "Mega Zygarde Ex Premium Collection",
     "category": "Pokémon",
-    "price": 95,
+    "price": 90,
+    "quantity": 4,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -9604,34 +9605,7 @@
     "imageAlt": "Mega Zygarde Ex Premium Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-09T20:01:34.749Z",
-    "updatedAt": "2026-11-29T15:30:38.119Z",
-    "quantity": 0
-  },
-  {
-    "id": "product-6d30642e-9da7-46d1-b291-60598b7392fe",
-    "name": "Marvel Series 2 (Set of 12)",
-    "category": "LEGO",
-    "price": 90,
-    "quantity": 2,
-    "currency": "SGD",
-    "status": "In Stock",
-    "popular": false,
-    "subCategory": "Minifigures",
-    "setNumber": "71039",
-    "year": 2023,
-    "language": "",
-    "description": "✨ Contains 12 pcs (Complete Set / Loose)",
-    "images": [
-      {
-        "src": "images/products/lego/71039/71039.jpg",
-        "alt": "Marvel Series 2 (Set of 12)"
-      }
-    ],
-    "image": "images/products/lego/71039/71039.jpg",
-    "imageAlt": "Marvel Series 2 (Set of 12)",
-    "telegramUrl": "https://t.me/sgtoyhse",
-    "dateAdded": "2026-11-09T19:25:02.501Z",
-    "updatedAt": "2026-12-17T03:50:31.043Z"
+    "updatedAt": "2026-12-31T17:59:13.609Z"
   },
   {
     "id": "product-86d54aef-912f-4ff5-9411-af49aef0310f",
