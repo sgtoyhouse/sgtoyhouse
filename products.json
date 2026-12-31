@@ -1,12 +1,102 @@
 [
   {
+    "id": "product-4b883cb9-a043-4a96-b494-e60cf37f7bdd",
+    "name": "30th Celebration Booster Box",
+    "category": "Pokémon",
+    "price": 85,
+    "quantity": 4,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "30th Celebration",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each booster box contains 20 booster packs.\n✨ Each slim booster pack contains 6 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/30th Celebration Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/30th Celebration Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-31T13:27:42.871Z",
+    "updatedAt": "2026-12-31T13:27:42.871Z"
+  },
+  {
+    "id": "product-b4cebd2d-5b62-4ceb-8c29-bf4ee47fab74",
+    "name": "CSV9.5 Terastal Gathering Booster Box",
+    "category": "Pokémon",
+    "price": 70,
+    "quantity": 4,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Scarlet & Violet",
+    "setNumber": "",
+    "year": 2026,
+    "language": "Simplified Chinese",
+    "description": "✨ Each booster box contains 10 booster packs.\n✨ Each slim booster pack contains 10 cards.",
+    "images": [
+      {
+        "src": "images/products/pokemon/simplified chinese/expansion/CSV9.5 Box.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/simplified chinese/expansion/CSV9.5 Box.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-31T13:04:42.241Z",
+    "updatedAt": "2026-12-31T13:04:42.241Z"
+  },
+  {
+    "id": "product-df443085-e9fa-4b1f-8d4d-ad78def84640",
+    "name": "Pokémon Centre Pikachu 1996 Style Plush",
+    "category": "Accessories",
+    "price": 45,
+    "quantity": 2,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Pokémon Centre",
+    "setNumber": "",
+    "year": 2026,
+    "language": "",
+    "description": "✨ Pokémon Trainers who venture through Viridian Forest know to be on the lookout for Pikachu—and now all those hours of searching the tall grass and defeating Bug types have led to this! With a monochrome palette and pixelated features, this adorably round plush faithfully recreates Pikachu's original appearance from the Pokémon Red and Pokémon Green video games for Game Boy, bringing big-time nostalgic vibes to your collection.\n\n• Item Dimensions: 6.7 x 7.1 x 9.1 in\n• An Electric-type Pokémon originally discovered in Kanto\n• Based on Pikachu's original appearance in Pokémon Red and Pokémon Green\n• Soft fabric and embroidered details",
+    "images": [
+      {
+        "src": "images/products/accessories/plush/Pikachu 1996 Style Plush A.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/accessories/plush/Pikachu 1996 Style Plush B.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/accessories/plush/Pikachu 1996 Style Plush C.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/accessories/plush/Pikachu 1996 Style Plush D.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/accessories/plush/Pikachu 1996 Style Plush A.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2026-12-31T12:48:27.257Z",
+    "updatedAt": "2026-12-31T12:48:27.257Z"
+  },
+  {
     "id": "product-5c718907-d7f2-456e-982f-e1665ca23e87",
     "name": "Illustration Box Vol.10",
     "category": "One Piece",
     "price": 85,
-    "quantity": 1,
+    "quantity": 0,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Sold Out",
     "popular": false,
     "subCategory": "Illustration Box",
     "setNumber": "",
@@ -23,16 +113,16 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-24T17:42:14.610Z",
-    "updatedAt": "2026-12-24T17:43:10.101Z"
+    "updatedAt": "2026-12-31T12:43:37.160Z"
   },
   {
     "id": "product-7ef15021-dff6-47f9-8ab4-d838b37167cf",
     "name": "Illustration Box Vol.9",
     "category": "One Piece",
     "price": 85,
-    "quantity": 1,
+    "quantity": 0,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Sold Out",
     "popular": false,
     "subCategory": "Illustration Box",
     "setNumber": "",
@@ -49,7 +139,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-24T17:40:29.945Z",
-    "updatedAt": "2026-12-24T17:40:29.945Z"
+    "updatedAt": "2026-12-31T12:43:46.390Z"
   },
   {
     "id": "product-56fe085e-ee5c-4c7d-a476-062164d52ccb",
@@ -1256,9 +1346,9 @@
     "name": "Monkie Kid’s Delivery Bike",
     "category": "LEGO",
     "price": 13,
-    "quantity": 1,
+    "quantity": 0,
     "currency": "SGD",
-    "status": "Almost Gone",
+    "status": "Sold Out",
     "popular": false,
     "subCategory": "Monkie Kid",
     "setNumber": "30341",
@@ -1279,7 +1369,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-17T03:46:48.422Z",
-    "updatedAt": "2026-12-17T03:58:43.588Z"
+    "updatedAt": "2026-12-31T12:44:06.802Z"
   },
   {
     "id": "product-e3c50e1f-cd63-49ce-993d-0ed439ba2991",
