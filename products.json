@@ -1902,7 +1902,7 @@
     "name": "Mewtwo Coin Album",
     "category": "Pokémon",
     "price": 12,
-    "quantity": 2,
+    "quantity": 1,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -1921,7 +1921,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-12-08T07:58:49.476Z",
-    "updatedAt": "2026-12-08T07:58:49.476Z"
+    "updatedAt": "2027-01-01T13:52:36.510Z"
   },
   {
     "id": "product-ab0318e6-380e-4e61-a4e4-a2767d02ef32",
@@ -5098,7 +5098,7 @@
     "price": 1020,
     "quantity": 1,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Sold Out",
     "popular": false,
     "subCategory": "Master  Case • OP10",
     "setNumber": "",
@@ -5115,13 +5115,13 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T16:52:53.775Z",
-    "updatedAt": "2026-12-05T08:15:40.087Z"
+    "updatedAt": "2026-12-31T21:43:07.858Z"
   },
   {
     "id": "product-c23dc745-0121-4658-bc98-987d400aba91",
     "name": "OP-10 Royal Blood",
     "category": "One Piece",
-    "price": 90,
+    "price": 110,
     "quantity": 0,
     "currency": "SGD",
     "status": "In Stock",
@@ -5141,7 +5141,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T16:50:15.686Z",
-    "updatedAt": "2026-12-05T08:15:50.466Z"
+    "updatedAt": "2026-12-31T21:42:43.875Z"
   },
   {
     "id": "product-34a8b1db-f3d7-4773-9d4d-748fa31d5620",
@@ -7716,9 +7716,9 @@
     "name": "Mega Lucario ex Premium Figure Collection",
     "category": "Pokémon",
     "price": 110,
-    "quantity": 1,
+    "quantity": 0,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Sold Out",
     "popular": false,
     "subCategory": "Premium Figure Collection",
     "setNumber": "",
@@ -7735,7 +7735,7 @@
     "imageAlt": "Mega Lucario ex Premium Figure Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-12T16:30:18.740Z",
-    "updatedAt": "2026-12-31T18:02:40.813Z"
+    "updatedAt": "2027-01-01T09:16:59.914Z"
   },
   {
     "id": "product-e0065eda-30d6-42ea-ae7d-c1d715a37bc1",
@@ -8600,9 +8600,9 @@
     "name": "Mega Latias Ex Box",
     "category": "Pokémon",
     "price": 73,
-    "quantity": 1,
+    "quantity": 0,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Sold Out",
     "popular": false,
     "subCategory": "Box",
     "setNumber": "",
@@ -8619,7 +8619,7 @@
     "imageAlt": "Mega Latias Ex Box",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:36:33.522Z",
-    "updatedAt": "2026-12-31T15:27:42.849Z"
+    "updatedAt": "2027-01-01T09:18:00.049Z"
   },
   {
     "id": "product-0d33ef18-53a3-40d9-bd94-bf9dca0c5354",
@@ -8678,9 +8678,9 @@
     "name": "Mega Venusaur Ex Premium Collection",
     "category": "Pokémon",
     "price": 115,
-    "quantity": 1,
+    "quantity": 0,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Sold Out",
     "popular": false,
     "subCategory": "Premium Collection",
     "setNumber": "",
@@ -8697,7 +8697,7 @@
     "imageAlt": "Mega Venusaur Ex Premium Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:19:55.447Z",
-    "updatedAt": "2026-12-31T17:51:24.943Z"
+    "updatedAt": "2027-01-01T09:19:33.759Z"
   },
   {
     "id": "product-fc322b52-14d0-47b3-8403-4bd99db4041f",
@@ -8730,9 +8730,9 @@
     "name": "Mega Kangaskhan Ex Box",
     "category": "Pokémon",
     "price": 73,
-    "quantity": 1,
+    "quantity": 0,
     "currency": "SGD",
-    "status": "In Stock",
+    "status": "Sold Out",
     "popular": false,
     "subCategory": "Box",
     "setNumber": "",
@@ -8749,7 +8749,7 @@
     "imageAlt": "Mega Kangaskhan Ex Box",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-11T21:10:44.499Z",
-    "updatedAt": "2026-12-31T17:55:50.140Z"
+    "updatedAt": "2027-01-01T09:20:52.524Z"
   },
   {
     "id": "product-8e08e6c5-cc1a-4022-b5f2-0c8ff8c5e591",
@@ -9586,7 +9586,7 @@
     "name": "Mega Zygarde Ex Premium Collection",
     "category": "Pokémon",
     "price": 90,
-    "quantity": 4,
+    "quantity": 3,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -9605,7 +9605,7 @@
     "imageAlt": "Mega Zygarde Ex Premium Collection",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-09T20:01:34.749Z",
-    "updatedAt": "2026-12-31T17:59:13.609Z"
+    "updatedAt": "2027-01-01T09:21:42.951Z"
   },
   {
     "id": "product-86d54aef-912f-4ff5-9411-af49aef0310f",
