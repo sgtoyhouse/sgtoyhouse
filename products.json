@@ -1,5 +1,93 @@
 [
   {
+    "id": "product-2fa1b9ee-1978-423f-b75b-4dc216afb5c2",
+    "name": "Volkswagen Beetle",
+    "category": "LEGO",
+    "price": 150,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Creator Expert • Icons",
+    "setNumber": "10252",
+    "year": 2016,
+    "language": "",
+    "description": "• Build the world’s most popular car, packed with authentic 1960’s details!\n• Includes curved fenders, distinctive hubcaps, round headlights, wing-mounted turn signals, surfer accessories, opening hood, trunk and doors\n• LEGO Creator Expert building toys are compatible with all LEGO construction sets for creative building\n• The Beetle is over 5” high, 11” long and 4” wide\n• 1167 pieces – For LEGO fans over 16 years old",
+    "images": [
+      {
+        "src": "images/products/lego/10252/10252a.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10252/10252b.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10252/10252c.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10252/10252d.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10252/10252e.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10252/10252f.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10252/10252g.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10252/10252h.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10252/10252i.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10252/10252j.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/10252/10252a.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2027-01-01T17:19:49.283Z",
+    "updatedAt": "2027-01-01T17:19:49.283Z"
+  },
+  {
+    "id": "product-e0dcc1af-5c30-4d99-90e1-5ca2c2485e67",
+    "name": "Mega Greninja ex Premium Collection",
+    "category": "Pokémon",
+    "price": 90,
+    "quantity": 5,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Premium Collection",
+    "setNumber": "",
+    "year": 2026,
+    "language": "English",
+    "description": "✨ Each box contains :\n• 1 foil promo card: Mega Greninja ex\n• 1 oversize lenticular promo card: Mega Greninja ex\n• 1 tech sticker: Mega Greninja\n• 8 booster packs",
+    "images": [
+      {
+        "src": "images/products/pokemon/collection box/Mega Greninja ex Premium Collection.jpg",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/pokemon/collection box/Mega Greninja ex Premium Collection.jpg",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2027-01-01T16:56:08.571Z",
+    "updatedAt": "2027-01-01T17:02:20.814Z"
+  },
+  {
     "id": "product-4b883cb9-a043-4a96-b494-e60cf37f7bdd",
     "name": "30th Celebration Booster Box",
     "category": "Pokémon",
@@ -4784,7 +4872,7 @@
     "name": "OP15-EB04 Adventure on KAMI's Island / Egghead Crisis",
     "category": "One Piece",
     "price": 9,
-    "quantity": 4,
+    "quantity": 3,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -4803,7 +4891,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-28T18:47:46.768Z",
-    "updatedAt": "2026-12-08T01:39:01.944Z"
+    "updatedAt": "2027-01-01T16:57:41.928Z"
   },
   {
     "id": "product-ccfa6a50-41e5-4e64-8370-035c1c830a6e",
@@ -6462,6 +6550,7 @@
     "name": "Stackable Premium Booster Pack Acrylic Case",
     "category": "Accessories",
     "price": 3,
+    "quantity": 36,
     "currency": "SGD",
     "status": "In Stock",
     "popular": false,
@@ -6469,7 +6558,7 @@
     "setNumber": "",
     "year": "",
     "language": "",
-    "description": "✨ Dimensions : 145mm x 70mm x 4mm\n✨ Suitable for Japanese Pokemon/One Piece booster pack and Chinese slim booster pack.\n✨ Not suitable for English Pokemon/One Piece booster pack and Chinese jumbo booster pack. \n✨ Stackable on top of each other\n✨ Stand not included",
+    "description": "✨ Dimensions : 145mm x 70mm x 4mm\n✨ Suitable for Japanese Pokemon/One Piece booster pack and Chinese slim booster pack.\n✨ Not suitable for English Pokemon/One Piece booster pack and Chinese jumbo booster pack. \n✨ Stackable on top of each other\n✨ Stand (+$0.30)",
     "images": [
       {
         "src": "images/products/accessories/acrylic/boosteracrylic1.jpeg",
@@ -6492,8 +6581,7 @@
     "imageAlt": "",
     "telegramUrl": "https://t.me/sgtoyhse",
     "dateAdded": "2026-11-23T07:42:18.650Z",
-    "updatedAt": "2026-11-23T07:42:18.650Z",
-    "quantity": 0
+    "updatedAt": "2027-01-01T16:57:17.395Z"
   },
   {
     "id": "product-fe19b9be-d908-4f78-981c-3499c369e343",
