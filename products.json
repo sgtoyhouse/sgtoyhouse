@@ -1,5 +1,137 @@
 [
   {
+    "id": "product-171d4033-f4da-4959-aa9a-cb3549db626a",
+    "name": "Corner Garage",
+    "category": "LEGO",
+    "price": 300,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Creator Expert • Icons",
+    "setNumber": "10264",
+    "year": 2019,
+    "language": "",
+    "description": "• Includes 6 minifigures: gas station owner, mechanic, vet, woman, man and a girl, plus bunny, parrot, dog, frog and fish figures.\n• The 3-level Corner Garage advanced building set comes with an array of brick-built details, including a detailed 1950s-style facade with gas station signage, windows, bay windows, arched doorway, roll-up vehicle workshop door, decorative roofline and a rooftop terrace, plus a detailed sidewalk area with tree and ornate streetlamp. This set also includes a tow truck and a scooter.\n• Collect and build an entire town with the LEGO® Creator Expert Modular Building 10243 Parisian Restaurant, 10255 Assembly Square and 10260 Downtown Diner.\n• This set includes over 2,560 pieces.\n• Measures over 12” (32cm) high, 10” (26cm) wide and 9” (25cm) deep.\n• Tow truck measures over 2” (6cm) high, 5” (14cm) long and 1” (5cm) wide.",
+    "images": [
+      {
+        "src": "images/products/lego/10264/10264a.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10264/10264b.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10264/10264c.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10264/10264d.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10264/10264e.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10264/10264f.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10264/10264g.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10264/10264h.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10264/10264i.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10264/10264j.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10264/10264k.webp",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/10264/10264a.webp",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2027-01-02T09:25:41.606Z",
+    "updatedAt": "2027-01-02T09:25:41.606Z"
+  },
+  {
+    "id": "product-ea95bb3b-be30-43eb-b948-90e4b523d971",
+    "name": "Winter Village Fire Station",
+    "category": "LEGO",
+    "price": 170,
+    "quantity": 1,
+    "currency": "SGD",
+    "status": "In Stock",
+    "popular": false,
+    "subCategory": "Creator Expert • Icons",
+    "setNumber": "10263",
+    "year": 2018,
+    "language": "",
+    "description": "• Includes 6 minifigures: 3 firefighters, ice hockey player, musician with saxophone and a girl with a scarf, plus a Dalmatian figure, brick-built snowman and a baby figure with a moose sweater.\n• 2-level Winter Village Fire Station comes with an array of brick-built details, including a detailed facade with decorative columns, ornate windows, large red garage doors and holly decorations, plus an ice skating rink with firefighter statue, decorated Christmas tree with transparent star, sleigh, bench, lamppost and a LEGO® light brick.\n• This festive set includes over 1,160 pieces.\n• New-for-October-2018 decorated elements include a classic firefighter uniform and an adorable baby sweater.\n• Collect the rest of the Winter Village! Build the Exclusive Fire Station and add the Winter Holiday Train (10254) and the Winter Village Station (10259).\n• New-for-October-2018 special elements include a 1x2 rounded plate, 2x2 plate with reduced knobs, 1x1 plant and 1x1 flower elements.\n• Fire Station measures over 9” (23cm) high, 9” (25cm) wide and 5” (14cm) deep.\n• Fire truck measures over 2” (6cm) high, 1” (4cm) wide and 5” (13cm) deep.\n• Includes LEGO® Light Brick.",
+    "images": [
+      {
+        "src": "images/products/lego/10263/10263a.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10263/10263b.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10263/10263c.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10263/10263d.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10263/10263e.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10263/10263f.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10263/10263g.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10263/10263h.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10263/10263i.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10263/10263j.webp",
+        "alt": ""
+      },
+      {
+        "src": "images/products/lego/10263/10263k.webp",
+        "alt": ""
+      }
+    ],
+    "image": "images/products/lego/10263/10263a.webp",
+    "imageAlt": "",
+    "telegramUrl": "https://t.me/sgtoyhse",
+    "dateAdded": "2027-01-02T09:00:29.880Z",
+    "updatedAt": "2027-01-02T09:00:29.880Z"
+  },
+  {
     "id": "product-cb7ef1fd-86cb-4a2c-abba-d40f69fb3e67",
     "name": "James Bond Aston Martin DB5",
     "category": "LEGO",
